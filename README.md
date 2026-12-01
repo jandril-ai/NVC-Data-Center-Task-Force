@@ -38,7 +38,9 @@ Step 3 can be automated later (e.g. the research box pushes the new `data/` fold
 
 ## Embedding on the Chamber site
 
-Paste `embed-snippet.html` into an HTML block in the Chamber's CMS and replace `DASHBOARD_URL`. The page:
+Live site: https://jandril-ai.github.io/NVC-Data-Center-Task-Force/
+
+Paste `embed-snippet.html` into an HTML block in the Chamber's CMS (the address is already filled in). The page:
 
 - hides its own big header in `?embed=1` mode (the tabs stay);
 - posts its height to the parent so the iframe grows and shrinks with the content;
