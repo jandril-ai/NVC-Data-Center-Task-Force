@@ -1,0 +1,22 @@
+﻿state,jurisdiction,measure,year,value,source_url
+WA,City of Quincy,"City levy rate per $1,000 AV",2006,3.12,https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf
+WA,City of Quincy,"City levy rate per $1,000 AV",2016,1.97108,https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf
+WA,City of Quincy,"City levy rate per $1,000 AV",2025,0.87788,https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf
+WA,Grant County,Taxes paid by top-10 taxpayers ($),2006,4246801,https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf
+WA,Grant County,Taxes paid by top-10 taxpayers ($),2025,54267353,https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf
+WA,Grant County,Assessed value of top-10 taxpayers ($),2006,312977310,https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf
+WA,Grant County,Assessed value of top-10 taxpayers ($),2025,6136727665,https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf
+WA,East Wenatchee (one parcel),"Levy rate per $1,000 AV",2023,9.82,https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf
+WA,East Wenatchee (one parcel),"Levy rate per $1,000 AV",2025,7.82,https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf
+WA,City of Quincy,City property tax revenue ($),2005,815250,https://www.yakimaherald.com/news/local/return-to-quincy-ag-land-becomes-fertile-territory-for-data-farms/article_ca480198-d871-11ee-a54b-bf25af8894a7.html
+WA,City of Quincy,City property tax revenue ($),2012,3600000,https://www.yakimaherald.com/news/local/return-to-quincy-ag-land-becomes-fertile-territory-for-data-farms/article_ca480198-d871-11ee-a54b-bf25af8894a7.html
+WA,Quincy School District,"Bond tax rate per $1,000 AV",before,1.96,https://komonews.com/news/local/quincys-microsoft-data-center-boom-prompts-new-school-library-hospital-police-station-transformation-police-station-fire-public-works-buildings-aquatic-center
+WA,Quincy School District,"Bond tax rate per $1,000 AV",after (under),0.9,https://komonews.com/news/local/quincys-microsoft-data-center-boom-prompts-new-school-library-hospital-police-station-transformation-police-station-fire-public-works-buildings-aquatic-center
+OK,Pryor Public Schools,Net assessed value ($),2007,80000000,https://www.newson6.com/tulsa-oklahoma-news/pryor-public-schools-talks-impact-of-googles-data-center-on-the-district-gives-us-an-advantage
+OK,Pryor Public Schools,Net assessed value ($),2026,1000000000,https://www.newson6.com/tulsa-oklahoma-news/pryor-public-schools-talks-impact-of-googles-data-center-on-the-district-gives-us-an-advantage
+VA,Chesterfield (Meadowville),Assessed value ($),2005,8900000,https://www.chesterfield.gov/m/newsflash/Home/Detail/5771
+VA,Chesterfield (Meadowville),Assessed value ($),2025,356900000,https://www.chesterfield.gov/m/newsflash/Home/Detail/5771
+NC,Town of Maiden,Cumulative property-rate cut 2009-2011 (cents per $100),2009-2011,2,https://www.newsobserver.com/news/business/article214062219.html
+OR,Morrow County,AWS property taxes vs next 16 taxpayers combined,2025,AWS > next 16 combined,https://eastoregonian.com/2025/05/30/local-leaders-praise-data-centers-look-to-future/
+NC,Rutherford County,Meta share of county revenue,2026,0.14,https://www.deq.nc.gov/about/divisions/waste-management/brownfields-program/program-information/success-stories
+WA,City of Quincy,Data centers share of city property taxes,2026,0.57,https://www.cnn.com/2026/08/11/business/data-centers-ai-economy

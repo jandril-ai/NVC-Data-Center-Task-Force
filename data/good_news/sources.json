@@ -1,0 +1,1547 @@
+{
+  "meta": {
+    "file": "good_news/sources",
+    "description": "Good-news source log (every source used).",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: Source Log",
+    "row_count": 255,
+    "fields": [
+      "title",
+      "url",
+      "publisher",
+      "accessed"
+    ],
+    "schema_version": "1.1"
+  },
+  "records": [
+    {
+      "title": "Prince William County 2024 Data Center Revenue Report",
+      "url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf",
+      "publisher": "Prince William County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Prince William County FY2025 Annual Comprehensive Financial Report",
+      "url": "https://emma.msrb.org/P11908411.pdf",
+      "publisher": "Prince William County (via MSRB EMMA)",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "PWC Adopted Revenue FY26-FY30",
+      "url": "https://www.pwcva.gov/assets/2025-07/Adopted%20Revenue%20FY26-FY30_Final%20Draft_V2_6.30.2025.pdf",
+      "publisher": "Prince William County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Loudoun FY2027 Proposed Budget – General Fund Revenue and Trends",
+      "url": "https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF",
+      "publisher": "Loudoun County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Loudoun FY2026 Proposed Budget – General Fund Revenue",
+      "url": "https://www.loudoun.gov/DocumentCenter/View/216022/General-Fund-Revenue-PDF?bidId=",
+      "publisher": "Loudoun County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Loudoun FY2026 Proposed Budget Presentation (Feb 12, 2025)",
+      "url": "https://www.loudoun.gov/DocumentCenter/View/213222/FY-2026-Proposed-Budget-Presentation",
+      "publisher": "Loudoun County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Loudoun FY2027 Proposed Budget Presentation (Feb 11, 2026)",
+      "url": "https://www.loudoun.gov/DocumentCenter/View/219267/FY-2027-Proposed-Budget-Presentation_2-11-26",
+      "publisher": "Loudoun County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Data Centers: Tax Revenues & County Budget",
+      "url": "https://www.loudoun.gov/6409/Tax-Revenues-County-Budget",
+      "publisher": "Loudoun County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Board of Supervisors Adopts FY2026 Budget (news release, Apr 1, 2025)",
+      "url": "https://www.loudoun.gov/Archive/ViewFile/Item/14435",
+      "publisher": "Loudoun County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Loudoun County FY2025 ACFR",
+      "url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025",
+      "publisher": "Loudoun County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Board Approves Belmont Innovation Campus (news release, Apr 11, 2024)",
+      "url": "https://www.loudoun.gov/ArchiveCenter/ViewFile/Item/13812",
+      "publisher": "Loudoun County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Data Centers in Virginia (Report 598)",
+      "url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf",
+      "publisher": "Joint Legislative Audit and Review Commission",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "2024 NVTC Data Center Report (Mangum Economics)",
+      "url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf",
+      "publisher": "Northern Virginia Technology Council",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "New NVTC report: Virginia data centers drive $40 billion (press release)",
+      "url": "https://www.nvtc.org/press-releases/new-nvtc-report-virginia-data-centers-drive-40-billion-in-statewide-economic-impact/",
+      "publisher": "Northern Virginia Technology Council",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Sale of County-Owned Land at 3721 Stonecroft Boulevard",
+      "url": "https://www.fairfaxcounty.gov/topics/proposed-sale-county-owned-land-3721-stonecroft-boulevard",
+      "publisher": "Fairfax County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "FY2026 Adopted Budget – General Fund Statement",
+      "url": "https://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/Documents/fy2026/adopted/overview/GF%20Statement.pdf",
+      "publisher": "Fairfax County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "QCEW open data – NAICS 518210 annual (2020-2024 files)",
+      "url": "https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "QCEW open data – county area annual files (2020-2024; 7 areas)",
+      "url": "https://data.bls.gov/cew/data/api/2024/a/area/51107.csv",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "QCEW downloadable data files documentation",
+      "url": "https://www.bls.gov/cew/downloadable-data-files.htm",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "QuickFacts – six NoVA counties",
+      "url": "https://www.census.gov/quickfacts/fact/table/loudouncountyvirginia,princewilliamcountyvirginia,fairfaxcountyvirginia,culpepercountyvirginia,fauquiercountyvirginia,staffordcountyvirginia/HSD410223",
+      "publisher": "U.S. Census Bureau",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Stafford Supervisors Review Data Center Revenue Forecast",
+      "url": "https://www.potomaclocal.com/2026/04/22/stafford-supervisors-review-data-center-revenue-forecast-long-term-gains-projected-near-term-questions-remain/",
+      "publisher": "Potomac Local News",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Reclaimed Water program",
+      "url": "https://utilities.staffordcountyva.gov/your_water/reclaimed_water.php",
+      "publisher": "Stafford County Utilities",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Driving Regional Growth Through Data Centers – Culpeper Tech Zone (EDIA)",
+      "url": "https://chooseculpeper.com/wp-content/uploads/2025/06/1-Final-Culpeper-Tech-Zone-Report-with-Tables.pdf",
+      "publisher": "Culpeper County Economic Development",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Remington-area data center could generate $70M in taxes",
+      "url": "https://www.fauquier.com/localnews/remington-area-data-center-could-generate-70m-in-taxes-when-complete-county-official-says/article_eac9e3be-7bbc-44ec-a143-0e6310c5ab30.html",
+      "publisher": "Fauquier Times",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Fauquier supervisors approve on-site power for Remington-area data centers",
+      "url": "https://www.fauquier.com/localnews/breaking-fauquier-supervisors-approve-on-site-power-for-remington-area-data-centers/article_333c58a5-5956-4845-850d-25235c0a15f7.html",
+      "publisher": "Fauquier Times",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Supervisors approve Remington Technology Park amendments (AI-generated meeting summary)",
+      "url": "https://citizenportal.ai/articles/10438562/virginia/fauquier-county/supervisors-approve-remington-technology-park-amendments-allowing-on-site-fuel-cells-with-proffers",
+      "publisher": "Citizen Portal",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "REZ2022-00022 Devlin Technology Park – BOCS ordinance and proffers",
+      "url": "https://eservice.pwcgov.org/planning/documents/BOCS/REZ2022-00022.pdf",
+      "publisher": "Prince William County",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Prince William supervisors approve Devlin Technology Park",
+      "url": "https://www.insidenova.com/headlines/prince-william-supervisors-approve-devlin-technology-park-data-center-near-bristow/article_1e50e6f4-8ea0-11ee-9c9c-af0b6e49d899.html",
+      "publisher": "InsideNoVa",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "City Explains Tax Revenue Implications Amid Data Center Tenant Revelation (NR 003)",
+      "url": "https://cms9files.revize.com/manassasva/Communications/2025%20Press%20Releases/NR%20003%20-%20Brickyard%20Data%20Center.pdf",
+      "publisher": "City of Manassas",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Amazon data center communities news feed (2025-2026 entries)",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+      "publisher": "Amazon",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Amazon data center communities feed (2024-2025 entries)",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us",
+      "publisher": "Amazon",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Google investing $1B in Va. data center campuses",
+      "url": "https://virginiabusiness.com/google-investing-1b-in-va-data-center-campuses/",
+      "publisher": "Virginia Business",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Amazon drops GWU-campus data center plan, donates 25 acres and $5M for housing in Loudoun",
+      "url": "https://www.loudounnow.com/news/amazon-donates-25-acres-of-gwu-campus-to-loudoun-pledges-no-data-centers/article_d991240d-5176-4acf-ae84-f23e0dc8e2b3.html",
+      "publisher": "Loudoun Now",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Amazon Loudoun County Community Fund awards $150,000 to 18 local nonprofits",
+      "url": "https://communityfoundationlf.org/18-local-nonprofits-awarded-grants-to-expand-community-impact-across-loudoun-county/",
+      "publisher": "Community Foundation for Loudoun and Northern Fauquier Counties",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Amazon launches $150,000 community fund for Loudoun nonprofits",
+      "url": "https://loudounpossible.com/blog/amazon-launches-150000-loudoun-county-community-fund-to-support-local-nonprofits",
+      "publisher": "Loudoun County Department of Economic Development",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Amazon Prince William County Community Fund selects 17 nonprofits for 2025-26 grants",
+      "url": "https://pwccfoundation.org/community-fund",
+      "publisher": "Prince William County Community Foundation",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Deloitte study: Google's Loudoun data centers add ~$1.1B a year to county GDP; $2.4M in local grants",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/5-ways-googles-data-centers-support-loudoun-county/",
+      "publisher": "Google (The Keyword blog)",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Google gives $200,000 to Loudoun Education Foundation and Community Foundation",
+      "url": "https://communityfoundationlf.org/google-confirms-1-2b-investment-in-northern-va-gives-200k-to-local-organizations/",
+      "publisher": "Community Foundation for Loudoun and Northern Fauquier Counties",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "AWS gives $300,000 to NOVA for data center career programs",
+      "url": "https://www.nvcc.edu/about/news/press-releases/2023/aws-data-center.html",
+      "publisher": "Northern Virginia Community College",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Microsoft funds STEM kits, Datacenter Academy scholarships and food pantry support in Loudoun and Prince William",
+      "url": "https://local.microsoft.com/blog/northern-virginia-community-investments/",
+      "publisher": "Microsoft Local",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Microsoft scholarships and internships open datacenter careers for NOVA students",
+      "url": "https://local.microsoft.com/blog/providing-a-pathway-into-datacenter-operations-careers-for-northern-virginia-residents/",
+      "publisher": "Microsoft Local",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Loudoun Water's reclaimed-water system delivered 750+ million gallons to data centers and others in 2025",
+      "url": "https://www.loudoun.gov/6402/Water-Considerations",
+      "publisher": "Loudoun County Government",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Stafford approves Stafford Technology Center, projected at ~$127M a year in taxes and recycled-water cooling",
+      "url": "https://www.fxbgadvance.com/p/stafford-supervisors-approve-stafford",
+      "publisher": "Fredericksburg Advance",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Amazon to cover community college costs for students at NOVA and seven other Virginia colleges",
+      "url": "https://virginiabusiness.com/amazon-to-pay-tuition-for-thousands-of-virginia-community-college-students/",
+      "publisher": "Virginia Business",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Amazon and Loudoun Education Foundation's FUELED program deliver 1,500 grocery bags a week to students",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=neighbors-helping-neighbors-amazons-partnership-with-loudoun-education-foundation-feeds-students-potential",
+      "publisher": "Amazon (About Amazon)",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "AWS opens Think Big Space and regional computer science hub at Leesburg middle school",
+      "url": "https://www.aboutamazon.com/news/community/computer-science-aws-hq2",
+      "publisher": "Amazon (About Amazon)",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "World's first AWS Think Big Space opens at River Oaks Elementary in Woodbridge",
+      "url": "https://princewilliamliving.com/river-oaks-elementary-school-opens-think-big-space/",
+      "publisher": "Prince William Living (provided by PWCS)",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Digital Realty donates $98,300 to Ashburn Volunteer Fire and Rescue",
+      "url": "https://www.loudounnow.com/giving_back/digital-realty-donates-98k-to-ashburn-vfrd/article_2b4d324a-991f-40f3-b059-4bc93c682bd9.html",
+      "publisher": "Loudoun Now",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Data center companies give back: blood drives, holiday meals, Toys for Tots space and free Wi-Fi",
+      "url": "https://www.insidenova.com/news/serving-the-community-how-data-centers-give-back-in-northern-virginia/article_1968c6d4-42ba-11ee-86c3-97bf75a73b58.html",
+      "publisher": "InsideNoVa",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "QTS donates $20,000 to send Greater Manassas baseball team to World Series",
+      "url": "https://wtop.com/virginia/2023/08/va-data-center-gives-20k-to-help-greater-manassas-baseball-league-team-afford-world-series-trip/",
+      "publisher": "WTOP / InsideNoVa",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Equinix has committed $411,000+ to Loudoun education and runs data center career pathways in local schools",
+      "url": "https://equinixtogether.com/ashburn/",
+      "publisher": "Equinix (company site)",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Equinix launches Digital Infrastructure Scholarship at NOVA",
+      "url": "https://loudounpossible.com/blog/equinix-digital-infrastructure-scholarship-program-launches-at-nova",
+      "publisher": "Loudoun County Department of Economic Development",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Germanna and Amazon open the Amazon Skill Yard for hands-on trades and data center training",
+      "url": "https://germanna.edu/about-germanna/news-events/germanna-and-amazon-open-new-hands-skilled-trades-training-center",
+      "publisher": "Germanna Community College",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Amazon Rappahannock Region Community Fund grows to $350,000 and adds Culpeper County",
+      "url": "https://www.cfrrr.org/amazon-rappahannock-region-community-fund-announces-350000-in-grants-to-support-local-nonprofits/",
+      "publisher": "The Community Foundation of the Rappahannock River Region",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "QTS gives $1 million and becomes title partner of the Northern Virginia Science Center",
+      "url": "https://www.insidenova.com/news/loudoun/qts-data-centers-to-be-title-partner-of-future-northern-virginia-science-center-in-loudoun/article_580f6a67-70f1-4c47-bbbe-0054fcec3353.html",
+      "publisher": "InsideNoVa",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Equinix hosts Loudoun ACCESS Academy students at Ashburn campus, deepening school partnership",
+      "url": "https://equinixtogether.com/2026/06/11/equinix-welcomed-access-academy-students-for-immersive-tour-of-ashburn-data-center/",
+      "publisher": "Equinix (equinixtogether.com)",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Google STAR program at NOVA graduates its largest skilled-trades cohort; every graduate offered a job",
+      "url": "https://www.nvcc.edu/about/news/featured-articles/2025/Google-STAR-graduation-cohort.html",
+      "publisher": "Northern Virginia Community College",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Amazon Northern Virginia Community Fund backs Loudoun Education Foundation and Keep Prince William Beautiful",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us?p=northern-virginia-community-organizations-and-individuals-celebrated-as-amazon-fund-recipients",
+      "publisher": "Amazon (About Amazon, entry dated Mar 25, 2025)",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "AWS, KABOOM! and Prince William Parks unveil kid-designed playground at Fairmont Park",
+      "url": "https://www.pwcva.gov/news/prince-william-county-parks-and-recreation-amazon-web-services-and-kaboom-unveil-kid-designed",
+      "publisher": "Prince William County Government",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "AWS gives $500,000 to the Northern Virginia Science Center",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us?p=aws-donates-500-000-to-support-the-northern-virginia-science-centers-launch-the-future-campaign",
+      "publisher": "Amazon (About Amazon, entry dated Mar 20, 2024)",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "George Mason and AWS launch a Renewable Energy Lab and sustainable data center engineering concentration",
+      "url": "https://www.gmu.edu/news/2024-03/mason-and-aws-collaborate-renewable-energy-lab-and-sustainable-data-center-engineering",
+      "publisher": "George Mason University",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Google grant lets 20 more Prince William students join GMU's college-prep Early Identification Program",
+      "url": "https://www.pwcs.edu/news/2024/02/early_identification_program_receives_spark_grant",
+      "publisher": "Prince William County Public Schools",
+      "accessed": "2026-11-20"
+    },
+    {
+      "title": "Google marks 20 years in The Dalles with a $10M Energy Impact Fund and new local grant program",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/the-dalles-data-center-20-years/",
+      "publisher": "Google (The Keyword blog)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Pryor superintendent: Google's tax base funds free after-school programs for students",
+      "url": "https://fox23.com/news/data-center-debate/how-googles-data-center-investment-has-impacted-pryor-schools",
+      "publisher": "FOX23 (Tulsa)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Wood County's Meta tax deal guarantees schools separate payments of about $1.24M a year",
+      "url": "https://lakeerieinquiry.org/stories/2026-11-15",
+      "publisher": "The Lake Erie Inquiry",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Mecklenburg County, Va., put Microsoft tax revenue toward new schools and workforce training",
+      "url": "https://www.wvtf.org/news/2026-11-12/how-one-southside-community-put-tax-revenue-towards-new-schools-and-workforce-training",
+      "publisher": "WVTF (Radio IQ)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Facebook (Meta) data center on a Forest City brownfield is now 14% of Rutherford County revenue",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/brownfields-program/program-information/success-stories",
+      "publisher": "North Carolina Department of Environmental Quality",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Prineville: $5.7M+ to Crook County-area schools and nonprofits since 2011",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Prineville-Data-Center.pdf",
+      "publisher": "Meta (Prineville data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Fort Worth: $5.2M+ in direct funding to Tarrant County-area schools and nonprofits",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Fort-Worth-Data-Center.pdf",
+      "publisher": "Meta (Fort Worth data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Kansas City: $1.9M+ to Clay and Platte County-area schools and nonprofits",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Kansas-City-Data-Center.pdf",
+      "publisher": "Meta (Kansas City data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Temple: $1.7M+ to Bell County-area schools and nonprofits",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Temple-Data-Center.pdf",
+      "publisher": "Meta (Temple data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Forest City: $6.4M+ to Rutherford County-area schools and nonprofits since 2011",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Forest-City-Data-Center.pdf",
+      "publisher": "Meta (Forest City data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Altoona: $5.6M+ to Polk County-area schools and nonprofits since 2015",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Altoona-Data-Center.pdf",
+      "publisher": "Meta (Altoona data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Los Lunas: $6.2M+ to Valencia County-area schools and nonprofits since 2019",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf",
+      "publisher": "Meta (Los Lunas data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta New Albany: $7.8M+ to Franklin and Licking County-area schools and nonprofits since 2019",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-New-Albany-Data-Center.pdf",
+      "publisher": "Meta (New Albany data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Henrico: $4.2M+ to Henrico County-area schools and nonprofits since 2019",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Henrico-Data-Center.pdf",
+      "publisher": "Meta (Henrico data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Huntsville: $4.5M+ to Madison County-area schools and nonprofits since 2019",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Huntsville-Data-Center.pdf",
+      "publisher": "Meta (Huntsville data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Eagle Mountain: $5.2M+ to Utah County-area schools and nonprofits since 2019",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Eagle-Mountain-Data-Center.pdf",
+      "publisher": "Meta (Eagle Mountain data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta DeKalb: $2.6M+ to DeKalb County-area schools and nonprofits since 2021",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-DeKalb-Data-Center.pdf",
+      "publisher": "Meta (DeKalb data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Gallatin: $2.2M+ to Sumner County-area schools and nonprofits since 2021",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Gallatin-Data-Center.pdf",
+      "publisher": "Meta (Gallatin data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Stanton Springs: $5.6M+ to Stanton Springs-area schools and nonprofits since 2019",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+      "publisher": "Meta (Stanton Springs data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Mesa: $2.4M+ to Maricopa County-area schools and nonprofits since 2021",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Mesa-Data-Center.pdf",
+      "publisher": "Meta (Mesa data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Sarpy: $5.7M+ to Sarpy County-area schools and nonprofits since 2019",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Sarpy-Data-Center.pdf",
+      "publisher": "Meta (Sarpy data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Kuna: $1.5M+ to Ada County-area schools and nonprofits since 2022",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Kuna-Data-Center.pdf",
+      "publisher": "Meta (Kuna data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta Richland Parish: $215M for Entergy bill assistance and $1B+ in local infrastructure",
+      "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Richland-Parish-Data-Center.pdf",
+      "publisher": "Meta (Richland Parish data center fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Chesterfield proposes using data center revenue to cut car tax bills by about $400",
+      "url": "https://www.vpm.org/news/2026-08-27/chesterfield-data-center-car-tax-cut-google-peanut-skye-loch-harris-ingle-christie/",
+      "publisher": "VPM News",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Pryor, Oklahoma: 15 years with a Google data center",
+      "url": "https://ecodevo.com/pryor-creek-oklahoma-a-rural-communitys-15-years-with-a-major-data-center/",
+      "publisher": "EcoDevo",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Quincy, Washington: data centers pay ~57% of city property taxes, funding a public building boom",
+      "url": "https://www.cnn.com/2026/08/11/business/data-centers-ai-economy",
+      "publisher": "CNN Business",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Quincy's tax collections doubled as data centers arrived, and residents' property tax rates fell",
+      "url": "https://www.spokesman.com/stories/2026/jul/26/where-agriculture-meets-technology-inside-the-smal/",
+      "publisher": "The Spokesman-Review",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Amazon data centers projected to lift Madison County, Miss., revenue from $6M to $54M a year by 2032",
+      "url": "https://www.onlinemadison.com/news/amazon-data-centers-projected-to-deliver-54-million-a-year-to-madison-county-by-2032-5ab79b22",
+      "publisher": "Madison County Journal (onlinemadison.com)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft opens Fairwater in Mount Pleasant; paid $3.8M in village property taxes in 2025",
+      "url": "https://racinecountyeye.com/2026/06/24/microsoft-fairwater-datacenter/",
+      "publisher": "Racine County Eye",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft's Cheyenne data centers generated $11M in incremental property tax revenue in 2025",
+      "url": "https://cheyenneleads.org/wp-content/uploads/2026/06/Microsoft-Data-Center-Economic-Impact_CheyenneWY_FY26Q4.pdf",
+      "publisher": "Cheyenne LEADS / Microsoft",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Study: Iowa data center operations generate $125M a year in state and local taxes",
+      "url": "https://www.technologyiowa.org/wp-content/uploads/2026/05/Economic-Impact-Data-Centers-Iowa-TAI-optimized_F2.pdf",
+      "publisher": "Technology Association of Iowa (industry-commissioned study)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft commits $68M+ to Cheyenne roads, storm sewers, trails and water infrastructure as it plans expansion",
+      "url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
+      "publisher": "Microsoft Source",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Tuition-free DMACC–Microsoft data center technician program graduates 14; 70% placed",
+      "url": "https://innovationia.com/2026/03/19/data-center-technician-program-creates-tech-job-opportunities-for-non-traditional-students/",
+      "publisher": "innovationIOWA",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google gives $100,000 to Council Bluffs schools for STEM equipment",
+      "url": "https://www.govtech.com/education/k-12/iowa-school-district-receives-100k-from-google-for-stem-projects",
+      "publisher": "Government Technology (via The Daily Nonpareil)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Pryor schools' assessed value rose from $80M to $1B with Google's data center",
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/pryor-public-schools-talks-impact-of-googles-data-center-on-the-district-gives-us-an-advantage",
+      "publisher": "News On 6 (Tulsa)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Quincy superintendent: data center tax base made a new high school possible and cut the bond rate by more than half",
+      "url": "https://komonews.com/news/local/quincys-microsoft-data-center-boom-prompts-new-school-library-hospital-police-station-transformation-police-station-fire-public-works-buildings-aquatic-center",
+      "publisher": "KOMO News",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta awards 2026 Community Action Grants to 8 organizations near its Huntsville data center",
+      "url": "https://datacenters.atmeta.com/2026-grant-recipients/",
+      "publisher": "Meta Data Centers (2026 grant recipients page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google: $20B+ invested in Iowa since its 2007 Council Bluffs data center",
+      "url": "https://datacenters.google/locations/iowa/",
+      "publisher": "Google Data Centers (location page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google: $15B+ invested in Oklahoma since its 2007 Mayes County data center",
+      "url": "https://datacenters.google/locations/oklahoma/",
+      "publisher": "Google Data Centers (location page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google: $7B+ invested in Oregon since its first company-built data center in The Dalles",
+      "url": "https://datacenters.google/locations/oregon/",
+      "publisher": "Google Data Centers (location page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google: $13B+ invested in South Carolina since its 2007 Berkeley County data center",
+      "url": "https://datacenters.google/locations/south-carolina/",
+      "publisher": "Google Data Centers (location page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google Douglas County data center among first to cool servers with recycled industrial water",
+      "url": "https://datacenters.google/locations/georgia/",
+      "publisher": "Google Data Centers (location page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google: $4B+ invested in the Lenoir region and North Carolina since 2007",
+      "url": "https://datacenters.google/locations/north-carolina/",
+      "publisher": "Google Data Centers (location page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google: $2B+ invested in Alabama since its 2018 Jackson County data center",
+      "url": "https://datacenters.google/locations/alabama/",
+      "publisher": "Google Data Centers (location page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google: $6B+ invested in Nevada and a $10M clean-energy affordability commitment",
+      "url": "https://datacenters.google/locations/henderson-nevada/",
+      "publisher": "Google Data Centers (location page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google contributes $1M to Indiana Energy Saver Program",
+      "url": "https://datacenters.google/locations/indiana/",
+      "publisher": "Google Data Centers (location page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google: $20B+ invested in Ohio since breaking ground in New Albany in 2019",
+      "url": "https://datacenters.google/locations/ohio/",
+      "publisher": "Google Data Centers (location page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google: $6B+ invested in Tennessee since its 2018 Montgomery County data center",
+      "url": "https://datacenters.google/locations/tennessee/",
+      "publisher": "Google Data Centers (location page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Eagle Mountain, Utah: data centers fund $5M for down-payment assistance and citywide infrastructure",
+      "url": "https://eaglemountain.gov/data-centers-in-eagle-mountain/",
+      "publisher": "Eagle Mountain City",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "One Google data center delivers $9.8M a year to The Dalles and Wasco County; schools get the largest fee share",
+      "url": "https://columbiacommunityconnection.com/the-dalles/critics-question-google-tax-breaks-as-new-data-center-delivers-98m-locally",
+      "publisher": "Columbia Community Connection",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google commits $40B for Texas cloud and AI infrastructure through 2027",
+      "url": "https://datacenters.google/locations/texas/",
+      "publisher": "Google Data Centers (location page)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Urban Institute holds up Henrico as a model for turning data center revenue into affordable homes",
+      "url": "https://www.urban.org/urban-wire/turning-data-center-revenues-affordable-homes",
+      "publisher": "Urban Institute",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google completes aquifer storage system and hands it to The Dalles, adding 100M+ gallons a year",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/the-dalles-oregon-water/",
+      "publisher": "Google (The Keyword blog)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft: 53 community projects in Cheyenne since 2018; Datacenter Academy at LCCC enrolls 123",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Wyoming.pdf",
+      "publisher": "Microsoft (state datacenter fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft Datacenter Academy at DMACC enrolls 313 students; Iowa data centers employ ~540",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Iowa.pdf",
+      "publisher": "Microsoft (state datacenter fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft Virginia: ~1,180 data center jobs; 33 Datacenter Academy interns hired",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Virginia.pdf",
+      "publisher": "Microsoft (state datacenter fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft Quincy: Datacenter Academy at Big Bend CC plus technology scholarships",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Washington.pdf",
+      "publisher": "Microsoft (state datacenter fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft San Antonio: Datacenter Academy at two Alamo Colleges enrolls 263",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Texas.pdf",
+      "publisher": "Microsoft (state datacenter fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft Mount Pleasant: Racine-area grants, Girls in STEM and 23 Datacenter Academy scholarships",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Wisconsin.pdf",
+      "publisher": "Microsoft (state datacenter fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft West Valley: 100+ community projects since 2019 and $375K in Datacenter Academy scholarships",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Arizona.pdf",
+      "publisher": "Microsoft (state datacenter fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft funds 22 Greater Atlanta community projects totaling $1.4M+ in a year",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Georgia.pdf",
+      "publisher": "Microsoft (state datacenter fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft supports Licking County microgrants, Hebron Park and wetland restoration",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Ohio.pdf",
+      "publisher": "Microsoft (state datacenter fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft opens region's first Datacenter Academy at Catawba Valley CC",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-North-Carolina.pdf",
+      "publisher": "Microsoft (state datacenter fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft funds IT young-professional and STEM Challenge programs in Illinois",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Illinois.pdf",
+      "publisher": "Microsoft (state datacenter fact sheet)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Washington state workgroup: data centers cut Quincy's city levy rate about 70% since 2006",
+      "url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf",
+      "publisher": "Washington State Department of Revenue (Data Center Workgroup adopted findings, Oct 2025)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Henrico's data-center-funded Affordable Housing Trust Fund passes 100 homes; Pemberton Row breaks ground",
+      "url": "https://henrico.gov/news/2025/09/warner-henrico-officials-local-housing-leaders-announce-new-development-under-affordable-housing-trust-fund/",
+      "publisher": "Henrico County",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Abilene Stargate campus projected to generate $22.6M a year in property tax for 20 years",
+      "url": "https://texasedc.org/assets/main/awards/CEDA2025/abilene-2025-ceda.pdf",
+      "publisher": "Texas Economic Development Council (Abilene CEDA 2025 application)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft Phoenix-area data centers paid $10.5M in property taxes and $12.5M in local TPT since 2019",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/07/Phoenix-AZ-Infographic-Final.pdf",
+      "publisher": "Microsoft (Phoenix economic impact infographic)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "AWS pays $19M+ in Morrow County property taxes, more than the next 16 taxpayers combined",
+      "url": "https://eastoregonian.com/2025/05/30/local-leaders-praise-data-centers-look-to-future/",
+      "publisher": "East Oregonian",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Henrico staff: data center revenue funds the housing trust and Solar Access Henrico",
+      "url": "https://henrico.gov/pdfs/planning/DataCenterStaffAnalysis.pdf",
+      "publisher": "Henrico County Planning Department",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft tax revenue helped fund Mecklenburg County's $154M school project",
+      "url": "https://cardinalnews.org/2025/04/10/data-centers-can-bring-high-paying-jobs-and-millions-in-tax-revenue-is-that-what-southside-will-get/",
+      "publisher": "Cardinal News",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Elk Grove Village mayor: data centers are a 'piggy bank' for local governments and schools",
+      "url": "https://www.dailyherald.com/2025/04/10/elk-grove-mayor-touts-data-centers-as-cash-cows-for-local-government/",
+      "publisher": "Daily Herald",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Henrico adopts its broadest permanent tax relief since 1987, partly offset by data center equipment revenue",
+      "url": "https://henrico.gov/news/2025/02/henricos-proposed-budget-offers-sweeping-tax-relief-for-homeowners-businesses/",
+      "publisher": "Henrico County",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Chesterfield's Meadowville Technology Park, home to data centers, now yields $5.5M a year in local taxes",
+      "url": "https://www.chesterfield.gov/m/newsflash/Home/Detail/5771",
+      "publisher": "Chesterfield County",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Ohio data centers paid about $1.1B in state and local taxes in 2024; New Albany-area schools gain millions",
+      "url": "https://futurereadyohio.org/taxes/",
+      "publisher": "Future Ready Ohio (industry advocacy coalition)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "The Dalles: Google-funded projects deliver $28.5M in public water and sewer infrastructure",
+      "url": "https://www.thedalles.gov/business/google_data_centers/google_water_infrastructure_contributions.php",
+      "publisher": "City of The Dalles",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google Douglas County data center cooled with 90%+ recycled water; Mercer gets workforce lab grant",
+      "url": "https://www.gstatic.com/marketing-cms/86/d2/0fbf33b2476fa90bb7bc3d9971db/data-center-community-impact-report-2025-external-stakeholder-briefing.pdf",
+      "publisher": "Google (Data Center Community Impact Report 2025)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google donates $200K+ to 10 Nebraska schools and nonprofits near its data centers",
+      "url": "https://chadronradio.com/google-donates-more-than-200000-to-support-community-programming-for-nebraska-schools-and-nonprofits/",
+      "publisher": "KCSR / KBPY (Chadron Radio)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google awards Midlothian ISD $150,000 for esports, FFA and Hope Squad",
+      "url": "https://www.midlothianisd.org/about/district-news/news-detail-page/~board/midlothian-isd-news/post/misd-receives-150000-grant-from-google",
+      "publisher": "Midlothian ISD",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "AWS InCommunities Fund offers $175K in micro-grants for Umatilla and Morrow County projects",
+      "url": "https://hermistonherald.com/2024/07/11/amazon-web-services-pledges-350k-for-projects-in-umatilla-morrow-counties/",
+      "publisher": "Hermiston Herald",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Henrico creates its first Affordable Housing Trust Fund with $60M sourced solely from data center revenue",
+      "url": "https://pharva.com/henrico-to-dedicate-data-center-revenue-to-affordable-housing-fund/",
+      "publisher": "Partnership for Housing Affordability (via VPM News)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Quincy officials credit data center tax revenue for a new high school, library, city hall and park upgrades",
+      "url": "https://www.yakimaherald.com/news/local/return-to-quincy-ag-land-becomes-fertile-territory-for-data-farms/article_ca480198-d871-11ee-a54b-bf25af8894a7.html",
+      "publisher": "Yakima Herald-Republic",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google gives $156,000 to Omaha-area youth education and job-training programs",
+      "url": "https://nebraskaexaminer.com/2023/12/08/google-gives-156000-to-youth-programs-near-its-nebraska-data-centers/",
+      "publisher": "Nebraska Examiner",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google awards $150,000 to five Council Bluffs nonprofits; more than $3M given in Iowa since 2007",
+      "url": "https://www.wowt.com/2023/11/14/google-donates-150k-council-bluffs-nonprofits-supporting-education/",
+      "publisher": "WOWT 6 News",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google grants $141K to Midlothian ISD for student mental health programs",
+      "url": "https://dallasinnovates.com/midlothian-isd-education-foundation-receives-141k-grant-from-google/",
+      "publisher": "Dallas Innovates",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "AWS: $15.6B invested in eastern Oregon; payments funded Hermiston's water tower and new city hall",
+      "url": "https://www.aboutamazon.com/news/aws/committed-to-our-communities-the-economic-impact-of-awss-15-6-billion-investment-in-oregon",
+      "publisher": "Amazon (About Amazon)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Pend Oreille Innovation Center builds greenhouse heated by computing in a rural Washington food desert",
+      "url": "https://poic.us/datacenter-greenhouse/",
+      "publisher": "Pend Oreille Innovation Center",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google's first The Dalles data center comes fully onto the tax rolls after its 15-year abatement",
+      "url": "https://www.thedalles.gov/business/google_data_centers/",
+      "publisher": "City of The Dalles",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "AWS gives $2M to Morrow and Umatilla County nonprofits, including a student weekend backpack program",
+      "url": "https://www.aboutamazon.com/news/aws/aws-donates-2-million-to-organizations-in-eastern-oregon",
+      "publisher": "Amazon (About Amazon)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft-funded Quincy Water Reuse Utility goes online, saving 138 million gallons of groundwater a year",
+      "url": "https://www.epa.gov/waterreuse/water-reuse-case-study-quincy-washington",
+      "publisher": "U.S. Environmental Protection Agency",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Apple's Maiden data center becomes Catawba County's largest taxpayer; town cuts tax rate",
+      "url": "https://www.newsobserver.com/news/business/article214062219.html",
+      "publisher": "The News & Observer",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Council Bluffs: Google data center pays ~$900,000 in county property taxes and boosts school technology",
+      "url": "https://www.iowapublicradio.org/ipr-news/2014-06-25/data-centers-in-iowa-are-the-incentives-worth-it",
+      "publisher": "Iowa Public Radio",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Facebook says its Prineville data center buildout created nearly 1,500 Oregon jobs",
+      "url": "https://www.oregonlive.com/silicon-forest/2014/05/facebook_says_its_prineville_d.html",
+      "publisher": "The Oregonian / OregonLive",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Crook County posts the largest year-over-year unemployment drop in Oregon",
+      "url": "https://centraloregonian.com/2014/01/03/crook-county-unemployment-shows-considerable-drop/",
+      "publisher": "Central Oregonian",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft to cool San Antonio data center with 130M+ gallons a year of recycled water",
+      "url": "https://www.datacenterdynamics.com/en/news/microsoft-to-use-recycled-water-in-san-antonio-datacenter/",
+      "publisher": "DatacenterDynamics",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "PwC for Data Center Coalition – Economic Contributions of Data Centers in the United States, 2023-2024 (May 2026; full report as hosted by CoreSite)",
+      "url": "https://www.coresite.com/hubfs/-website-documents/reports/Data%2BCenter%2BEconomic%2BContribution%2BStudy%2B2026_Final.pdf",
+      "publisher": "PwC / Data Center Coalition",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Data Center Coalition – 2026 Impact Study landing page",
+      "url": "https://www.centerofyourdigitalworld.org/2026-impact-study",
+      "publisher": "Data Center Coalition",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "PwC for Data Center Coalition – Economic Contributions of Data Centers in the United States, 2017-2023 (2025 edition; copy hosted by City of Morris, IL)",
+      "url": "https://morrisil.org/wp-content/uploads/DataCenterEconomicContributionStudy2025_Final.pdf",
+      "publisher": "PwC / Data Center Coalition",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "BLS QCEW open data – NAICS 518210, 2019 annual",
+      "url": "https://data.bls.gov/cew/data/api/2019/a/industry/518210.csv",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "BLS QCEW open data – US000 all industries, 2024 annual",
+      "url": "https://data.bls.gov/cew/data/api/2024/a/area/US000.csv",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Dataset source (Loudoun County)",
+      "url": "https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue",
+      "publisher": "Loudoun County",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Dataset source (Fairfax County)",
+      "url": "https://www.fairfaxcounty.gov/topics/proposed-sale-county-owned-land-3",
+      "publisher": "Fairfax County",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Red Oak mayor credits data centers as city revenue grows from $23M (2024) to $33M (2026)",
+      "url": "https://www.texastribune.org/2026/11/17/texas-data-centers-local-property-tax-breaks/",
+      "publisher": "The Texas Tribune",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Red Oak mayor credits data centers as city revenue grows from $23M (2024) to $33M (2026)",
+      "url": "https://pulitzercenter.org/stories/texas-cities-and-counties-forgo-1-billion-taxes-data-centers-exchange-few-job-guarantees",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Compass Datacenters donates $5 million to Red Oak ISD to bridge a state-funding gap",
+      "url": "https://www.redoakisd.org/post-details/~board/district-news-red-oak-independent-school-district/post/compass-datacenters-donates-5-million-to-help-red-oak-isd-address-unexpected-funding-gap-support-staff",
+      "publisher": "Red Oak ISD",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Temple: each data center project projected to bring the city about $7M a year during abatement and $12M once fully taxable",
+      "url": "https://www.templetx.gov/community/faq__data_center_development_.php",
+      "publisher": "City of Temple",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Perryman study: Abilene data center campus could add about $208M a year in local property taxes at maturity",
+      "url": "https://www.perrymangroup.com/media/uploads/report/perryman-the-economic-and-fiscal-benefits-of-a-major-data-center-investment-in-abilene-02-21-25.pdf",
+      "publisher": "The Perryman Group",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "EdgeConneX projects $1.6B in property taxes over 20 years from Bastrop campus, including $1.17B for Bastrop ISD",
+      "url": "https://www.elgincourier.com/article/4744,talk-leaves-some-questions-unanswered",
+      "publisher": "Elgin Courier",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Bastrop County: proposed $5B campus would pay Bastrop ISD about $100M during a 10-year abatement, vs. $25,000 a year from the land today",
+      "url": "https://communityimpact.com/bastrop-cedar-creek/government/bastrop-county-grants-tax-abatement-incentive-to-multibillion-dollar-data-center/",
+      "publisher": "Community Impact",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Fort Worth: Facebook site to pay the city about $2.4M a year vs. $2,720 before; Northwest ISD to collect $150M+ over 20 years",
+      "url": "https://www.tribtalk.org/2015/07/16/data-centers-are-a-wise-investment-for-texas/",
+      "publisher": "TribTalk (The Texas Tribune)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Facebook Fort Worth Data Center awards $15,000 to Northwest ISD Education Foundation for STEM",
+      "url": "https://nef.nisdtx.org/news-impact/news-content/~board/nef-homepage-news/post/facebook-fort-worth-data-center-awards-15000-to-nef",
+      "publisher": "Northwest ISD Education Foundation",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft owes $6.4M in 2023 property taxes on one West Side San Antonio data center site",
+      "url": "https://sanantonioreport.org/with-ut-sale-cluster-of-data-centers-on-west-side-continues-to-grow/",
+      "publisher": "San Antonio Report",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Medina County judge: even with abatements, a data center pays property taxes equal to almost 900 homes",
+      "url": "https://sanantonioreport.org/medina-county-farmland-data-centers-strain/",
+      "publisher": "San Antonio Report",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta grants Temple ISD more than $42,000 for an AI lab and a mobile planetarium",
+      "url": "https://www.tisd.org/apps/news/article/2176959?categoryId=3809",
+      "publisher": "Temple ISD",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Fayette County Schools expects about $40M from QTS data center taxes",
+      "url": "https://www.fayette-news.net/news/superintendent-projects-40-million-in-funds-from-qts/article_19a880d1-3c9b-464e-8258-f5d6799656a9.html",
+      "publisher": "The Fayette News",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Fayette County Schools expects about $40M from QTS data center taxes",
+      "url": "https://thecitizen.com/2026/10/16/data-center-money-a-windfall-for-fayette-schools-now-what-to-do-with-40-million-this-year/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Fayette County sets aside about $7.7M in data center revenue for infrastructure pending tax relief",
+      "url": "https://www.fayettecountyga.gov/Documents/Government/Board%20of%20Commissioners/Agendas%20And%20Minutes/2026/Agenda%20of%20Actions/10-15-2026%20Special%20Called%20Millage%20Rate%20Action%20Agenda.pdf?t=202610191045190",
+      "publisher": "Fayette County Board of Commissioners",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta pays $8M in lieu of taxes at Stanton Springs; four county school boards share about $4.4M",
+      "url": "https://www.i20jda.com/uploads/7/5/0/2/75024267/jda_quarterly_report_q2_2026.pdf",
+      "publisher": "Joint Development Authority of Jasper, Morgan, Newton and Walton Counties",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Effingham homeowners get about 30% lower 2026 property tax bills, funded by the OpenAI data center land sale",
+      "url": "https://www.effinghamcounty.org/CivicAlerts.aspx?AID=483",
+      "publisher": "Effingham County",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Effingham homeowners get about 30% lower 2026 property tax bills, funded by the OpenAI data center land sale",
+      "url": "https://www.effinghamherald.net/data-centers/effingham-school-board-cuts-millage-rate-again-to-1645-mills-openai-data-center-land-deal/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google to pay Columbia County $40M a year for seven years under $17B data center deal",
+      "url": "https://www.wrdw.com/2026/08/28/columbia-county-development-authority-finalizing-deal-with-google-property-tax-relief/",
+      "publisher": "WRDW",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Columbia County voters approve fund to use Google data center revenue for homestead tax credits",
+      "url": "https://www.wrdw.com/2026/11/05/columbia-county-aims-eliminate-homestead-property-taxes-by-2029/",
+      "publisher": "WRDW",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Columbia County voters approve fund to use Google data center revenue for homestead tax credits",
+      "url": "https://augustamorning.com/news/2026-11-06/columbia-county-homestead-tax",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Columbia County school board moves to use data center revenue to cut school property taxes",
+      "url": "https://www.wrdw.com/2026/10/14/columbia-county-school-board-discusses-using-data-center-revenue-tax-relief/",
+      "publisher": "WRDW",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Bartow analysis: $19B Project Bunkhouse could bring the county $52-56M a year",
+      "url": "https://georgiamediagroup.org/2025/11/17/the-money-behind-bringing-in-data-centers/",
+      "publisher": "Georgia Media Group",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "QTS gives $65,000 matching gift as Peachtree City Rotary funds 13 local nonprofits",
+      "url": "https://thecitizen.com/2025/08/01/a-day-of-giving-rotary-club-of-peachtree-city-awards-grants-to-13-local-nonprofits-and-receives-major-matching-gift-from-qts-data-centers/",
+      "publisher": "The Citizen",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Mesa wins state 'Deal of the Year' for Meta campus: $27.6M+ in city sales taxes and 1.79B gallons of water credits",
+      "url": "https://mesanow.org/news/public/article/3043",
+      "publisher": "City of Mesa (Mesa Now)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Mesa approves Google's $1B data center, projecting up to $156M in state, county and city taxes over 25 years",
+      "url": "https://www.datacenterdynamics.com/en/news/mesa-council-approves-1bn-google-arizona-data-center-16m-tax-breaks/",
+      "publisher": "DatacenterDynamics",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "SRP: Apple funds thinning of nearly 30,000 acres of forest, yielding about 1.8B gallons of water for central Arizona",
+      "url": "https://media.srpnet.com/srp-announces-support-from-apple-for-resilient-water-and-forest-initiative/",
+      "publisher": "Salt River Project",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google's new Mesa data center comes with $150,000 for SRP watershed restoration and wildfire risk reduction",
+      "url": "https://content.govdelivery.com/accounts/AZMESA/bulletins/36d3c1b",
+      "publisher": "City of Mesa (Councilmember Jenn Duff newsletter)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Google's new Mesa data center comes with $150,000 for SRP watershed restoration and wildfire risk reduction",
+      "url": "https://www.gpec.org/news/press-releases/google-mesa-data-center-groundbreaking/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Pinal County approves $6.6B Project Midway data center; study projects $91M for schools and special districts",
+      "url": "https://pinalpost.com/supervisors-approve-project-midway-data-center-near-casa-grande/",
+      "publisher": "Pinal Post",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft gives $300,000 for college aid to low- and moderate-income students in El Mirage and Goodyear",
+      "url": "https://www.mcccdf.org/news/maricopa-community-colleges-foundation-received-microsoft-donation-to-support-local-students/",
+      "publisher": "Maricopa Community Colleges Foundation",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Estrella Mountain students hired as Microsoft datacenter technicians before graduating",
+      "url": "https://www.estrellamountain.edu/news/2026/emcc-students-get-job-offers-microsoft-even-graduating",
+      "publisher": "Estrella Mountain Community College",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Arizona Technology Council: data centers supported 81,000+ Arizona jobs and paid $863M in state and local taxes in 2023",
+      "url": "https://www.aztechcouncil.org/news/data-centers-support-arizona-economy-water-power-use/",
+      "publisher": "Arizona Technology Council",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "DeKalb: homeowners would pay 2.4 times as much city property tax without Meta's data center",
+      "url": "https://www.cityofdekalb.com/1620/Meta-Tax-Impact",
+      "publisher": "City of DeKalb",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "DeKalb schools: Meta taxes have offset a lower school levy",
+      "url": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_2861384/File/Business/Budget_Tax%20Levy/DeKalb%20FAQ.pdf",
+      "publisher": "DeKalb CUSD 428",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "WNIJ: Meta tax revenue helped DeKalb open its new Mitchell Elementary faster",
+      "url": "https://www.northernpublicradio.org/wnij-news/2026-08-28/how-data-center-projects-impact-illinois-schools",
+      "publisher": "WNIJ (Northern Public Radio)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "WGLT: Meta's DeKalb data center produced about $72M for local taxing bodies in four years; residents' share of the school budget fell to about 30%",
+      "url": "https://www.wglt.org/local-news/2026-08-04/dekalb-and-aurora-are-flush-with-data-center-cash-they-differ-in-how-to-spend-it",
+      "publisher": "WGLT",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Elk Grove Village data centers paid $88.7M in property taxes in 2022-2024",
+      "url": "https://ler.illinois.edu/wp-content/uploads/2026/11/Data-Center-Case-Studies-Report-1.pdf",
+      "publisher": "Climate Jobs Institute, University of Illinois",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Elk Grove Village cuts its property tax levy 1.83%, helped by data center permit fees",
+      "url": "https://www.dailyherald.com/2024/11/20/elk-grove-village-reduces-property-tax-levy-nearly-2/",
+      "publisher": "Daily Herald",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Elk Grove: Stream's campus on a former subdivision to pay about $15.4M a year in property taxes vs. $609,000 before",
+      "url": "https://www.dailyherald.com/2026/11/20/new-elk-grove-village-data-center-to-get-tax-break/",
+      "publisher": "Daily Herald",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Grayslake: approved T5 campus projected to generate $1.4B in property taxes over 20 years",
+      "url": "https://www.villageofgrayslake.com/DocumentCenter/View/16088/T5-FAQ-sheet-08-25-2026?bidId=",
+      "publisher": "Village of Grayslake",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Illinois data center incentive program: 34 projects, $10.7B invested, 731 new jobs",
+      "url": "https://dceo.illinois.gov/content/dam/soi/en/web/dceo/aboutdceo/reportsrequiredbystatute/2025-data-centers-annual-report.pdf",
+      "publisher": "Illinois Department of Commerce and Economic Opportunity",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "ILEPI/University of Illinois study: each $1B in data center investment adds about $5M a year in property taxes",
+      "url": "https://lep.illinois.edu/wp-content/uploads/2026/09/PMCR-ILEPI-Data-Centers-in-Illinois-FINAL.pdf",
+      "publisher": "Illinois Economic Policy Institute / University of Illinois PMCR",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Kishwaukee College buys virtual reality headsets with a $33,000 Meta grant",
+      "url": "https://www.shawlocal.com/daily-chronicle/2025/10/26/kishwaukee-college-to-get-virtual-reality-headsets-with-meta-grant/",
+      "publisher": "Shaw Local (Daily Chronicle)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Storey County commissioner: data centers pay the county $15-16M a year",
+      "url": "https://www.kolotv.com/2026/11/05/storey-county-commissioner-defends-data-center-growth-cites-revenue-necessary-budgeting/",
+      "publisher": "KOLO 8",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Switch paid $9M+ in Storey County taxes in 2025-26, nearly $5M of it to the county",
+      "url": "https://foxreno.com/news/local/storey-county-weighs-data-center-growth-as-jobs-and-tax-revenue-rise-ai-aritifical-intelligence-virginia-city-rural-nevada-construction-facilities-tribes",
+      "publisher": "News 4-Fox 11 (KRNV/KRXI)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google pays for Storey County students' school breakfasts and lunches",
+      "url": "https://www.storeynv.com/parent-resources/lunch-program",
+      "publisher": "Storey County School District",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google data center grants give $200,000 to feed and support Clark County students",
+      "url": "https://www.cisnevada.org/communities-in-schools-of-southern-nevada-expands-support-with-google-donation/",
+      "publisher": "Communities In Schools of Nevada",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google gives $300,000+ to 12 Nevada organizations through its Data Center Community Impact program",
+      "url": "https://nevadabusiness.com/2024/07/12-nevada-based-organizations-receive-300k-in-support-from-googles-data-center-community-impact-program/",
+      "publisher": "Nevada Business Magazine",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google gives $275,000+ to eight Henderson and Storey County organizations",
+      "url": "https://nevadabusiness.com/2023/10/google-provides-over-275k-in-grant-funding-to-eight-nevada-based-organizations/",
+      "publisher": "Nevada Business Magazine",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google doubles Henderson data center investment to $1.2B; still to pay $85M+ in taxes over 20 years",
+      "url": "https://lasvegassun.com/news/2020/sep/16/google-to-invest-additional-600m-at-henderson-data/",
+      "publisher": "Las Vegas Sun",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Switch invests $10M in Planet3, a STEAM learning venture",
+      "url": "https://lasvegassun.com/news/2015/sep/09/switch-invests-10-million-stem-educational-softwar/",
+      "publisher": "Las Vegas Sun",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Switch funds the half-million-dollar build-out of UNR's downtown Reno Innevation Center",
+      "url": "https://www.unr.edu/nevada-today/news/2015/innevation-center",
+      "publisher": "University of Nevada, Reno",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "TMCC and Switch win $149K state grant to expand HVAC/R training; Switch donates a cooling tower",
+      "url": "https://libguides.tmcc.edu/blogs/tmcc-news-story-archive/tmcc-and-switch-partner-to-recieve-grant-expanding-hvacr-training",
+      "publisher": "Truckee Meadows Community College",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "City of Reno memo: Apple paid $4.4M in unabated real property taxes in 2024",
+      "url": "https://reno.gov/Documents/Government/Departments/Finance/Property%20Tax/Governors%20Office%20of%20Economic%20Development%20GOED%20Abatements%20Overview.pdf?t=202604091724140",
+      "publisher": "City of Reno",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Switch and Google helped prepay the Tahoe Reno Industrial Center's regional effluent pipeline",
+      "url": "https://www.storeycounty.org/DocumentCenter/View/21996/2024MP-Appendix-G---Storey-County-Regional-Impacts-Report-2023",
+      "publisher": "Storey County",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Apple to turn failed Mesa sapphire plant into a $2B data and global command center",
+      "url": "https://www.cnbc.com/2015/02/02/apple-announces-2b-global-command-center-in-arizona.html",
+      "publisher": "CNBC",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Apple opens its $2B Mesa Global Data and Command Center, anchoring Mesa's Elliot Road Technology Corridor",
+      "url": "https://mesanow.org/news/public/article/2149",
+      "publisher": "City of Mesa (Mesa Now)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Microsoft datacenter team funds Dolly Parton's Imagination Library books for Avondale children",
+      "url": "https://www.westvalleyview.com/news/datacenter-rotary-foundation-support-library/article_9bc349e2-f6a6-11ee-9d69-a72b56f03053.html",
+      "publisher": "West Valley View",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google data center grants give $177,000+ to eight Henderson and Storey County organizations",
+      "url": "https://nevadabusiness.com/2023/01/google-provides-grant-funding-to-eight-nevada-based-organizations/",
+      "publisher": "Nevada Business Magazine",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Loudoun cuts its tax rate 2 cents as data center revenue climbs from $25M to $150M+ in five years",
+      "url": "https://loudounpossible.com/blog/how-business-success-helps-residential-tax-rates",
+      "publisher": "Loudoun County Economic Development",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Richmond Fed: data centers bring new tax base to former mill and lumberyard sites in Lenoir, Maiden and Forest City",
+      "url": "https://www.richmondfed.org/-/media/richmondfedorg/publications/research/econ_focus/2011/q3/pdf/feature4.pdf",
+      "publisher": "Federal Reserve Bank of Richmond",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Google grants $172,458 to four Berkeley County, S.C., schools for technology",
+      "url": "https://berkeleyobserver.com/2016/05/17/berkeley-county-schools-receive-major-grants-google/",
+      "publisher": "The Berkeley Observer",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Devon Forest Elementary gets a $50,000 Google grant for one-to-one Chromebooks",
+      "url": "https://www.postandcourier.com/berkeley-independent/news/devon-forest-receives-50-000-google-grant-for-one-to-one-technology/article_35e1eb70-46f7-54a5-8c83-70d14f46d387.html",
+      "publisher": "The Berkeley Independent (Post and Courier)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Bend Bulletin: Facebook has given $1.23M in Prineville-area grants since 2012, and city franchise fees have doubled",
+      "url": "https://bendbulletin.com/2017/12/14/editorial-data-centers-are-good-for-crook-county/",
+      "publisher": "The Bulletin (Bend)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Facebook picks Prineville for its first owned data center, agreeing to a $110,000-a-year community fee",
+      "url": "https://bendbulletin.com/2010/01/22/enterprise-zone-lured-facebook-to-prineville/",
+      "publisher": "The Bulletin (Bend)",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Data centers triple Quincy's property tax revenue, paying for a new library and road work",
+      "url": "https://www.knkx.org/other-news/2011-06-27/high-tech-crops-growing-fast-in-quincy-but-will-the-bounty-last",
+      "publisher": "KNKX Public Radio",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Wenatchee World: Quincy data center taxes helped build a police station, city hall, high school and fire headquarters",
+      "url": "https://www.wenatcheeworld.com/deepdives/data-centers-a-flood-of-tax-revenue-but-constrained-by-electricity/article_47470dc2-7104-11e9-b6ef-7b62ad67197b.html",
+      "publisher": "The Wenatchee World",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Altoona negotiates a $3-per-square-foot payment (about $3M a year) from a new Facebook data center",
+      "url": "https://www.businessrecord.com/in-facebook-agreement-data-leveled-the-negotiating-table/",
+      "publisher": "Business Record",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Oklahoma Commerce: Pryor school district's assessed valuation up 168% since Google opened",
+      "url": "https://www.okcommerce.gov/google-planning-another-expansion-for-pryor-data-center/",
+      "publisher": "Oklahoma Department of Commerce",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "K-12 Dive: Google's Pryor data center helps the district pay teacher bonuses; $1.5M donated locally since 2011",
+      "url": "https://www.k12dive.com/news/google-data-center-creates-boon-for-oklahoma-district/432248/",
+      "publisher": "K-12 Dive",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Henrico: Facebook to invest $750M at White Oak Technology Park after the county cut its data center equipment tax",
+      "url": "https://henrico.gov/news/2017/10/henrico-va-governor-announce-facebook-facility/",
+      "publisher": "Henrico County",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta's Kuna data center goes live with $100M for city water and wastewater and $200K for schools",
+      "url": "https://www.ktvb.com/article/news/local/meta-unveils-massive-kuna-data-center-h-eco-friendly-design-100m-city-infrastructure-investment/277-033c2071-a9e7-4c73-9153-2372cb1230db",
+      "publisher": "KTVB",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Meta gives $600K for a future Eagle Mountain elementary school site and $450K for an observatory",
+      "url": "https://eaglemountain.gov/eagle-mountain-welcomes-metas-deepened-community-investment/",
+      "publisher": "City of Eagle Mountain",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Los Lunas and Meta agree to fund new west-side roads to the I-25 interchange",
+      "url": "https://www.news-bulletin.com/news/westside-roads-coming-with-funding-from-meta/3126642",
+      "publisher": "Valencia County News-Bulletin",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 12 organizations near its Richland Parish",
+      "url": "https://www.knoe.com/2026/03/03/richland-parish-schools-organizations-receive-meta-data-center-community-action-grants/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 13 organizations near its Aiken",
+      "url": "https://www.postandcourier.com/aikenstandard/education/meta-data-center-community-grants-aiken/article_5d3a0d98-5bc5-43e8-8826-6a15992f9436.html",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 11 organizations near its Bowling Green",
+      "url": "https://bgindependentmedia.org/meta-awards-grants-to-11-nonprofits-and-schools/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 8 organizations near its Huntsville",
+      "url": "https://www.rocketcitynow.com/article/news/local/downtown-huntsville-inc-receives-meta-grant-drake-state-uah-huntsville-city-schools/525-6f9db882-9b0f-4d51-99eb-27e12ba5222d",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 15 organizations near its Altoona",
+      "url": "https://www.southeastpolk.org/sep-staff-earn-2026-meta-data-center-community-action-grants/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 14 organizations near its Prineville",
+      "url": "https://ktvz.com/news/theres-good-news/2026/03/17/meta-awards-edco-50k-grant-to-boost-rural-entrepreneurship-in-crook-and-jefferson-counties/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 13 organizations near its Los Lunas",
+      "url": "https://www.news-bulletin.com/news/community-databank-on-the-agenda/3041719",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 13 organizations near its Kansas City",
+      "url": "https://startlandnews.com/2026/03/meta-data-center-grants/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 13 organizations near its Cheyenne",
+      "url": "https://www.wyomingpublicmedia.org/arts-culture/2026-11-25/cheyenne-regional-medical-center-receives-25-000-grant-to-expand-reading-is-key-program",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 10 organizations near its Montgomery",
+      "url": "https://centralalabamainc.com/news-to-know/meta-community-action-grants-support-montgomery-county-nonprofits-and-schools/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 11 organizations near its Jeffersonville",
+      "url": "https://www.soinworks.com/southern-indiana-works-receives-2026-meta-data-center-community-action-grant/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 6 organizations near its Rosemount",
+      "url": "https://www.district196foundation.org/blog/district-196-foundation-receives-meta-community-action-grant-to-fuel-future-innovators",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 15 organizations near its Forest City",
+      "url": "https://www.rutherfordweekly.com/2026-meta-data-center-community-action-grants-recipients-announced-cms-15101",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta awards 2026 Community Action Grants to 12 organizations near its Gallatin",
+      "url": "https://monthavenarts.org/2026/03/meta-awards-major-community-action-grant-to-monthaven-arts-and-cultural-center-in-hendersonville-tenn/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Meta Henrico",
+      "url": "https://henricogives.org/data-center-community-action-grant/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Secondary source for: Google: $6B+ invested in Nevada",
+      "url": "https://nevadacef.org/google-announces-10-million-to-support-energy-innovation-and-affordability-in-nevada/",
+      "publisher": null,
+      "accessed": "2026-11-30"
+    }
+  ]
+}

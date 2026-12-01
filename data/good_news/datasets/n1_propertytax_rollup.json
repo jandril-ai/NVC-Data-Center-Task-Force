@@ -1,0 +1,401 @@
+{
+  "meta": {
+    "file": "good_news/datasets/n1_propertytax_rollup",
+    "description": "N1 – Bottom-up national roll-up of data center property tax (and in-lieu payments) documented from public sources – a FLOOR, not an estimate of the national total",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: N1_PropertyTax_RollUp",
+    "row_count": 26,
+    "fields": [
+      "state",
+      "jurisdiction",
+      "payer_s",
+      "year",
+      "measure",
+      "amount_usd",
+      "included_in_floor",
+      "type",
+      "source_url",
+      "note"
+    ],
+    "schema_version": "1.1",
+    "sheet": "N1_PropertyTax_RollUp",
+    "original_headers": {
+      "state": "State",
+      "jurisdiction": "Jurisdiction",
+      "payer_s": "Payer(s)",
+      "year": "Year",
+      "measure": "Measure",
+      "amount_usd": "Amount (US$)",
+      "included_in_floor": "Included in floor?",
+      "type": "Type",
+      "source_url": "Source URL",
+      "note": "Note"
+    },
+    "notes": [
+      "Method: one row per jurisdiction where an opened public source reports what data centers actually paid (or a county estimate of current annual payments). Years differ (2023–2026) because each jurisdiction reports on its own cycle; amounts are not inflation-adjusted. Rows marked N are documented but excluded (payer share not separable, increment-only, or outside the 2023–2025 window). Payments in lieu of tax (Oregon SIP, Ohio school compensation) are included because they replace property tax. Not included: state sales/use tax, BPOL, income taxes, utility taxes, and all jurisdictions without a public figure — so the true national total is far higher. Focused pass (2026-11-30): added IL (DeKalb, Elk Grove, Aurora), GA (Stanton Springs PILOT), NV (Apple, Reno memo) and TX (Microsoft, one Bexar site). Elk Grove/Aurora use a 3-year average because the source reports only a 2022–2024 total. Projected, anticipated, contracted-future and verbal all-tax estimates (Storey, Fayette, Columbia) are listed but excluded (N)."
+    ],
+    "summary_rows": [
+      {
+        "row": 30,
+        "label": "FLOOR TOTAL (rows marked Y)",
+        "values": {
+          "amount_usd": 1203574194
+        },
+        "formulas": {
+          "amount_usd": "=SUMIFS(F3:F28,G3:G28,\"Y\")"
+        }
+      },
+      {
+        "row": 31,
+        "label": "of which Virginia (rows marked Y)",
+        "values": {
+          "amount_usd": 1066418945
+        },
+        "formulas": {
+          "amount_usd": "=SUMIFS(F3:F28,G3:G28,\"Y\",A3:A28,\"VA\")"
+        }
+      },
+      {
+        "row": 32,
+        "label": "Jurisdictions included (count)",
+        "values": {
+          "amount_usd": 18
+        },
+        "formulas": {
+          "amount_usd": "=COUNTIF(G3:G28,\"Y\")"
+        }
+      },
+      {
+        "row": 33,
+        "label": "PwC modeled US property taxes attributable to the DC industry, 2024 (N4)",
+        "values": {
+          "amount_usd": 24900000000
+        },
+        "formulas": {}
+      },
+      {
+        "row": 34,
+        "label": "Documented floor as share of PwC modeled total",
+        "values": {
+          "amount_usd": 0.048336
+        },
+        "formulas": {
+          "amount_usd": "=F30/F33"
+        }
+      }
+    ]
+  },
+  "records": [
+    {
+      "state": "VA",
+      "jurisdiction": "Loudoun County",
+      "payer_s": "All data centers",
+      "year": "FY2025 (actual)",
+      "measure": "Computer-equipment (business personal property) tax on data centers",
+      "amount_usd": 699818945,
+      "included_in_floor": "Y",
+      "type": "Property tax – equipment",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue",
+      "note": "v1 DS1. Excludes DC real property, which Loudoun first shows separately in the FY2027 proposed budget ($417.7M); so this understates Loudoun."
+    },
+    {
+      "state": "VA",
+      "jurisdiction": "Prince William County",
+      "payer_s": "All data centers",
+      "year": "TY2024 (prelim.; realized FY2025)",
+      "measure": "Real property + computer equipment + furniture & fixtures (excludes $2.4M fees)",
+      "amount_usd": 291300000,
+      "included_in_floor": "Y",
+      "type": "Property tax – real + equipment",
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf",
+      "note": "v1 DS2: 144.2 + 123.9 + 23.2 ($M)."
+    },
+    {
+      "state": "VA",
+      "jurisdiction": "Fairfax County",
+      "payer_s": "20 data centers",
+      "year": "Current annual (2026)",
+      "measure": "Real estate + business personal property, county estimate",
+      "amount_usd": 72600000,
+      "included_in_floor": "Y",
+      "type": "Property tax – real + equipment",
+      "source_url": "https://www.fairfaxcounty.gov/topics/proposed-sale-county-owned-land-3",
+      "note": "County Stonecroft FAQ (v1 DS3)."
+    },
+    {
+      "state": "VA",
+      "jurisdiction": "City of Manassas",
+      "payer_s": "Brickyard data center",
+      "year": "2025",
+      "measure": "Real estate tax only",
+      "amount_usd": 1200000,
+      "included_in_floor": "Y",
+      "type": "Property tax – real",
+      "source_url": "https://cms9files.revize.com/manassasva/Communications/2025%20Press%20Releases/NR%20003%20-%20Brickyard%20Data%20Center.pdf",
+      "note": "v1 DS3; BPP not collectible while a bank is tenant. URL as recorded in v1 Source Log."
+    },
+    {
+      "state": "VA",
+      "jurisdiction": "Chesterfield County",
+      "payer_s": "3 operating Meadowville data centers",
+      "year": "2026 (estimate)",
+      "measure": "Estimated annual county tax revenue",
+      "amount_usd": 1500000,
+      "included_in_floor": "Y",
+      "type": "Property tax – mixed (estimate)",
+      "source_url": "https://www.vpm.org/news/2026-08-27/chesterfield-data-center-car-tax-cut-google-peanut-skye-loch-harris-ingle-christie/",
+      "note": "Supervisor estimate reported by VPM."
+    },
+    {
+      "state": "OR",
+      "jurisdiction": "Morrow County",
+      "payer_s": "Amazon Web Services",
+      "year": "2025 (reported)",
+      "measure": "Property taxes paid by AWS (three of five data centers still exempt)",
+      "amount_usd": 19000000,
+      "included_in_floor": "Y",
+      "type": "Property tax – real + equipment",
+      "source_url": "https://eastoregonian.com/2025/05/30/local-leaders-praise-data-centers-look-to-future/",
+      "note": "\"More than $19 million\"; floor value used."
+    },
+    {
+      "state": "OR",
+      "jurisdiction": "Wasco County / The Dalles",
+      "payer_s": "One new Google data center (SIP)",
+      "year": "2025",
+      "measure": "Property tax $1.55M + community service fee $2.5M + guaranteed annual payment $5.76M",
+      "amount_usd": 9810000,
+      "included_in_floor": "Y",
+      "type": "Property tax + SIP payments in lieu",
+      "source_url": "https://columbiacommunityconnection.com/the-dalles/critics-question-google-tax-breaks-as-new-data-center-delivers-98m-locally",
+      "note": "Only one of Google's The Dalles facilities."
+    },
+    {
+      "state": "WY",
+      "jurisdiction": "Laramie County / Cheyenne",
+      "payer_s": "Microsoft",
+      "year": "2025",
+      "measure": "Incremental property tax revenue",
+      "amount_usd": 11000000,
+      "included_in_floor": "Y",
+      "type": "Property tax",
+      "source_url": "https://cheyenneleads.org/wp-content/uploads/2026/06/Microsoft-Data-Center-Economic-Impact_CheyenneWY_FY26Q4.pdf",
+      "note": "Company/EDO summary."
+    },
+    {
+      "state": "WI",
+      "jurisdiction": "Village of Mount Pleasant",
+      "payer_s": "Microsoft",
+      "year": "2025",
+      "measure": "Property taxes paid to the village (TID 5)",
+      "amount_usd": 3800000,
+      "included_in_floor": "Y",
+      "type": "Property tax",
+      "source_url": "https://racinecountyeye.com/2026/06/24/microsoft-fairwater-datacenter/",
+      "note": "Village figure reported by Racine County Eye."
+    },
+    {
+      "state": "AZ",
+      "jurisdiction": "Maricopa County (Phoenix region)",
+      "payer_s": "Microsoft",
+      "year": "2023",
+      "measure": "Local property tax",
+      "amount_usd": 5000000,
+      "included_in_floor": "Y",
+      "type": "Property tax",
+      "source_url": "https://local.microsoft.com/wp-content/uploads/2025/07/Phoenix-AZ-Infographic-Final.pdf",
+      "note": "Company infographic."
+    },
+    {
+      "state": "OH",
+      "jurisdiction": "New Albany cluster school districts",
+      "payer_s": "Data centers in the New Albany cluster",
+      "year": "2024",
+      "measure": "School district revenue: Licking Heights $2.67M + Johnstown-Monroe $2.50M + New Albany-Plain $1.93M",
+      "amount_usd": 7100000,
+      "included_in_floor": "Y",
+      "type": "Property tax / TIF school compensation",
+      "source_url": "https://futurereadyohio.org/taxes/",
+      "note": "Industry advocacy source; excludes the $10M \"generated in New Albany for the city\" (not specified as property tax)."
+    },
+    {
+      "state": "OH",
+      "jurisdiction": "Marysville schools",
+      "payer_s": "Amazon Web Services",
+      "year": "2025",
+      "measure": "Payments to local schools",
+      "amount_usd": 800000,
+      "included_in_floor": "Y",
+      "type": "Property tax / school payments",
+      "source_url": "https://futurereadyohio.org/taxes/",
+      "note": "\"Nearly $800,000 per year\"; industry advocacy source."
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "Grant County",
+      "payer_s": "Top-10 taxpayers (7 of 10 are data centers)",
+      "year": "2025",
+      "measure": "Taxes paid by Grant County top-10 taxpayers",
+      "amount_usd": 54267353,
+      "included_in_floor": "N",
+      "type": "Property tax – mixed payers",
+      "source_url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf",
+      "note": "Excluded: data-center share not separable from the 3 non-DC top-10 taxpayers."
+    },
+    {
+      "state": "VA",
+      "jurisdiction": "Henrico County",
+      "payer_s": "Data centers",
+      "year": "FY2026 (budget estimate)",
+      "measure": "Additional revenue from raising DC computer-equipment rate to $2.60",
+      "amount_usd": 13600000,
+      "included_in_floor": "N",
+      "type": "Property tax – equipment (increment only)",
+      "source_url": "https://henrico.gov/news/2025/02/henricos-proposed-budget-offers-sweeping-tax-relief-for-homeowners-businesses/",
+      "note": "Excluded: increment only, not total DC revenue (total not published)."
+    },
+    {
+      "state": "IA",
+      "jurisdiction": "Pottawattamie County",
+      "payer_s": "Google",
+      "year": "2013",
+      "measure": "County property taxes paid by Google",
+      "amount_usd": 900000,
+      "included_in_floor": "N",
+      "type": "Property tax",
+      "source_url": "https://www.iowapublicradio.org/ipr-news/2014-06-25/data-centers-in-iowa-are-the-incentives-worth-it",
+      "note": "Excluded: outside the 2023-2025 window."
+    },
+    {
+      "state": "NC",
+      "jurisdiction": "Catawba County",
+      "payer_s": "Apple",
+      "year": "2018",
+      "measure": "Net county property tax after incentive rebate ($6.2M bill − $4.8M rebate)",
+      "amount_usd": 1300000,
+      "included_in_floor": "N",
+      "type": "Property tax (net of rebate)",
+      "source_url": "https://www.newsobserver.com/news/business/article214062219.html",
+      "note": "Excluded: outside the 2023-2025 window."
+    },
+    {
+      "state": "IL",
+      "jurisdiction": "City of DeKalb (all local taxing bodies)",
+      "payer_s": "Meta",
+      "year": "2025",
+      "measure": "Property taxes paid by Meta to all DeKalb taxing bodies",
+      "amount_usd": 30411915,
+      "included_in_floor": "Y",
+      "type": "Property tax",
+      "source_url": "https://www.cityofdekalb.com/1620/Meta-Tax-Impact",
+      "note": "City \"Meta Tax Impact\" page; CUSD 428 is the largest recipient. See N9."
+    },
+    {
+      "state": "IL",
+      "jurisdiction": "Elk Grove Village",
+      "payer_s": "~20 data centers",
+      "year": "2022–2024 (3-yr average)",
+      "measure": "Data center property taxes, 3-yr total $88.7M ÷ 3",
+      "amount_usd": 29566667,
+      "included_in_floor": "Y",
+      "type": "Property tax (59% to TIF funds)",
+      "source_url": "https://ler.illinois.edu/wp-content/uploads/2026/11/Data-Center-Case-Studies-Report-1.pdf",
+      "note": "Derived average (annual split not published). Climate Jobs Institute (UIUC), Nov 2026."
+    },
+    {
+      "state": "IL",
+      "jurisdiction": "City of Aurora",
+      "payer_s": "Data centers",
+      "year": "2022–2024 (3-yr average)",
+      "measure": "Data center property taxes, 3-yr total $5.6M ÷ 3",
+      "amount_usd": 1866667,
+      "included_in_floor": "Y",
+      "type": "Property tax (64% to schools)",
+      "source_url": "https://ler.illinois.edu/wp-content/uploads/2026/11/Data-Center-Case-Studies-Report-1.pdf",
+      "note": "Derived average (annual split not published). Climate Jobs Institute (UIUC), Nov 2026."
+    },
+    {
+      "state": "GA",
+      "jurisdiction": "Stanton Springs JDA (Jasper, Morgan, Newton, Walton)",
+      "payer_s": "Meta",
+      "year": "April 2026",
+      "measure": "Payment in lieu of taxes paid by Meta",
+      "amount_usd": 8000000,
+      "included_in_floor": "Y",
+      "type": "Payment in lieu of taxes",
+      "source_url": "https://www.i20jda.com/uploads/7/5/0/2/75024267/jda_quarterly_report_q2_2026.pdf",
+      "note": "Distributed to the four counties and school boards (school boards ~$4.44M; see N9)."
+    },
+    {
+      "state": "NV",
+      "jurisdiction": "Washoe County / City of Reno",
+      "payer_s": "Apple",
+      "year": "TY2024",
+      "measure": "Real property taxes, Washoe data center + downtown Reno warehouse (none abated)",
+      "amount_usd": 4400000,
+      "included_in_floor": "Y",
+      "type": "Property tax – real",
+      "source_url": "https://reno.gov/Documents/Government/Departments/Finance/Property%20Tax/Governors%20Office%20of%20Economic%20Development%20GOED%20Abatements%20Overview.pdf?t=202604091724140",
+      "note": "Includes the Reno warehouse (not separable). Personal property largely abated."
+    },
+    {
+      "state": "TX",
+      "jurisdiction": "Bexar County / San Antonio",
+      "payer_s": "Microsoft",
+      "year": "2023",
+      "measure": "Taxes owed on one 94-acre Lambda Drive data center plot (BCAD)",
+      "amount_usd": 6400000,
+      "included_in_floor": "Y",
+      "type": "Property tax",
+      "source_url": "https://sanantonioreport.org/with-ut-sale-cluster-of-data-centers-on-west-side-continues-to-grow/",
+      "note": "One Microsoft site only; other West Side campuses not included."
+    },
+    {
+      "state": "NV",
+      "jurisdiction": "Storey County",
+      "payer_s": "Data centers (Switch, Google, others)",
+      "year": "2026 (statement)",
+      "measure": "\"About $15–16 million a year\" paid to the county (commissioner, all taxes)",
+      "amount_usd": 15000000,
+      "included_in_floor": "N",
+      "type": "Mixed taxes (verbal estimate)",
+      "source_url": "https://www.kolotv.com/2026/11/05/storey-county-commissioner-defends-data-center-growth-cites-revenue-necessary-budgeting/",
+      "note": "Excluded: verbal estimate, mixed tax types; Switch alone paid $9M+ in 2025–26 (Fox Reno)."
+    },
+    {
+      "state": "GA",
+      "jurisdiction": "Fayette County Schools",
+      "payer_s": "QTS",
+      "year": "FY2027 (projected)",
+      "measure": "Expected revenue from QTS data center",
+      "amount_usd": 40000000,
+      "included_in_floor": "N",
+      "type": "Property tax (projected)",
+      "source_url": "https://www.fayette-news.net/news/superintendent-projects-40-million-in-funds-from-qts/article_19a880d1-3c9b-464e-8258-f5d6799656a9.html",
+      "note": "Excluded: projection, not yet collected."
+    },
+    {
+      "state": "GA",
+      "jurisdiction": "Fayette County",
+      "payer_s": "QTS (data center-related)",
+      "year": "2026 (anticipated)",
+      "measure": "Anticipated data center-related revenue, mainly personal property",
+      "amount_usd": 7700000,
+      "included_in_floor": "N",
+      "type": "Property tax (anticipated)",
+      "source_url": "https://www.fayettecountyga.gov/Documents/Government/Board%20of%20Commissioners/Agendas%20And%20Minutes/2026/Agenda%20of%20Actions/10-15-2026%20Special%20Called%20Millage%20Rate%20Action%20Agenda.pdf?t=202610191045190",
+      "note": "Excluded: anticipated; treated by county as one-time revenue."
+    },
+    {
+      "state": "GA",
+      "jurisdiction": "Columbia County",
+      "payer_s": "Google",
+      "year": "future, 7 years",
+      "measure": "Annual payment to county under development authority deal",
+      "amount_usd": 40000000,
+      "included_in_floor": "N",
+      "type": "Payment in lieu (contracted, future)",
+      "source_url": "https://www.wrdw.com/2026/08/28/columbia-county-development-authority-finalizing-deal-with-google-property-tax-relief/",
+      "note": "Excluded: future payments; ~$5M/yr more to the development authority."
+    }
+  ]
+}

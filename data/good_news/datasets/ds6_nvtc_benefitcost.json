@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "file": "good_news/datasets/ds6_nvtc_benefitcost",
+    "description": "Inputs from the NVTC 2024 Data Center Report (Mangum Economics), benefit-cost section and economic contribution tables. Cost of services = resident DC employees × residents per employee × locally funded spending per resident (reproduced on KPIs tab). Industry-sponsored study.",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: DS6_NVTC_BenefitCost",
+    "row_count": 23,
+    "fields": [
+      "geography",
+      "input_output",
+      "value",
+      "source_url"
+    ],
+    "schema_version": "1.1",
+    "sheet": "DS6_NVTC_BenefitCost",
+    "original_headers": {
+      "geography": "Geography",
+      "input_output": "Input / output",
+      "value": "Value",
+      "source_url": "Source URL"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "geography": "Loudoun",
+      "input_output": "DC employment (2022)",
+      "value": 5400,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Loudoun",
+      "input_output": "Share of DC employees living outside county",
+      "value": 0.657,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Loudoun",
+      "input_output": "DC employees residing in county",
+      "value": 1852,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Loudoun",
+      "input_output": "Residents per employee",
+      "value": 3.02,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Loudoun",
+      "input_output": "Locally funded spending per resident ($)",
+      "value": 4612,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Loudoun",
+      "input_output": "Estimated cost of services ($M, NVTC)",
+      "value": 25.8,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Loudoun",
+      "input_output": "DC local tax revenue ($M, 2022, NVTC)",
+      "value": 663,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Loudoun",
+      "input_output": "Benefit-cost ratio (NVTC)",
+      "value": "25.7 : 1",
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Prince William",
+      "input_output": "DC employment (2022)",
+      "value": 2300,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Prince William",
+      "input_output": "Share of DC employees living outside county",
+      "value": 0.655,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Prince William",
+      "input_output": "DC employees residing in county",
+      "value": 794,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Prince William",
+      "input_output": "Residents per employee",
+      "value": 3.13,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Prince William",
+      "input_output": "Locally funded spending per resident ($)",
+      "value": 3566,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Prince William",
+      "input_output": "Estimated cost of services ($M, NVTC)",
+      "value": 8.9,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Prince William",
+      "input_output": "DC local tax revenue ($M, 2022, NVTC)",
+      "value": 114.3,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Prince William",
+      "input_output": "Benefit-cost ratio (NVTC)",
+      "value": "12.9 : 1",
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Northern Virginia",
+      "input_output": "DC operations jobs (2023)",
+      "value": 10420,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Northern Virginia",
+      "input_output": "DC construction jobs (2023)",
+      "value": 12340,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Northern Virginia",
+      "input_output": "Total jobs supported (direct+indirect+induced, 2023)",
+      "value": 59140,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Northern Virginia",
+      "input_output": "Economic output supported ($B, 2023)",
+      "value": 26.6,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Northern Virginia",
+      "input_output": "Local tax revenue from DCs ($B, 2022)",
+      "value": 1.3,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Virginia",
+      "input_output": "Local tax revenue from DCs ($B, 2022)",
+      "value": 1.5,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    },
+    {
+      "geography": "Northern Virginia",
+      "input_output": "DC share of NoVA commercial construction workforce",
+      "value": 0.22,
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    }
+  ]
+}

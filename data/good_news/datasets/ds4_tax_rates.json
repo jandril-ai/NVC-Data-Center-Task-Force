@@ -1,0 +1,315 @@
+{
+  "meta": {
+    "file": "good_news/datasets/ds4_tax_rates",
+    "description": "Tax rate histories. Loudoun TY = calendar tax year (ACFR Table G). Prince William real property by fiscal year (ACFR Table 8); PWC computer equipment rate history from the 2024 Data Center Revenue Report. PWC raised its data center computer equipment rate sharply from 2020 onward; part of PWC revenue growth reflects these increases (see Methodology).",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: DS4_Tax_Rates",
+    "row_count": 41,
+    "fields": [
+      "locality",
+      "year",
+      "rate",
+      "value",
+      "source_url"
+    ],
+    "schema_version": "1.1",
+    "sheet": "DS4_Tax_Rates",
+    "original_headers": {
+      "locality": "Locality",
+      "year": "Year",
+      "rate": "Rate",
+      "value": "Value",
+      "source_url": "Source URL"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "locality": "Loudoun",
+      "year": "TY2016",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.145,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2017",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.125,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2018",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.085,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2019",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.045,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2020",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.035,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2021",
+      "rate": "Real property ($/100 AV)",
+      "value": 0.98,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2022",
+      "rate": "Real property ($/100 AV)",
+      "value": 0.89,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2023",
+      "rate": "Real property ($/100 AV)",
+      "value": 0.875,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2024",
+      "rate": "Real property ($/100 AV)",
+      "value": 0.865,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2025",
+      "rate": "Real property ($/100 AV)",
+      "value": 0.805,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2026",
+      "rate": "Real property ($/100 AV)",
+      "value": 0.805,
+      "source_url": "https://www.loudoun.gov/6409/Tax-Revenues-County-Budget"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2016",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.122,
+      "source_url": "https://emma.msrb.org/P11908411.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2017",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.122,
+      "source_url": "https://emma.msrb.org/P11908411.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2018",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.125,
+      "source_url": "https://emma.msrb.org/P11908411.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2019",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.125,
+      "source_url": "https://emma.msrb.org/P11908411.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2020",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.125,
+      "source_url": "https://emma.msrb.org/P11908411.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2021",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.125,
+      "source_url": "https://emma.msrb.org/P11908411.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2022",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.115,
+      "source_url": "https://emma.msrb.org/P11908411.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2023",
+      "rate": "Real property ($/100 AV)",
+      "value": 1.03,
+      "source_url": "https://emma.msrb.org/P11908411.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2024",
+      "rate": "Real property ($/100 AV)",
+      "value": 0.966,
+      "source_url": "https://emma.msrb.org/P11908411.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2025",
+      "rate": "Real property ($/100 AV)",
+      "value": 0.92,
+      "source_url": "https://emma.msrb.org/P11908411.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2026",
+      "rate": "Real property ($/100 AV)",
+      "value": 0.906,
+      "source_url": "https://www.pwcva.gov/assets/2025-07/Adopted%20Revenue%20FY26-FY30_Final%20Draft_V2_6.30.2025.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "TY2013",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 1.25,
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "TY2014",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 1.25,
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "TY2015",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 1.25,
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "TY2016",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 1.25,
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "TY2017",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 1.25,
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "TY2018",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 1.25,
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "TY2019",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 1.25,
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "TY2020",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 1.35,
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "TY2021",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 1.5,
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "TY2022",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 1.65,
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "TY2023",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 2.15,
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "TY2024",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 3.7,
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2026",
+      "rate": "Computer equipment – data centers ($/100 AV)",
+      "value": 4.15,
+      "source_url": "https://www.pwcva.gov/assets/2025-07/Adopted%20Revenue%20FY26-FY30_Final%20Draft_V2_6.30.2025.pdf"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2016-2022",
+      "rate": "Computer equipment ($/100 AV)",
+      "value": 4.2,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2023-2025",
+      "rate": "Computer equipment ($/100 AV)",
+      "value": 4.15,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "TY2025 → TY2026",
+      "rate": "Vehicle personal property ($/100 AV)",
+      "value": "4.15 → 3.09 (2.94 planned TY2027)",
+      "source_url": "https://www.loudoun.gov/6409/Tax-Revenues-County-Budget"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "FY2025",
+      "rate": "Vehicle license fee ($)",
+      "value": "25 → 0",
+      "source_url": "https://www.loudoun.gov/6409/Tax-Revenues-County-Budget"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2025 → FY2026",
+      "rate": "Vehicle personal property ($/100 AV)",
+      "value": "3.70 → 3.50 (first cut since 1990)",
+      "source_url": "https://www.pwcva.gov/assets/2025-07/Adopted%20Revenue%20FY26-FY30_Final%20Draft_V2_6.30.2025.pdf"
+    },
+    {
+      "locality": "Prince William",
+      "year": "2025 (planned)",
+      "rate": "Meals tax",
+      "value": "4% → 3%",
+      "source_url": "https://www.pwcva.gov/assets/2025-07/Adopted%20Revenue%20FY26-FY30_Final%20Draft_V2_6.30.2025.pdf"
+    }
+  ]
+}

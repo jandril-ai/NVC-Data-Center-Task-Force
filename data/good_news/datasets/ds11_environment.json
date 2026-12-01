@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "file": "good_news/datasets/ds11_environment",
+    "description": "Environmental co-benefits. Data centers also carry environmental costs (power demand, generator emissions, water use); this tab lists only documented co-benefits.",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: DS11_Environment",
+    "row_count": 11,
+    "fields": [
+      "geography",
+      "date",
+      "measure",
+      "value",
+      "source_url"
+    ],
+    "schema_version": "1.1",
+    "sheet": "DS11_Environment",
+    "original_headers": {
+      "geography": "Geography",
+      "date": "Date",
+      "measure": "Measure",
+      "value": "Value",
+      "source_url": "Source URL"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "geography": "Loudoun",
+      "date": "2025",
+      "measure": "Reclaimed water delivered by Loudoun Water (to ~40 customers incl. data centers)",
+      "value": "750+ million gallons",
+      "source_url": "https://www.loudoun.gov/6402/Water-Considerations"
+    },
+    {
+      "geography": "Stafford",
+      "date": "Current",
+      "measure": "Reclaimed water policy: county may deny potable connections to DCs that can connect to reclaimed system",
+      "value": "Policy",
+      "source_url": "https://utilities.staffordcountyva.gov/your_water/reclaimed_water.php"
+    },
+    {
+      "geography": "Stafford",
+      "date": "Current",
+      "measure": "Estimated savings to Stafford Utilities from DC-funded reclaimed projects",
+      "value": "$50M+",
+      "source_url": "https://utilities.staffordcountyva.gov/your_water/reclaimed_water.php"
+    },
+    {
+      "geography": "Stafford",
+      "date": "2025",
+      "measure": "Amazon & STACK investment in Aquia WWTP reuse upgrade (company-reported)",
+      "value": "$300M+",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news"
+    },
+    {
+      "geography": "Rappahannock watershed",
+      "date": "2025",
+      "measure": "Amazon & STACK gift to Friends of the Rappahannock",
+      "value": "$1,000,000",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news"
+    },
+    {
+      "geography": "Fairfax",
+      "date": "2025-04",
+      "measure": "Native trees & shrubs planted by Amazon volunteers (Fairfax ReLeaf)",
+      "value": 200,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us"
+    },
+    {
+      "geography": "Loudoun",
+      "date": "2025-04",
+      "measure": "Trees planted by Amazon volunteers (Willowsford Conservancy)",
+      "value": 530,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us"
+    },
+    {
+      "geography": "Prince William",
+      "date": "2024-10",
+      "measure": "Trees planted at Bristoe Station Heritage Park (AWS/KPWB) (+50 given away)",
+      "value": 100,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us"
+    },
+    {
+      "geography": "Culpeper",
+      "date": "2026-04",
+      "measure": "Native trees at new Rixeyville public green space (Amazon/Friends of the Rappahannock)",
+      "value": 60,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news"
+    },
+    {
+      "geography": "Belmont Innovation Campus (Loudoun)",
+      "date": "2024-04",
+      "measure": "Enlarged buffers along Goose Creek and environmental protections (proffer)",
+      "value": "Qualitative",
+      "source_url": "https://www.loudoun.gov/ArchiveCenter/ViewFile/Item/13812"
+    },
+    {
+      "geography": "Virginia",
+      "date": "2022",
+      "measure": "Solar farms owned by Amazon in Virginia (NVTC 2024 report)",
+      "value": "18 projects",
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf"
+    }
+  ]
+}

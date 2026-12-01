@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "file": "good_news/datasets/ds10_community_investment",
+    "description": "Dollar amounts of company community investments found in anecdotes (grants, donations, cash contributions). Not exhaustive: many companies do not publish local giving totals. Infrastructure, tax payments and land value are excluded from the total. Totals on KPIs tab.",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: DS10_Community_Investment",
+    "row_count": 19,
+    "fields": [
+      "date",
+      "company",
+      "item",
+      "county",
+      "amount_usd",
+      "counted_in_total",
+      "note",
+      "source_url"
+    ],
+    "schema_version": "1.1",
+    "sheet": "DS10_Community_Investment",
+    "original_headers": {
+      "date": "Date",
+      "company": "Company",
+      "item": "Item",
+      "county": "County",
+      "amount_usd": "Amount ($)",
+      "counted_in_total": "Counted in total?",
+      "note": "Note",
+      "source_url": "Source URL"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "date": "c. 2023 (undated page)",
+      "company": "Microsoft",
+      "item": "Microsoft funds STEM kits, Datacenter Academy scholarships and food pantry support in Loudoun and Prince William",
+      "county": "Loudoun; Prince William",
+      "amount_usd": null,
+      "counted_in_total": "No",
+      "note": "Dollar amounts not disclosed",
+      "source_url": "https://local.microsoft.com/blog/northern-virginia-community-investments/"
+    },
+    {
+      "date": "2026-11-18",
+      "company": "Amazon / AWS (Built Together)",
+      "item": "Amazon to cover community college costs for students at NOVA and seven other Virginia colleges",
+      "county": "Regional (NOVA, Germanna, Laurel Ridge serve Phase 1 counties)",
+      "amount_usd": null,
+      "counted_in_total": "No",
+      "note": "'Tens of millions' statewide; not quantified",
+      "source_url": "https://virginiabusiness.com/amazon-to-pay-tuition-for-thousands-of-virginia-community-college-students/"
+    },
+    {
+      "date": "2026-10-20",
+      "company": "Amazon Data Services / AWS",
+      "item": "Amazon drops GWU-campus data center plan, donates 25 acres and $5M for housing in Loudoun",
+      "county": "Loudoun",
+      "amount_usd": 5000000,
+      "counted_in_total": "Yes",
+      "note": "$5M cash to Housing Fund (land valued at ~$65M not included in cash total)",
+      "source_url": "https://www.loudounnow.com/news/amazon-donates-25-acres-of-gwu-campus-to-loudoun-pledges-no-data-centers/article_d991240d-5176-4acf-ae84-f23e0dc8e2b3.html"
+    },
+    {
+      "date": "2026-08-18",
+      "company": "Amazon",
+      "item": "Amazon Rappahannock Region Community Fund grows to $350,000 and adds Culpeper County",
+      "county": "Stafford; Culpeper (plus Spotsylvania, Caroline, Louisa)",
+      "amount_usd": 350000,
+      "counted_in_total": "No",
+      "note": "Five-county fund; only part flows to Stafford/Culpeper (allocation not published); excluded from NoVA total",
+      "source_url": "https://www.cfrrr.org/amazon-rappahannock-region-community-fund-announces-350000-in-grants-to-support-local-nonprofits/"
+    },
+    {
+      "date": "2026-07-22",
+      "company": "QTS Data Centers",
+      "item": "QTS gives $1 million and becomes title partner of the Northern Virginia Science Center",
+      "county": "Loudoun",
+      "amount_usd": 1000000,
+      "counted_in_total": "Yes",
+      "note": null,
+      "source_url": "https://www.insidenova.com/news/loudoun/qts-data-centers-to-be-title-partner-of-future-northern-virginia-science-center-in-loudoun/article_580f6a67-70f1-4c47-bbbe-0054fcec3353.html"
+    },
+    {
+      "date": "2026-02-16",
+      "company": "Amazon (InCommunities)",
+      "item": "Amazon Loudoun County Community Fund awards $150,000 to 18 local nonprofits",
+      "county": "Loudoun",
+      "amount_usd": 150000,
+      "counted_in_total": "Yes",
+      "note": null,
+      "source_url": "https://communityfoundationlf.org/18-local-nonprofits-awarded-grants-to-expand-community-impact-across-loudoun-county/"
+    },
+    {
+      "date": "2026-02 (award cycle)",
+      "company": "Amazon (InCommunities)",
+      "item": "Amazon Prince William County Community Fund selects 17 nonprofits for 2025-26 grants",
+      "county": "Prince William",
+      "amount_usd": null,
+      "counted_in_total": "No",
+      "note": "Total not published on page",
+      "source_url": "https://pwccfoundation.org/community-fund"
+    },
+    {
+      "date": "2026 (page reviewed Nov 2026)",
+      "company": "Equinix / Equinix Foundation",
+      "item": "Equinix has committed $411,000+ to Loudoun education and runs data center career pathways in local schools",
+      "county": "Loudoun",
+      "amount_usd": 411202,
+      "counted_in_total": "Yes",
+      "note": null,
+      "source_url": "https://equinixtogether.com/ashburn/"
+    },
+    {
+      "date": "2025-12-08",
+      "company": "Amazon / STACK Infrastructure",
+      "item": "Amazon and STACK give $1 million to Friends of the Rappahannock, fund $300M+ water reuse upgrade in Stafford",
+      "county": "Stafford (and Rappahannock watershed)",
+      "amount_usd": 1000000,
+      "counted_in_total": "Yes",
+      "note": "$1M grant counted; $300M+ infrastructure listed in Infrastructure inventory, not in grant total",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news"
+    },
+    {
+      "date": "2025-11-13",
+      "company": "Amazon (InCommunities)",
+      "item": "Amazon launches $150,000 community fund for Loudoun nonprofits",
+      "county": "Loudoun",
+      "amount_usd": null,
+      "counted_in_total": "No",
+      "note": "Same $150K as the Feb 2026 awards; not double counted",
+      "source_url": "https://loudounpossible.com/blog/amazon-launches-150000-loudoun-county-community-fund-to-support-local-nonprofits"
+    },
+    {
+      "date": "2025-08-18",
+      "company": "Digital Realty",
+      "item": "Digital Realty donates $98,300 to Ashburn Volunteer Fire and Rescue",
+      "county": "Loudoun",
+      "amount_usd": 98300,
+      "counted_in_total": "Yes",
+      "note": null,
+      "source_url": "https://www.loudounnow.com/giving_back/digital-realty-donates-98k-to-ashburn-vfrd/article_2b4d324a-991f-40f3-b059-4bc93c682bd9.html"
+    },
+    {
+      "date": "2024-10-16",
+      "company": "Amazon Web Services",
+      "item": "AWS InCommunities Fund awards $400,000+ to 48 projects in Stafford and nearby counties",
+      "county": "Stafford (plus Caroline, Spotsylvania, Louisa)",
+      "amount_usd": 400000,
+      "counted_in_total": "No",
+      "note": "Four-county total; Stafford share not published; excluded from NoVA total",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us"
+    },
+    {
+      "date": "2024-03-21",
+      "company": "Google",
+      "item": "Deloitte study: Google's Loudoun data centers add ~$1.1B a year to county GDP; $2.4M in local grants",
+      "county": "Loudoun",
+      "amount_usd": 2400000,
+      "counted_in_total": "Yes",
+      "note": "Cumulative 2017-2022 Google.org grants in Loudoun (company-reported)",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/5-ways-googles-data-centers-support-loudoun-county/"
+    },
+    {
+      "date": "2024-03-20",
+      "company": "Amazon Web Services",
+      "item": "AWS gives $500,000 to the Northern Virginia Science Center",
+      "county": "Loudoun",
+      "amount_usd": 500000,
+      "counted_in_total": "Yes",
+      "note": null,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us?p=aws-donates-500-000-to-support-the-northern-virginia-science-centers-launch-the-future-campaign"
+    },
+    {
+      "date": "2024-02-01",
+      "company": "Google",
+      "item": "Google grant lets 20 more Prince William students join GMU's college-prep Early Identification Program",
+      "county": "Prince William",
+      "amount_usd": 55000,
+      "counted_in_total": "Yes",
+      "note": null,
+      "source_url": "https://www.pwcs.edu/news/2024/02/early_identification_program_receives_spark_grant"
+    },
+    {
+      "date": "2023-08-11",
+      "company": "QTS Data Centers",
+      "item": "QTS donates $20,000 to send Greater Manassas baseball team to World Series",
+      "county": "Prince William (Manassas)",
+      "amount_usd": 20000,
+      "counted_in_total": "Yes",
+      "note": null,
+      "source_url": "https://wtop.com/virginia/2023/08/va-data-center-gives-20k-to-help-greater-manassas-baseball-league-team-afford-world-series-trip/"
+    },
+    {
+      "date": "2023-03-22",
+      "company": "Amazon Web Services",
+      "item": "AWS gives $300,000 to NOVA for data center career programs",
+      "county": "Regional (Loudoun / Prince William / Fairfax)",
+      "amount_usd": 300000,
+      "counted_in_total": "Yes",
+      "note": null,
+      "source_url": "https://www.nvcc.edu/about/news/press-releases/2023/aws-data-center.html"
+    },
+    {
+      "date": "2021-03-24",
+      "company": "Equinix",
+      "item": "Equinix launches Digital Infrastructure Scholarship at NOVA",
+      "county": "Regional (Loudoun / Prince William / Fairfax)",
+      "amount_usd": 25000,
+      "counted_in_total": "Yes",
+      "note": null,
+      "source_url": "https://loudounpossible.com/blog/equinix-digital-infrastructure-scholarship-program-launches-at-nova"
+    },
+    {
+      "date": "2019-06-05",
+      "company": "Google",
+      "item": "Google gives $200,000 to Loudoun Education Foundation and Community Foundation",
+      "county": "Loudoun",
+      "amount_usd": 200000,
+      "counted_in_total": "No",
+      "note": "Included within Google's $2.4M 2017-2022 total; excluded from sum to avoid double counting",
+      "source_url": "https://communityfoundationlf.org/google-confirms-1-2b-investment-in-northern-va-gives-200k-to-local-organizations/"
+    }
+  ]
+}

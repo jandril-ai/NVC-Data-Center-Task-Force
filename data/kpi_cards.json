@@ -1,0 +1,498 @@
+{
+  "_about": "Curated KPI cards for the dashboard. Hand-maintained. headline_value/label/context/caveat are display copy; kpi_key links to data/good_news/kpis.json and expected_value is the workbook value this copy was written for. The exporter merges the live KPI record into data/kpi_cards.json and warns if the value changes.",
+  "nova_cards": [
+    {
+      "id": "loudoun-general-fund-share",
+      "order": 1,
+      "group": "nova_cards",
+      "headline_value": "40%",
+      "label": "of Loudoun County's proposed FY2027 General Fund revenue comes from data centers",
+      "context": "$1.30 billion of $3.22 billion",
+      "geography": "Loudoun County",
+      "period": "FY2027 (proposed budget)",
+      "badge": "Derived",
+      "caveat": "Proposed budget, not actuals. Data center computer-equipment tax ($879.1M) plus data center real property tax ($417.7M), divided by total General Fund revenue ($3.22B). The county itself quoted 38% for the FY2026 adopted budget.",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF",
+      "source_label": "Loudoun County FY2027 Proposed Budget, General Fund Revenue",
+      "dataset_refs": [
+        "ds1_loudoun_dc_revenue"
+      ],
+      "chart": "loudoun_revenue_trend",
+      "kpi_key": "data_center_share_of_general_fund_revenue_loudoun_fy2027_proposed",
+      "expected_value": 0.403,
+      "supporting_kpi_keys": [
+        "data_center_revenue_computer_equipment_real_property_proposed_budget_loudoun_fy2027_propos"
+      ],
+      "kpi": {
+        "kpi": "Data center share of General Fund revenue",
+        "value": 0.403,
+        "value_raw": "0.403",
+        "unit": "%",
+        "geography": "Loudoun",
+        "year": "FY2027 (proposed)",
+        "derived_or_quoted": "Derived",
+        "label_type": "derived",
+        "derivation": "1,296,760,810 ÷ 3,219,688,368 (DS1_Loudoun_DC_Revenue). County quoted 38% for FY2026.",
+        "dataset_refs": [
+          "ds1_loudoun_dc_revenue"
+        ],
+        "source_url": "https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF",
+        "source_ref": null,
+        "is_estimate": false,
+        "is_projection": false
+      }
+    },
+    {
+      "id": "loudoun-rate-equivalent",
+      "order": 2,
+      "group": "nova_cards",
+      "headline_value": "66¢",
+      "label": "Data center revenue equals 66 cents on Loudoun's real estate tax rate (per $100 of assessed value)",
+      "context": "About $5,213 a year on the average Loudoun home (illustrative)",
+      "geography": "Loudoun County",
+      "period": "FY2026",
+      "badge": "Quoted",
+      "caveat": "Figure from the county's FY2026 budget presentation. The $5,213 estimate multiplies 66 cents by the TY2025 average assessment ($789,800). It shows the scale of the revenue, not a guaranteed saving: budgets and rates would all change without data centers.",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/213222/FY-2026-Proposed-Budget-Presentation",
+      "source_label": "Loudoun County FY2026 Proposed Budget Presentation",
+      "dataset_refs": [
+        "ds1_loudoun_dc_revenue"
+      ],
+      "chart": null,
+      "kpi_key": "data_center_revenue_equivalent_on_the_real_property_tax_rate_loudoun_fy2026",
+      "expected_value": 0.66,
+      "supporting_kpi_keys": [
+        "illustrative_tax_offset_for_the_average_loudoun_homeowner_estimate_loudoun_ty2025"
+      ],
+      "kpi": {
+        "kpi": "Data center revenue equivalent on the real property tax rate",
+        "value": 0.66,
+        "value_raw": "0.66",
+        "unit": "$ per $100 AV (66 cents)",
+        "geography": "Loudoun",
+        "year": "FY2026",
+        "derived_or_quoted": "Quoted",
+        "label_type": "quoted",
+        "derivation": "County slide (DS1_Loudoun_DC_Revenue). Cross-check: FY2027 DC revenue 1,296.8M ÷ $19.4M per cent ≈ 67 cents",
+        "dataset_refs": [
+          "ds1_loudoun_dc_revenue"
+        ],
+        "source_url": "https://www.loudoun.gov/DocumentCenter/View/213222/FY-2026-Proposed-Budget-Presentation",
+        "source_ref": null,
+        "is_estimate": false,
+        "is_projection": false
+      }
+    },
+    {
+      "id": "loudoun-rate-cut",
+      "order": 3,
+      "group": "nova_cards",
+      "headline_value": "−34¢",
+      "label": "Cut in Loudoun's real estate tax rate since 2016, which the county credits to data center revenue",
+      "context": "$1.145 → $0.805 per $100 of assessed value (−29.7%), 2016–2026",
+      "geography": "Loudoun County",
+      "period": "TY2016 → TY2026",
+      "badge": "Derived",
+      "caveat": "Rising assessments offset much of the rate cut for many homeowners: the average residential bill went from $6,337 (TY2024) to $6,280 (TY2025).",
+      "source_url": "https://www.loudoun.gov/6409/Tax-Revenues-County-Budget",
+      "source_label": "Loudoun County ACFR FY2025 (Table G) and Tax Revenues page",
+      "dataset_refs": [
+        "ds4_tax_rates"
+      ],
+      "chart": "tax_rate_history",
+      "kpi_key": "real_property_tax_rate_reduction_since_ty2016_loudoun_ty2016_to_ty2026",
+      "expected_value": 0.34,
+      "supporting_kpi_keys": [
+        "illustrative_annual_saving_on_the_average_home_from_the_lower_rate_estimate_loudoun_ty2026"
+      ],
+      "kpi": {
+        "kpi": "Real property tax rate reduction since TY2016",
+        "value": 0.34,
+        "value_raw": "0.34",
+        "unit": "$ per $100 AV (34 cents; -29.7%)",
+        "geography": "Loudoun",
+        "year": "TY2016→TY2026",
+        "derived_or_quoted": "Derived",
+        "label_type": "derived",
+        "derivation": "1.145 − 0.805 (DS4_Tax_Rates); county attributes lower rates to DC revenue",
+        "dataset_refs": [
+          "ds4_tax_rates"
+        ],
+        "source_url": "https://www.loudoun.gov/6409/Tax-Revenues-County-Budget",
+        "source_ref": null,
+        "is_estimate": false,
+        "is_projection": false
+      }
+    },
+    {
+      "id": "pwc-dc-revenue",
+      "order": 4,
+      "group": "nova_cards",
+      "headline_value": "$293.7M",
+      "label": "Data center tax revenue in Prince William County, tax year 2024",
+      "context": "45× the 2012 level ($6.5M), or 17.6% of all county tax revenue",
+      "geography": "Prince William County",
+      "period": "TY2024 (preliminary; realized in FY2025)",
+      "badge": "Quoted",
+      "caveat": "Preliminary figure from the county's 2024 Data Center Revenue Report. About $51.9M of it comes from county rate increases on data center computer equipment ($1.25 per $100 in 2019 to $3.70 in TY2024).",
+      "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf",
+      "source_label": "Prince William County 2024 Data Center Revenue Report",
+      "dataset_refs": [
+        "ds2_pwc_dc_revenue",
+        "ds3_budget_denominators"
+      ],
+      "chart": "pwc_revenue_trend",
+      "kpi_key": "data_center_tax_revenue_prince_william_ty2024_prelim_realized_fy2025",
+      "expected_value": 293.7,
+      "supporting_kpi_keys": [
+        "growth_in_data_center_tax_revenue_since_2012_prince_william_ty2012_to_ty2024",
+        "data_center_revenue_as_share_of_total_governmental_tax_revenue_prince_william_ty2024_fy202"
+      ],
+      "kpi": {
+        "kpi": "Data center tax revenue",
+        "value": 293.7,
+        "value_raw": "293.7",
+        "unit": "US$ millions",
+        "geography": "Prince William",
+        "year": "TY2024 (prelim.; realized FY2025)",
+        "derived_or_quoted": "Quoted",
+        "label_type": "quoted",
+        "derivation": "DS2_PWC_DC_Revenue row 2024",
+        "dataset_refs": [
+          "ds2_pwc_dc_revenue"
+        ],
+        "source_url": "https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf",
+        "source_ref": null,
+        "is_estimate": false,
+        "is_projection": false
+      }
+    },
+    {
+      "id": "revenue-to-cost",
+      "order": 5,
+      "group": "nova_cards",
+      "headline_value": "$25.70 per $1",
+      "label": "Taxes Loudoun data centers paid for every $1 of public services they used (2022)",
+      "context": "Prince William: $12.90 per $1",
+      "geography": "Loudoun and Prince William counties",
+      "period": "2022",
+      "badge": "Derived",
+      "caveat": "Recalculated from the inputs in NVTC's 2024 Data Center Report (Mangum Economics; NVTC is an industry association). The method counts only service costs driven by data center employees who live in the county. It does not price road wear, planning staff, or grid and transmission impacts.",
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf",
+      "source_label": "NVTC 2024 Data Center Report",
+      "dataset_refs": [
+        "ds6_nvtc_benefitcost"
+      ],
+      "chart": null,
+      "kpi_key": "revenue_to_cost_of_services_ratio_loudoun_2022",
+      "expected_value": 25.7,
+      "supporting_kpi_keys": [
+        "revenue_to_cost_of_services_ratio_prince_william_2022"
+      ],
+      "kpi": {
+        "kpi": "Revenue-to-cost-of-services ratio",
+        "value": 25.7,
+        "value_raw": "25.7",
+        "unit": "ratio (x : 1)",
+        "geography": "Loudoun",
+        "year": "2022",
+        "derived_or_quoted": "Derived (reproduces NVTC)",
+        "label_type": "derived",
+        "derivation": "Cost = 1,852 × 3.02 × $4,612 = $25.8M; $663.0M ÷ cost (DS6_NVTC_BenefitCost). NVTC reports 25.7:1",
+        "dataset_refs": [
+          "ds6_nvtc_benefitcost"
+        ],
+        "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf",
+        "source_ref": null,
+        "is_estimate": false,
+        "is_projection": false
+      }
+    },
+    {
+      "id": "loudoun-wages",
+      "order": 6,
+      "group": "nova_cards",
+      "headline_value": "$212,811",
+      "label": "Average annual pay in Loudoun's data center industry (2024)",
+      "context": "2.5× the county's all-industry average of $84,788",
+      "geography": "Loudoun County",
+      "period": "2024",
+      "badge": "Derived",
+      "caveat": "BLS QCEW industry NAICS 518210 (computing infrastructure, data processing and web hosting) is the closest public proxy. It includes hosting firms and misses operator and contractor staff coded to other industries. Prince William: $106,119, 1.6× the county average.",
+      "source_url": "https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv",
+      "source_label": "U.S. Bureau of Labor Statistics, QCEW 2024",
+      "dataset_refs": [
+        "ds5_qcew_jobs_wages"
+      ],
+      "chart": "wage_comparison",
+      "kpi_key": "average_annual_pay_naics_518210_vs_all_industry_county_average_loudoun_2024",
+      "expected_value": 2.51,
+      "supporting_kpi_keys": [
+        "average_annual_pay_naics_518210_vs_all_industry_county_average_prince_william_2024"
+      ],
+      "kpi": {
+        "kpi": "Average annual pay, NAICS 518210 vs all-industry county average",
+        "value": 2.51,
+        "value_raw": "2.51",
+        "unit": "multiple ($212,811 vs $84,788)",
+        "geography": "Loudoun",
+        "year": "2024",
+        "derived_or_quoted": "Derived",
+        "label_type": "derived",
+        "derivation": "DS5_QCEW_Jobs_Wages 2024 rows",
+        "dataset_refs": [
+          "ds5_qcew_jobs_wages"
+        ],
+        "source_url": "https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv",
+        "source_ref": null,
+        "is_estimate": false,
+        "is_projection": false
+      }
+    },
+    {
+      "id": "fairfax-general-fund",
+      "order": 7,
+      "group": "nova_cards",
+      "headline_value": "$72.6M",
+      "label": "A year to Fairfax County's General Fund from data centers",
+      "context": "Plus a $166.8M county land sale to a data center developer that will help fund new police training facilities",
+      "geography": "Fairfax County",
+      "period": "2026",
+      "badge": "Quoted",
+      "caveat": "County estimate (about $29M in real estate tax plus business personal property tax), roughly 1.3% of the FY2026 adopted General Fund. The Stonecroft land sale agreement was approved in March 2026; closing is expected in spring 2027.",
+      "source_url": "https://www.fairfaxcounty.gov/topics/proposed-sale-county-owned-land-3721-stonecroft-boulevard",
+      "source_label": "Fairfax County, Proposed sale of county-owned land at 3721 Stonecroft Boulevard",
+      "dataset_refs": [
+        "ds3_budget_denominators",
+        "ds9_proffers_infrastructure"
+      ],
+      "chart": null,
+      "kpi_key": "data_center_contribution_to_general_fund_fairfax_2026",
+      "expected_value": 72.6,
+      "supporting_kpi_keys": [
+        "land_sale_price_for_county_owned_site_sold_to_dc_developer_funds_police_training_facilitie"
+      ],
+      "kpi": {
+        "kpi": "Data center contribution to General Fund",
+        "value": 72.6,
+        "value_raw": "72.6",
+        "unit": "US$ millions per year",
+        "geography": "Fairfax",
+        "year": "2026",
+        "derived_or_quoted": "Quoted",
+        "label_type": "quoted",
+        "derivation": "DS3_Budget_Denominators",
+        "dataset_refs": [
+          "ds3_budget_denominators"
+        ],
+        "source_url": "https://www.fairfaxcounty.gov/topics/proposed-sale-county-owned-land-3721-stonecroft-boulevard",
+        "source_ref": null,
+        "is_estimate": false,
+        "is_projection": false
+      }
+    },
+    {
+      "id": "nova-jobs",
+      "order": 8,
+      "group": "nova_cards",
+      "headline_value": "59,140",
+      "label": "Jobs supported by Northern Virginia data centers (2023)",
+      "context": "Including 10,420 direct data center operations jobs",
+      "geography": "Northern Virginia (NVTC definition)",
+      "period": "2023",
+      "badge": "Quoted",
+      "caveat": "From NVTC's 2024 Data Center Report, an input-output model that counts direct, indirect and induced jobs. NVTC is an industry association, and its Northern Virginia region may not match the Chamber's 8 jurisdictions.",
+      "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf",
+      "source_label": "NVTC 2024 Data Center Report",
+      "dataset_refs": [
+        "ds6_nvtc_benefitcost"
+      ],
+      "chart": null,
+      "kpi_key": "total_jobs_supported_by_nova_data_centers_direct_indirect_induced_northern_virginia_2023",
+      "expected_value": 59140,
+      "supporting_kpi_keys": [
+        "data_center_operations_jobs_northern_virginia_2023"
+      ],
+      "kpi": {
+        "kpi": "Total jobs supported by NoVA data centers (direct+indirect+induced)",
+        "value": 59140,
+        "value_raw": "59140",
+        "unit": "jobs",
+        "geography": "Northern Virginia",
+        "year": "2023",
+        "derived_or_quoted": "Quoted",
+        "label_type": "quoted",
+        "derivation": "DS6_NVTC_BenefitCost",
+        "dataset_refs": [
+          "ds6_nvtc_benefitcost"
+        ],
+        "source_url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2025/05/2024-NVTC-Data-Center-Report.pdf",
+        "source_ref": null,
+        "is_estimate": false,
+        "is_projection": false
+      }
+    }
+  ],
+  "national_context": [
+    {
+      "id": "us-wages",
+      "order": 1,
+      "group": "national_context",
+      "headline_value": "$194,800",
+      "label": "Average annual pay in the U.S. data center industry (2024)",
+      "context": "2.6× the private-sector average of $75,850",
+      "geography": "United States",
+      "period": "2024",
+      "badge": "Derived",
+      "caveat": "BLS QCEW NAICS 518210, private ownership (proxy industry; see the Loudoun wage card).",
+      "source_url": "https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv",
+      "source_label": "U.S. Bureau of Labor Statistics, QCEW 2024",
+      "dataset_refs": [
+        "n2_qcew_518210_states"
+      ],
+      "chart": "national_jobs_by_state",
+      "kpi_key": "naics_518210_average_annual_pay_vs_all_private_industries_united_states_2024",
+      "expected_value": 2.568226763348715,
+      "supporting_kpi_keys": [],
+      "kpi": {
+        "kpi": "NAICS 518210 average annual pay vs all private industries",
+        "value": 2.568226763348715,
+        "value_raw": "2.568226763348715",
+        "unit": "multiple ($194,800 vs $75,850)",
+        "geography": "United States",
+        "year": "2024",
+        "derived_or_quoted": "Derived",
+        "label_type": "derived",
+        "derivation": "194,800 ÷ 75,850 (N2)",
+        "dataset_refs": [
+          "n2_qcew_518210_states"
+        ],
+        "source_url": "https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv",
+        "source_ref": null,
+        "is_estimate": false,
+        "is_projection": false
+      }
+    },
+    {
+      "id": "us-job-growth",
+      "order": 2,
+      "group": "national_context",
+      "headline_value": "+41%",
+      "label": "Growth in U.S. data center industry employment, 2019–2024",
+      "context": "344,059 → 483,804 jobs",
+      "geography": "United States",
+      "period": "2019 → 2024",
+      "badge": "Derived",
+      "caveat": "BLS QCEW NAICS 518210 private employment (proxy; undercounts operator staff coded to other industries).",
+      "source_url": "https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv",
+      "source_label": "U.S. Bureau of Labor Statistics, QCEW 2019 and 2024",
+      "dataset_refs": [
+        "n2_qcew_518210_states"
+      ],
+      "chart": null,
+      "kpi_key": "naics_518210_employment_growth_united_states_2019_to_2024",
+      "expected_value": 0.4061658029582136,
+      "supporting_kpi_keys": [],
+      "kpi": {
+        "kpi": "NAICS 518210 employment growth",
+        "value": 0.4061658029582136,
+        "value_raw": "0.4061658029582136",
+        "unit": "%",
+        "geography": "United States",
+        "year": "2019→2024",
+        "derived_or_quoted": "Derived",
+        "label_type": "derived",
+        "derivation": "483,804 ÷ 344,059 − 1 (N2 US row)",
+        "dataset_refs": [
+          "n2_qcew_518210_states"
+        ],
+        "source_url": "https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv",
+        "source_ref": null,
+        "is_estimate": false,
+        "is_projection": false
+      }
+    },
+    {
+      "id": "us-property-tax",
+      "order": 3,
+      "group": "national_context",
+      "headline_value": "$24.9B",
+      "label": "U.S. property taxes attributable to the data center industry (2024, modeled)",
+      "context": "Verified county and city figures alone total $1.20B across 18 jurisdictions in 10 states",
+      "geography": "United States",
+      "period": "2024",
+      "badge": "Quoted",
+      "caveat": "Modeled by PwC in a study commissioned by the Data Center Coalition (an industry group); includes indirect and induced effects. The $1.20B verified figure is a floor built from public county and city sources, and 88.6% of it is Virginia.",
+      "source_url": "https://www.coresite.com/hubfs/-website-documents/reports/Data%2BCenter%2BEconomic%2BContribution%2BStudy%2B2026_Final.pdf",
+      "source_label": "PwC for the Data Center Coalition, Economic Contribution Study (2026)",
+      "dataset_refs": [
+        "n4_quoted_national_studies",
+        "n1_propertytax_rollup"
+      ],
+      "chart": "property_tax_floor",
+      "kpi_key": "us_property_taxes_attributable_to_the_data_center_industry_modeled_all_levels_incl_indirec",
+      "expected_value": 24.9,
+      "supporting_kpi_keys": [
+        "national_data_center_property_tax_documented_bottom_up_floor_18_jurisdictions_in_10_states"
+      ],
+      "kpi": {
+        "kpi": "US property taxes attributable to the data center industry (modeled, all levels, incl. indirect/induced)",
+        "value": 24.9,
+        "value_raw": "24.9",
+        "unit": "US$ billions",
+        "geography": "United States",
+        "year": "2024",
+        "derived_or_quoted": "Quoted",
+        "label_type": "quoted",
+        "derivation": "N4; PwC for DCC (2026) Table E-2; up 28% from $19.4B in 2023",
+        "dataset_refs": [
+          "n4_quoted_national_studies"
+        ],
+        "source_url": "https://www.coresite.com/hubfs/-website-documents/reports/Data%2BCenter%2BEconomic%2BContribution%2BStudy%2B2026_Final.pdf",
+        "source_ref": null,
+        "is_estimate": false,
+        "is_projection": false
+      }
+    },
+    {
+      "id": "quincy-levy-cut",
+      "order": 4,
+      "group": "national_context",
+      "headline_value": "−72%",
+      "label": "Drop in Quincy, Washington's city property tax rate since data centers arrived",
+      "context": "$3.12 → $0.88 per $1,000 of assessed value, 2006–2025",
+      "geography": "Quincy, WA",
+      "period": "2006 → 2025",
+      "badge": "Derived",
+      "caveat": "Levy rates from the Washington State Department of Revenue Data Center Workgroup findings (Oct 2025). Shows long-run effects in an early data center market.",
+      "source_url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf",
+      "source_label": "Washington State Department of Revenue, Data Center Workgroup findings (2025)",
+      "dataset_refs": [
+        "n8_tax_base_effects"
+      ],
+      "chart": null,
+      "kpi_key": "quincy_wa_city_levy_rate_reduction_since_data_centers_arrived_quincy_wa_2006_to_2025",
+      "expected_value": 0.718628205128205,
+      "supporting_kpi_keys": [],
+      "kpi": {
+        "kpi": "Quincy, WA city levy rate reduction since data centers arrived",
+        "value": 0.718628205128205,
+        "value_raw": "0.718628205128205",
+        "unit": "% ($3.12 → $0.88 per $1,000)",
+        "geography": "Quincy, WA",
+        "year": "2006→2025",
+        "derived_or_quoted": "Derived",
+        "label_type": "derived",
+        "derivation": "(3.12 − 0.87788) ÷ 3.12 (N8)",
+        "dataset_refs": [
+          "n8_tax_base_effects"
+        ],
+        "source_url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf",
+        "source_ref": null,
+        "is_estimate": false,
+        "is_projection": false
+      }
+    }
+  ],
+  "_generated_note": "Generated by tools/export_dashboard_data.py from config/kpi_cards.json + good_news/kpis.json. Edit the config, not this file."
+}

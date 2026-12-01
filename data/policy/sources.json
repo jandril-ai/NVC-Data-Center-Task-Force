@@ -1,0 +1,1001 @@
+{
+  "meta": {
+    "file": "policy/sources",
+    "description": "Policy source log (internal access notes removed).",
+    "source": "NoVA_DC_Policy_Tracker.xlsx :: Source Log",
+    "row_count": 96,
+    "fields": [
+      "title",
+      "url",
+      "type",
+      "publisher",
+      "used_for_ids",
+      "accessed"
+    ],
+    "schema_version": "1.1"
+  },
+  "records": [
+    {
+      "title": "annandaletoday.com",
+      "url": "https://annandaletoday.com/fairfax-county-staff-recommends-approval-of-the-edsall-substation/",
+      "type": "Secondary",
+      "publisher": "annandaletoday.com",
+      "used_for_ids": [
+        "NOVA-LOC-FFX-001"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "api.congress.gov",
+      "url": "https://api.congress.gov/v3/bill/119/hr/2347/actions",
+      "type": "Primary",
+      "publisher": "api.congress.gov",
+      "used_for_ids": [
+        "NOVA-FED-001"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Court filing hosted by newspaper",
+      "url": "https://bloximages.newyork1.vip.townnews.com/loudountimes.com/content/tncms/assets/v3/editorial/7/61/761bf8d8-6cc2-43f6-acf7-1d67f81104f5/6ae0f52332db7.file.pdf",
+      "type": "Primary (copy)",
+      "publisher": "Court filing hosted by newspaper",
+      "used_for_ids": [
+        "NOVA-UG-009"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "budget.lis.virginia.gov",
+      "url": "https://budget.lis.virginia.gov/item/2026/2/HB30/Enrolled/1/366/",
+      "type": "Primary",
+      "publisher": "budget.lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-024"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "budget.lis.virginia.gov",
+      "url": "https://budget.lis.virginia.gov/item/2026/2/HB30/Enrolled/1/367/",
+      "type": "Primary",
+      "publisher": "budget.lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-023"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "budget.lis.virginia.gov",
+      "url": "https://budget.lis.virginia.gov/item/2026/2/HB30/Enrolled/3/3-5.24/",
+      "type": "Primary",
+      "publisher": "budget.lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-021"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "castor.house.gov",
+      "url": "https://castor.house.gov/news/documentsingle.aspx?DocumentID=405231",
+      "type": "Primary",
+      "publisher": "castor.house.gov",
+      "used_for_ids": [
+        "NOVA-FED-002"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "datacenterfeed.com",
+      "url": "https://datacenterfeed.com/article/prince-william-county-data-center-opportunity-zone-overlay-reduced-october-2026",
+      "type": "Secondary",
+      "publisher": "datacenterfeed.com",
+      "used_for_ids": [
+        "NOVA-LOC-PWC-C01"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "elibrary.ferc.gov",
+      "url": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER26-3515",
+      "type": "Primary",
+      "publisher": "elibrary.ferc.gov",
+      "used_for_ids": [
+        "NOVA-FED-C01"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "elibrary.ferc.gov",
+      "url": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-520",
+      "type": "Primary",
+      "publisher": "elibrary.ferc.gov",
+      "used_for_ids": [
+        "NOVA-FED-008"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "elibrary.ferc.gov",
+      "url": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-522",
+      "type": "Primary",
+      "publisher": "elibrary.ferc.gov",
+      "used_for_ids": [
+        "NOVA-FED-007"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "elibrary.ferc.gov",
+      "url": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-531",
+      "type": "Primary",
+      "publisher": "elibrary.ferc.gov",
+      "used_for_ids": [
+        "NOVA-FED-006"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "elibrary.ferc.gov",
+      "url": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=RM26-4",
+      "type": "Primary",
+      "publisher": "elibrary.ferc.gov",
+      "used_for_ids": [
+        "NOVA-FED-005"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "eservice.pwcgov.org",
+      "url": "https://eservice.pwcgov.org/planning/documents/DAPS/DAPS.pdf",
+      "type": "Primary",
+      "publisher": "eservice.pwcgov.org",
+      "used_for_ids": [
+        "NOVA-LOC-PWC-002",
+        "NOVA-LOC-PWC-003",
+        "NOVA-LOC-PWC-004",
+        "NOVA-LOC-PWC-005",
+        "NOVA-LOC-PWC-006",
+        "NOVA-LOC-PWC-007",
+        "NOVA-LOC-PWC-C02",
+        "NOVA-LOC-PWC-C03",
+        "NOVA-LOC-PWC-C05"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "eservice.pwcgov.org",
+      "url": "https://eservice.pwcgov.org/planning/documents/bocs/DPA2026-00006.pdf",
+      "type": "Primary",
+      "publisher": "eservice.pwcgov.org",
+      "used_for_ids": [
+        "NOVA-LOC-PWC-001",
+        "NOVA-LOC-PWC-C01"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lfportal.loudoun.gov",
+      "url": "https://lfportal.loudoun.gov/LFPortalinternet/0/edoc/1976350/11-12-26%20BOSPH%20Agenda.pdf",
+      "type": "Primary",
+      "publisher": "lfportal.loudoun.gov",
+      "used_for_ids": [
+        "NOVA-LOC-LDN-006",
+        "NOVA-LOC-LDN-C01"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.blob.core.windows.net",
+      "url": "https://lis.blob.core.windows.net/files/1231911.PDF",
+      "type": "Primary",
+      "publisher": "lis.blob.core.windows.net",
+      "used_for_ids": [
+        "NOVA-ST-001"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.blob.core.windows.net",
+      "url": "https://lis.blob.core.windows.net/files/1232113.PDF",
+      "type": "Primary",
+      "publisher": "lis.blob.core.windows.net",
+      "used_for_ids": [
+        "NOVA-ST-003"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.blob.core.windows.net",
+      "url": "https://lis.blob.core.windows.net/lisfiles/20261/BILLS.CSV",
+      "type": "Primary",
+      "publisher": "lis.blob.core.windows.net",
+      "used_for_ids": [
+        "NOVA-ST-C07..C13"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.blob.core.windows.net",
+      "url": "https://lis.blob.core.windows.net/lisfiles/20271/BILLS.CSV",
+      "type": "Primary",
+      "publisher": "lis.blob.core.windows.net",
+      "used_for_ids": [
+        "all NOVA-ST bills"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1151",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-C12"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB153",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-C07"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB284",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-C10"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB30",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-C06"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB323",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-C13"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB496",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-C09"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB507",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-C08"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB253",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-C11"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/HB114",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-008"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1502",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-007"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1515",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-C01"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/HB503",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-C04"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/HB591",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-006"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB336",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-C03"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB339",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-C02"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB393",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-017"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB417",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-015"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB466",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-010"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB467",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-011"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB473",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-016"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB503",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-012"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB509",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-018"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB521",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-013"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB700",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-014"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB751",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-019"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB839",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-005"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB841",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-002"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB843",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-001"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB850",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-003"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB862",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-004"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "lis.virginia.gov",
+      "url": "https://lis.virginia.gov/bill-details/20271/SB93",
+      "type": "Primary",
+      "publisher": "lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-009"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "loudouncounty.openvirginia.org",
+      "url": "https://loudouncounty.openvirginia.org/meetings/9d6f41dd-dc91-4c56-9626-cabeb4963885",
+      "type": "Secondary",
+      "publisher": "loudouncounty.openvirginia.org",
+      "used_for_ids": [
+        "NOVA-LOC-LDN-003",
+        "NOVA-LOC-LDN-006",
+        "NOVA-LOC-LDN-C01"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "pub-loudoun.escribemeetings.com",
+      "url": "https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2188",
+      "type": "Primary",
+      "publisher": "pub-loudoun.escribemeetings.com",
+      "used_for_ids": [
+        "NOVA-LOC-LDN-003"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "pub-loudoun.escribemeetings.com",
+      "url": "https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2536",
+      "type": "Primary",
+      "publisher": "pub-loudoun.escribemeetings.com",
+      "used_for_ids": [
+        "NOVA-LOC-LDN-004"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "pub-loudoun.escribemeetings.com",
+      "url": "https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2688",
+      "type": "Primary",
+      "publisher": "pub-loudoun.escribemeetings.com",
+      "used_for_ids": [
+        "NOVA-LOC-LDN-004"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "pub-loudoun.escribemeetings.com",
+      "url": "https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2766",
+      "type": "Primary",
+      "publisher": "pub-loudoun.escribemeetings.com",
+      "used_for_ids": [
+        "NOVA-LOC-LDN-001",
+        "NOVA-LOC-LDN-005",
+        "NOVA-LOC-LDN-008"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "pub-loudoun.escribemeetings.com",
+      "url": "https://pub-loudoun.escribemeetings.com/Meeting.aspx?Agenda=Agenda&Id=e3f455d0-966e-4b24-8d8d-cd5a02f4721c&lang=English",
+      "type": "Primary",
+      "publisher": "pub-loudoun.escribemeetings.com",
+      "used_for_ids": [
+        "NOVA-LOC-LDN-C02"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "rga.lis.virginia.gov",
+      "url": "https://rga.lis.virginia.gov/Pending/12.15.2026/30410",
+      "type": "Primary",
+      "publisher": "rga.lis.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-020"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "sfac.virginia.gov",
+      "url": "https://sfac.virginia.gov/pdf/Tax%20Policy/2026/08192026_No2_Overview%20Jt.%20Tax%20Sub%20Data%20Center.pdf",
+      "type": "Primary",
+      "publisher": "sfac.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-020"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "valawyersweekly.com",
+      "url": "https://valawyersweekly.com/2026/04/01/virginia-court-upholds-block-prince-william-digital-gateway/",
+      "type": "Secondary",
+      "publisher": "valawyersweekly.com",
+      "used_for_ids": [
+        "NOVA-LOC-PWC-C05"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "virginiamercury.com",
+      "url": "https://virginiamercury.com/2026/11/25/dominion-nextera-merger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11/",
+      "type": "Secondary",
+      "publisher": "virginiamercury.com",
+      "used_for_ids": [
+        "NOVA-UG-007"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "wtop.com",
+      "url": "https://wtop.com/prince-william-county/2026/07/prince-william-co-supervisors-deny-2000-acre-dulles-south-data-center-plans/",
+      "type": "Secondary",
+      "publisher": "wtop.com",
+      "used_for_ids": [
+        "NOVA-LOC-PWC-C04"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "wtop.com",
+      "url": "https://wtop.com/virginia/2026/10/citing-urgent-need-dominion-energy-sues-prince-william-co-over-rejected-substation-plan/",
+      "type": "Secondary",
+      "publisher": "wtop.com",
+      "used_for_ids": [
+        "NOVA-LOC-PWC-003",
+        "NOVA-LOC-PWC-C02"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.congress.gov",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347/all-info",
+      "type": "Primary",
+      "publisher": "www.congress.gov",
+      "used_for_ids": [
+        "NOVA-FED-001"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.congress.gov",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7066",
+      "type": "Primary",
+      "publisher": "www.congress.gov",
+      "used_for_ids": [
+        "NOVA-FED-004"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.congress.gov",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9340/all-actions",
+      "type": "Primary",
+      "publisher": "www.congress.gov",
+      "used_for_ids": [
+        "NOVA-FED-002"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.congress.gov",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5199",
+      "type": "Primary",
+      "publisher": "www.congress.gov",
+      "used_for_ids": [
+        "NOVA-FED-003"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.esaipower.com",
+      "url": "https://www.esaipower.com/capacity-market-auction-calendar/pjm-capacity-auction-calendar/",
+      "type": "Secondary",
+      "publisher": "www.esaipower.com",
+      "used_for_ids": [
+        "NOVA-UG-001"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.fairfaxcounty.gov",
+      "url": "https://www.fairfaxcounty.gov/boardofsupervisors/",
+      "type": "Primary",
+      "publisher": "www.fairfaxcounty.gov",
+      "used_for_ids": [
+        "NOVA-LOC-FFX-002"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.fairfaxcounty.gov",
+      "url": "https://www.fairfaxcounty.gov/planning-development/data-centers",
+      "type": "Primary",
+      "publisher": "www.fairfaxcounty.gov",
+      "used_for_ids": [
+        "NOVA-LOC-FFX-003",
+        "NOVA-LOC-FFX-004",
+        "NOVA-LOC-FFX-C01"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.fairfaxcounty.gov",
+      "url": "https://www.fairfaxcounty.gov/planningcommission/sites/planningcommission/files/Assets/calendar/2026/12.2.26.pdf",
+      "type": "Primary",
+      "publisher": "www.fairfaxcounty.gov",
+      "used_for_ids": [
+        "NOVA-LOC-FFX-001"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.ferc.gov",
+      "url": "https://www.ferc.gov/news-events/events/december-17-2026-open-meeting-10082025",
+      "type": "Primary",
+      "publisher": "www.ferc.gov",
+      "used_for_ids": [
+        "NOVA-FED-005"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.ferc.gov",
+      "url": "https://www.ferc.gov/rm26-4",
+      "type": "Primary",
+      "publisher": "www.ferc.gov",
+      "used_for_ids": [
+        "NOVA-FED-005"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.governor.virginia.gov",
+      "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-22-establishing-va-data-center-accountability-and-ai-initiatives.pdf",
+      "type": "Primary",
+      "publisher": "www.governor.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-022",
+        "NOVA-ST-C05"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.governor.virginia.gov",
+      "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/july-releases/name-1120725-en.html",
+      "type": "Primary",
+      "publisher": "www.governor.virginia.gov",
+      "used_for_ids": [
+        "NOVA-ST-021"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.loudoun.gov",
+      "url": "https://www.loudoun.gov/6222",
+      "type": "Primary",
+      "publisher": "www.loudoun.gov",
+      "used_for_ids": [
+        "NOVA-LOC-LDN-001",
+        "NOVA-LOC-LDN-007"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.loudoun.gov",
+      "url": "https://www.loudoun.gov/DocumentCenter/View/223074/Release---Loudoun-Board-Formally-Adopts-Data-Center-Pause",
+      "type": "Primary",
+      "publisher": "www.loudoun.gov",
+      "used_for_ids": [
+        "NOVA-LOC-LDN-002",
+        "NOVA-LOC-LDN-C03"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.loudoun.gov",
+      "url": "https://www.loudoun.gov/m/newsflash/Home/Detail/10944",
+      "type": "Primary",
+      "publisher": "www.loudoun.gov",
+      "used_for_ids": [
+        "NOVA-LOC-LDN-009",
+        "NOVA-LOC-LDN-C04"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.loudounnow.com",
+      "url": "https://www.loudounnow.com/news/parties-file-supreme-court-appeal-in-loudoun-power-line-case/article_3b279413-169c-44c0-b9ee-e7d6df746c24.html",
+      "type": "Secondary",
+      "publisher": "www.loudounnow.com",
+      "used_for_ids": [
+        "NOVA-UG-009",
+        "NOVA-UG-C01"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.manassasva.gov",
+      "url": "https://www.manassasva.gov/",
+      "type": "Primary",
+      "publisher": "www.manassasva.gov",
+      "used_for_ids": [
+        "NOVA-LOC-MAN-C01"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.pjm.com",
+      "url": "https://www.pjm.com/-/media/DotCom/about-pjm/who-we-are/public-disclosures/2026/20261125-board-response-to-the-consumer-advocates-letter-urging-postponement-of-upcoming-bra.pdf",
+      "type": "Primary",
+      "publisher": "www.pjm.com",
+      "used_for_ids": [
+        "NOVA-UG-001"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.pjm.com",
+      "url": "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9154/20260929-er26-3380-000.pdf",
+      "type": "Primary",
+      "publisher": "www.pjm.com",
+      "used_for_ids": [
+        "NOVA-FED-009"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.pwcva.gov",
+      "url": "https://www.pwcva.gov/department/planning-office/dpa2026-00006-data-center-opportunity-zone-overlay-district-dcozod",
+      "type": "Primary",
+      "publisher": "www.pwcva.gov",
+      "used_for_ids": [
+        "NOVA-LOC-PWC-001"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.pwcva.gov",
+      "url": "https://www.pwcva.gov/news/board-county-supervisors-adopts-fy2027-budget-and-reduces-real-estate-tax-rate",
+      "type": "Primary",
+      "publisher": "www.pwcva.gov",
+      "used_for_ids": [
+        "NOVA-LOC-PWC-008"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.scc.virginia.gov",
+      "url": "https://www.scc.virginia.gov/about-the-scc/dominion-nextera-merger-updates/",
+      "type": "Primary",
+      "publisher": "www.scc.virginia.gov",
+      "used_for_ids": [
+        "NOVA-UG-007"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.scc.virginia.gov",
+      "url": "https://www.scc.virginia.gov/about-the-scc/newsreleases/release/scc-issues-order-on-dev-biennial-review-2025/scc-rules-in-dev-biennial-review-case.html",
+      "type": "Primary",
+      "publisher": "www.scc.virginia.gov",
+      "used_for_ids": [
+        "NOVA-UG-008"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.scc.virginia.gov",
+      "url": "https://www.scc.virginia.gov/case-information/submit-public-comments/cases/pur-2026-00131.html",
+      "type": "Primary",
+      "publisher": "www.scc.virginia.gov",
+      "used_for_ids": [
+        "NOVA-UG-003"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.scc.virginia.gov",
+      "url": "https://www.scc.virginia.gov/docketsearch/",
+      "type": "Primary",
+      "publisher": "www.scc.virginia.gov",
+      "used_for_ids": [
+        "NOVA-UG-010"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.scc.virginia.gov",
+      "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8%235p01!.PDF",
+      "type": "Primary",
+      "publisher": "www.scc.virginia.gov",
+      "used_for_ids": [
+        "NOVA-UG-004"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.scc.virginia.gov",
+      "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8d5601!.PDF",
+      "type": "Primary",
+      "publisher": "www.scc.virginia.gov",
+      "used_for_ids": [
+        "NOVA-UG-005"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.scc.virginia.gov",
+      "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8dkr01!.PDF",
+      "type": "Primary",
+      "publisher": "www.scc.virginia.gov",
+      "used_for_ids": [
+        "NOVA-UG-007"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.scc.virginia.gov",
+      "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8f0h01!.PDF",
+      "type": "Primary",
+      "publisher": "www.scc.virginia.gov",
+      "used_for_ids": [
+        "NOVA-UG-006"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.scc.virginia.gov",
+      "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8fc501!.PDF",
+      "type": "Primary",
+      "publisher": "www.scc.virginia.gov",
+      "used_for_ids": [
+        "NOVA-UG-002"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.scc.virginia.gov",
+      "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8flb01!.PDF",
+      "type": "Primary",
+      "publisher": "www.scc.virginia.gov",
+      "used_for_ids": [
+        "NOVA-UG-005"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.scc.virginia.gov",
+      "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8fq201!.PDF",
+      "type": "Primary",
+      "publisher": "www.scc.virginia.gov",
+      "used_for_ids": [
+        "NOVA-UG-005"
+      ],
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "www.scc.virginia.gov",
+      "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8fy601!.PDF",
+      "type": "Primary",
+      "publisher": "www.scc.virginia.gov",
+      "used_for_ids": [
+        "NOVA-UG-003"
+      ],
+      "accessed": "2026-11-30"
+    }
+  ]
+}

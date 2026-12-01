@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "file": "good_news/datasets/ds2_pwc_dc_revenue",
+    "description": "Prince William County 2024 Data Center Revenue Report, Table 9 (data center revenue by tax year, $ millions). Source: https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf . Fees column is derived (the PDF text layer for 2017-2024 fees was unreadable); report states TY2024 fees = $2.5M. Additional facts from same report: TY2024 computer equipment revenue all users $128.7M (DC $123.9M); furniture & fixtures all users $45.7M (DC $23.2M); DCs = 49% of commercial assessments and 92.4% of commercial assessment growth; 44 DC buildings; DC land 4,243 acres assessed $3.02B; turnkey DC AV $8.18B (862 MW, 5.84M sf), powered shell AV $604M (400 MW), under construction AV $1.26B (660 MW); computer equipment rate increases added $51.9M to TY2024 revenue.",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: DS2_PWC_DC_Revenue",
+    "row_count": 13,
+    "fields": [
+      "tax_year",
+      "status",
+      "real_property_usd_m",
+      "computer_equipment_usd_m",
+      "furniture_and_fixtures_usd_m",
+      "fees_other_usd_m_derived_total_other_columns",
+      "total_dc_revenue_usd_m",
+      "realized_in_county_fiscal_year"
+    ],
+    "schema_version": "1.1",
+    "sheet": "DS2_PWC_DC_Revenue",
+    "original_headers": {
+      "tax_year": "Tax year",
+      "status": "Status",
+      "real_property_usd_m": "Real property ($M)",
+      "computer_equipment_usd_m": "Computer equipment ($M)",
+      "furniture_and_fixtures_usd_m": "Furniture & fixtures ($M)",
+      "fees_other_usd_m_derived_total_other_columns": "Fees/other ($M, derived = total − other columns)",
+      "total_dc_revenue_usd_m": "Total DC revenue ($M)",
+      "realized_in_county_fiscal_year": "Realized in county fiscal year"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "tax_year": 2012,
+      "status": "Final",
+      "real_property_usd_m": 3.5,
+      "computer_equipment_usd_m": 2.2,
+      "furniture_and_fixtures_usd_m": 0.4,
+      "fees_other_usd_m_derived_total_other_columns": 0.4,
+      "total_dc_revenue_usd_m": 6.5,
+      "realized_in_county_fiscal_year": "FY2013"
+    },
+    {
+      "tax_year": 2013,
+      "status": "Final",
+      "real_property_usd_m": 3.9,
+      "computer_equipment_usd_m": 2.8,
+      "furniture_and_fixtures_usd_m": 0.8,
+      "fees_other_usd_m_derived_total_other_columns": 0.3,
+      "total_dc_revenue_usd_m": 7.8,
+      "realized_in_county_fiscal_year": "FY2014"
+    },
+    {
+      "tax_year": 2014,
+      "status": "Final",
+      "real_property_usd_m": 4.2,
+      "computer_equipment_usd_m": 4,
+      "furniture_and_fixtures_usd_m": 3.3,
+      "fees_other_usd_m_derived_total_other_columns": 0.2,
+      "total_dc_revenue_usd_m": 11.7,
+      "realized_in_county_fiscal_year": "FY2015"
+    },
+    {
+      "tax_year": 2015,
+      "status": "Final",
+      "real_property_usd_m": 4.6,
+      "computer_equipment_usd_m": 6.7,
+      "furniture_and_fixtures_usd_m": 5.6,
+      "fees_other_usd_m_derived_total_other_columns": 0.5,
+      "total_dc_revenue_usd_m": 17.4,
+      "realized_in_county_fiscal_year": "FY2016"
+    },
+    {
+      "tax_year": 2016,
+      "status": "Final",
+      "real_property_usd_m": 6.1,
+      "computer_equipment_usd_m": 9.1,
+      "furniture_and_fixtures_usd_m": 7.3,
+      "fees_other_usd_m_derived_total_other_columns": 0.4,
+      "total_dc_revenue_usd_m": 22.9,
+      "realized_in_county_fiscal_year": "FY2017"
+    },
+    {
+      "tax_year": 2017,
+      "status": "Final",
+      "real_property_usd_m": 8.3,
+      "computer_equipment_usd_m": 10.5,
+      "furniture_and_fixtures_usd_m": 8.5,
+      "fees_other_usd_m_derived_total_other_columns": 0.6,
+      "total_dc_revenue_usd_m": 27.9,
+      "realized_in_county_fiscal_year": "FY2018"
+    },
+    {
+      "tax_year": 2018,
+      "status": "Final",
+      "real_property_usd_m": 10.8,
+      "computer_equipment_usd_m": 15.4,
+      "furniture_and_fixtures_usd_m": 10.1,
+      "fees_other_usd_m_derived_total_other_columns": 0.4,
+      "total_dc_revenue_usd_m": 36.7,
+      "realized_in_county_fiscal_year": "FY2019"
+    },
+    {
+      "tax_year": 2019,
+      "status": "Final",
+      "real_property_usd_m": 20.8,
+      "computer_equipment_usd_m": 20.3,
+      "furniture_and_fixtures_usd_m": 11.1,
+      "fees_other_usd_m_derived_total_other_columns": 1,
+      "total_dc_revenue_usd_m": 53.2,
+      "realized_in_county_fiscal_year": "FY2020"
+    },
+    {
+      "tax_year": 2020,
+      "status": "Final",
+      "real_property_usd_m": 23.5,
+      "computer_equipment_usd_m": 24.6,
+      "furniture_and_fixtures_usd_m": 16.5,
+      "fees_other_usd_m_derived_total_other_columns": 0.8,
+      "total_dc_revenue_usd_m": 65.4,
+      "realized_in_county_fiscal_year": "FY2021"
+    },
+    {
+      "tax_year": 2021,
+      "status": "Final",
+      "real_property_usd_m": 30.3,
+      "computer_equipment_usd_m": 34.1,
+      "furniture_and_fixtures_usd_m": 20.3,
+      "fees_other_usd_m_derived_total_other_columns": 1.2,
+      "total_dc_revenue_usd_m": 85.9,
+      "realized_in_county_fiscal_year": "FY2022"
+    },
+    {
+      "tax_year": 2022,
+      "status": "Final",
+      "real_property_usd_m": 47.3,
+      "computer_equipment_usd_m": 40.4,
+      "furniture_and_fixtures_usd_m": 22,
+      "fees_other_usd_m_derived_total_other_columns": 1.1,
+      "total_dc_revenue_usd_m": 110.8,
+      "realized_in_county_fiscal_year": "FY2023"
+    },
+    {
+      "tax_year": 2023,
+      "status": "Final",
+      "real_property_usd_m": 75.4,
+      "computer_equipment_usd_m": 66.4,
+      "furniture_and_fixtures_usd_m": 23.3,
+      "fees_other_usd_m_derived_total_other_columns": 1.3,
+      "total_dc_revenue_usd_m": 166.4,
+      "realized_in_county_fiscal_year": "FY2024"
+    },
+    {
+      "tax_year": 2024,
+      "status": "Preliminary",
+      "real_property_usd_m": 144.2,
+      "computer_equipment_usd_m": 123.9,
+      "furniture_and_fixtures_usd_m": 23.2,
+      "fees_other_usd_m_derived_total_other_columns": 2.4,
+      "total_dc_revenue_usd_m": 293.7,
+      "realized_in_county_fiscal_year": "FY2025"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "file": "good_news/datasets/ds12_projections",
+    "description": "PROJECTIONS, not actuals. Depend on build-out timing, occupancy, equipment refresh and incentive terms. Culpeper figures are from a study commissioned by Culpeper County Economic Development.",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: DS12_Projections",
+    "row_count": 11,
+    "fields": [
+      "county",
+      "period",
+      "measure",
+      "value",
+      "unit",
+      "source_url"
+    ],
+    "schema_version": "1.1",
+    "sheet": "DS12_Projections",
+    "original_headers": {
+      "county": "County",
+      "period": "Period",
+      "measure": "Measure",
+      "value": "Value",
+      "unit": "Unit",
+      "source_url": "Source URL"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "county": "Stafford",
+      "period": "FY2026",
+      "measure": "Gross DC revenue (PFM model, 5 approved campuses)",
+      "value": 5.6,
+      "unit": "$M",
+      "source_url": "https://www.potomaclocal.com/2026/04/22/stafford-supervisors-review-data-center-revenue-forecast-long-term-gains-projected-near-term-questions-remain/"
+    },
+    {
+      "county": "Stafford",
+      "period": "FY2028",
+      "measure": "Net DC revenue after AWS incentives",
+      "value": 24.5,
+      "unit": "$M",
+      "source_url": "https://www.potomaclocal.com/2026/04/22/stafford-supervisors-review-data-center-revenue-forecast-long-term-gains-projected-near-term-questions-remain/"
+    },
+    {
+      "county": "Stafford",
+      "period": "FY2034",
+      "measure": "Gross DC revenue",
+      "value": 168.4,
+      "unit": "$M",
+      "source_url": "https://www.potomaclocal.com/2026/04/22/stafford-supervisors-review-data-center-revenue-forecast-long-term-gains-projected-near-term-questions-remain/"
+    },
+    {
+      "county": "Stafford",
+      "period": "FY2035",
+      "measure": "Net DC revenue after AWS incentives (with $21.1M returned via grants)",
+      "value": 145.8,
+      "unit": "$M",
+      "source_url": "https://www.potomaclocal.com/2026/04/22/stafford-supervisors-review-data-center-revenue-forecast-long-term-gains-projected-near-term-questions-remain/"
+    },
+    {
+      "county": "Stafford",
+      "period": "Full build (Stafford Technology Center only)",
+      "measure": "Annual taxes, county budget staff estimate",
+      "value": 127,
+      "unit": "$M/yr",
+      "source_url": "https://www.fxbgadvance.com/p/stafford-supervisors-approve-stafford"
+    },
+    {
+      "county": "Culpeper",
+      "period": "2026-2041 cumulative",
+      "measure": "Gross county tax revenue (EDIA)",
+      "value": 2220,
+      "unit": "$M",
+      "source_url": "https://chooseculpeper.com/wp-content/uploads/2025/06/1-Final-Culpeper-Tech-Zone-Report-with-Tables.pdf"
+    },
+    {
+      "county": "Culpeper",
+      "period": "2026-2041 cumulative",
+      "measure": "Net county revenue after Tech Zone incentives ($667M) and town revenue sharing ($57M)",
+      "value": 1350,
+      "unit": "$M",
+      "source_url": "https://chooseculpeper.com/wp-content/uploads/2025/06/1-Final-Culpeper-Tech-Zone-Report-with-Tables.pdf"
+    },
+    {
+      "county": "Culpeper",
+      "period": "2026-2041 cumulative",
+      "measure": "Total GDP impact",
+      "value": 7560,
+      "unit": "$M",
+      "source_url": "https://chooseculpeper.com/wp-content/uploads/2025/06/1-Final-Culpeper-Tech-Zone-Report-with-Tables.pdf"
+    },
+    {
+      "county": "Culpeper",
+      "period": "Annual",
+      "measure": "Jobs created or sustained",
+      "value": 9600,
+      "unit": "jobs",
+      "source_url": "https://chooseculpeper.com/wp-content/uploads/2025/06/1-Final-Culpeper-Tech-Zone-Report-with-Tables.pdf"
+    },
+    {
+      "county": "Culpeper",
+      "period": "2026-2041",
+      "measure": "Total DC investment",
+      "value": 20060,
+      "unit": "$M",
+      "source_url": "https://chooseculpeper.com/wp-content/uploads/2025/06/1-Final-Culpeper-Tech-Zone-Report-with-Tables.pdf"
+    },
+    {
+      "county": "Fauquier",
+      "period": "Full build-out (2030s)",
+      "measure": "Remington Technology Park local tax revenue (commissioner of revenue estimate)",
+      "value": 70,
+      "unit": "$M/yr (up to)",
+      "source_url": "https://www.fauquier.com/localnews/remington-area-data-center-could-generate-70m-in-taxes-when-complete-county-official-says/article_eac9e3be-7bbc-44ec-a143-0e6310c5ab30.html"
+    }
+  ]
+}

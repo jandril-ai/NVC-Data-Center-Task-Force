@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "file": "good_news/datasets/ds3_budget_denominators",
+    "description": "General fund and tax totals used as denominators for share-of-budget KPIs, plus related reserve figures.",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: DS3_Budget_Denominators",
+    "row_count": 12,
+    "fields": [
+      "locality",
+      "year",
+      "measure",
+      "value",
+      "source_url",
+      "location_note"
+    ],
+    "schema_version": "1.1",
+    "sheet": "DS3_Budget_Denominators",
+    "original_headers": {
+      "locality": "Locality",
+      "year": "Year",
+      "measure": "Measure",
+      "value": "Value",
+      "source_url": "Source URL",
+      "location_note": "Location / note"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "locality": "Prince William",
+      "year": "FY2023",
+      "measure": "Total governmental tax revenue ($000)",
+      "value": 1327191,
+      "source_url": "https://emma.msrb.org/P11908411.pdf",
+      "location_note": "FY2025 ACFR, Statistical Table 6"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2024",
+      "measure": "Total governmental tax revenue ($000)",
+      "value": 1531180,
+      "source_url": "https://emma.msrb.org/P11908411.pdf",
+      "location_note": "same"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2025",
+      "measure": "Total governmental tax revenue ($000)",
+      "value": 1664374,
+      "source_url": "https://emma.msrb.org/P11908411.pdf",
+      "location_note": "same"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2025",
+      "measure": "Total general property taxes ($000)",
+      "value": 1352245,
+      "source_url": "https://emma.msrb.org/P11908411.pdf",
+      "location_note": "FY2025 ACFR, Table 6A"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2026",
+      "measure": "Total general revenue, adopted ($)",
+      "value": 1732673500,
+      "source_url": "https://www.pwcva.gov/assets/2025-07/Adopted%20Revenue%20FY26-FY30_Final%20Draft_V2_6.30.2025.pdf",
+      "location_note": "Adopted Revenue FY26-FY30"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2026",
+      "measure": "Average residential tax bill, adopted ($)",
+      "value": 5162,
+      "source_url": "https://www.pwcva.gov/assets/2025-07/Adopted%20Revenue%20FY26-FY30_Final%20Draft_V2_6.30.2025.pdf",
+      "location_note": "same"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2022-FY2026",
+      "measure": "Business tangible personal property revenue ($M): FY22 79.2; FY23 85.7; FY24 117.8; FY26 adopted 218.0",
+      "value": "see text",
+      "source_url": "https://www.pwcva.gov/assets/2025-07/Adopted%20Revenue%20FY26-FY30_Final%20Draft_V2_6.30.2025.pdf",
+      "location_note": "same"
+    },
+    {
+      "locality": "Prince William",
+      "year": "FY2025",
+      "measure": "DC Revenue Stabilization Reserve ($M)",
+      "value": 12.07,
+      "source_url": "https://emma.msrb.org/P11908411.pdf",
+      "location_note": "FY2025 ACFR notes"
+    },
+    {
+      "locality": "Fairfax",
+      "year": "FY2026",
+      "measure": "Total General Fund revenue, adopted ($)",
+      "value": 5709180690,
+      "source_url": "https://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/Documents/fy2026/adopted/overview/GF%20Statement.pdf",
+      "location_note": "FY2026 Adopted Budget, General Fund Statement"
+    },
+    {
+      "locality": "Fairfax",
+      "year": "Current (2026)",
+      "measure": "Data center contribution to General Fund ($/yr)",
+      "value": 72600000,
+      "source_url": "https://www.fairfaxcounty.gov/topics/proposed-sale-county-owned-land-3721-stonecroft-boulevard",
+      "location_note": "County Stonecroft FAQ: ~$72.6M/yr ($29M real estate on ~$2.67B AV; $43.6M BPP); 20 DCs (14 operating, 6 under construction)"
+    },
+    {
+      "locality": "Manassas (city)",
+      "year": "2025",
+      "measure": "Brickyard data center real estate tax ($/yr)",
+      "value": 1200000,
+      "source_url": "https://cms9files.revize.com/manassasva/Communications/2025%20Press%20Releases/NR%20003%20-%20Brickyard%20Data%20Center.pdf",
+      "location_note": "City release NR 003 (May 6, 2025); BPP not collectible while a bank is the tenant"
+    },
+    {
+      "locality": "Loudoun",
+      "year": "FY2026 adopted",
+      "measure": "Revenue Stabilization Fund deposit ($)",
+      "value": 39700000,
+      "source_url": "https://www.loudoun.gov/Archive/ViewFile/Item/14435",
+      "location_note": "FY2026 adopted budget release"
+    }
+  ]
+}

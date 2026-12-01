@@ -1,0 +1,109 @@
+﻿year,area,industry,establishments_annual_avg,employment_annual_avg,average_annual_pay_usd,disclosure,source_url_bls_qcew_open_data_csv
+2020,Culpeper,"All industries, all ownerships (total covered)",1471,15517,46574,,https://data.bls.gov/cew/data/api/2020/a/area/51047.csv
+2021,Culpeper,"All industries, all ownerships (total covered)",1540,15896,49151,,https://data.bls.gov/cew/data/api/2021/a/area/51047.csv
+2022,Culpeper,"All industries, all ownerships (total covered)",1684,16252,51430,,https://data.bls.gov/cew/data/api/2022/a/area/51047.csv
+2023,Culpeper,"All industries, all ownerships (total covered)",1624,16484,52920,,https://data.bls.gov/cew/data/api/2023/a/area/51047.csv
+2024,Culpeper,"All industries, all ownerships (total covered)",1591,16369,56499,,https://data.bls.gov/cew/data/api/2024/a/area/51047.csv
+2020,Fairfax,"All industries, all ownerships (total covered)",36839,591639,96988,,https://data.bls.gov/cew/data/api/2020/a/area/51059.csv
+2021,Fairfax,"All industries, all ownerships (total covered)",37985,607242,100494,,https://data.bls.gov/cew/data/api/2021/a/area/51059.csv
+2022,Fairfax,"All industries, all ownerships (total covered)",41142,620691,103567,,https://data.bls.gov/cew/data/api/2022/a/area/51059.csv
+2023,Fairfax,"All industries, all ownerships (total covered)",39782,629471,107532,,https://data.bls.gov/cew/data/api/2023/a/area/51059.csv
+2024,Fairfax,"All industries, all ownerships (total covered)",38934,636430,114100,,https://data.bls.gov/cew/data/api/2024/a/area/51059.csv
+2020,Fauquier,"All industries, all ownerships (total covered)",2427,21370,54907,,https://data.bls.gov/cew/data/api/2020/a/area/51061.csv
+2021,Fauquier,"All industries, all ownerships (total covered)",2503,21813,57622,,https://data.bls.gov/cew/data/api/2021/a/area/51061.csv
+2022,Fauquier,"All industries, all ownerships (total covered)",2885,22350,61606,,https://data.bls.gov/cew/data/api/2022/a/area/51061.csv
+2023,Fauquier,"All industries, all ownerships (total covered)",2795,22942,62942,,https://data.bls.gov/cew/data/api/2023/a/area/51061.csv
+2024,Fauquier,"All industries, all ownerships (total covered)",2638,23810,65376,,https://data.bls.gov/cew/data/api/2024/a/area/51061.csv
+2020,Loudoun,"All industries, all ownerships (total covered)",12933,165166,73185,,https://data.bls.gov/cew/data/api/2020/a/area/51107.csv
+2021,Loudoun,"All industries, all ownerships (total covered)",13591,172484,75042,,https://data.bls.gov/cew/data/api/2021/a/area/51107.csv
+2022,Loudoun,"All industries, all ownerships (total covered)",14965,180628,78576,,https://data.bls.gov/cew/data/api/2022/a/area/51107.csv
+2023,Loudoun,"All industries, all ownerships (total covered)",14742,189016,80481,,https://data.bls.gov/cew/data/api/2023/a/area/51107.csv
+2024,Loudoun,"All industries, all ownerships (total covered)",14735,198113,84788,,https://data.bls.gov/cew/data/api/2024/a/area/51107.csv
+2020,Prince William,"All industries, all ownerships (total covered)",9615,125254,55173,,https://data.bls.gov/cew/data/api/2020/a/area/51153.csv
+2021,Prince William,"All industries, all ownerships (total covered)",9968,130075,56567,,https://data.bls.gov/cew/data/api/2021/a/area/51153.csv
+2022,Prince William,"All industries, all ownerships (total covered)",10862,133867,58846,,https://data.bls.gov/cew/data/api/2022/a/area/51153.csv
+2023,Prince William,"All industries, all ownerships (total covered)",10683,139621,61806,,https://data.bls.gov/cew/data/api/2023/a/area/51153.csv
+2024,Prince William,"All industries, all ownerships (total covered)",10632,143345,64447,,https://data.bls.gov/cew/data/api/2024/a/area/51153.csv
+2020,Stafford,"All industries, all ownerships (total covered)",2879,44339,58495,,https://data.bls.gov/cew/data/api/2020/a/area/51179.csv
+2021,Stafford,"All industries, all ownerships (total covered)",3056,45799,60834,,https://data.bls.gov/cew/data/api/2021/a/area/51179.csv
+2022,Stafford,"All industries, all ownerships (total covered)",3371,46727,63138,,https://data.bls.gov/cew/data/api/2022/a/area/51179.csv
+2023,Stafford,"All industries, all ownerships (total covered)",3286,46951,65925,,https://data.bls.gov/cew/data/api/2023/a/area/51179.csv
+2024,Stafford,"All industries, all ownerships (total covered)",3280,46071,68734,,https://data.bls.gov/cew/data/api/2024/a/area/51179.csv
+2020,Virginia,"All industries, all ownerships (total covered)",282884,3743712,65159,,https://data.bls.gov/cew/data/api/2020/a/area/51000.csv
+2021,Virginia,"All industries, all ownerships (total covered)",297191,3838861,67990,,https://data.bls.gov/cew/data/api/2021/a/area/51000.csv
+2022,Virginia,"All industries, all ownerships (total covered)",327821,3958628,71134,,https://data.bls.gov/cew/data/api/2022/a/area/51000.csv
+2023,Virginia,"All industries, all ownerships (total covered)",320770,4048912,74253,,https://data.bls.gov/cew/data/api/2023/a/area/51000.csv
+2024,Virginia,"All industries, all ownerships (total covered)",317533,4106139,77671,,https://data.bls.gov/cew/data/api/2024/a/area/51000.csv
+2020,Culpeper,NAICS 236220 Commercial & institutional building construction (private),13,97,61277,,https://data.bls.gov/cew/data/api/2020/a/area/51047.csv
+2021,Culpeper,NAICS 236220 Commercial & institutional building construction (private),12,93,69276,,https://data.bls.gov/cew/data/api/2021/a/area/51047.csv
+2022,Culpeper,NAICS 236220 Commercial & institutional building construction (private),11,89,74035,,https://data.bls.gov/cew/data/api/2022/a/area/51047.csv
+2023,Culpeper,NAICS 236220 Commercial & institutional building construction (private),9,85,76195,,https://data.bls.gov/cew/data/api/2023/a/area/51047.csv
+2024,Culpeper,NAICS 236220 Commercial & institutional building construction (private),8,93,79102,,https://data.bls.gov/cew/data/api/2024/a/area/51047.csv
+2020,Fairfax,NAICS 236220 Commercial & institutional building construction (private),200,4327,103351,,https://data.bls.gov/cew/data/api/2020/a/area/51059.csv
+2021,Fairfax,NAICS 236220 Commercial & institutional building construction (private),196,4442,105521,,https://data.bls.gov/cew/data/api/2021/a/area/51059.csv
+2022,Fairfax,NAICS 236220 Commercial & institutional building construction (private),215,4831,113129,,https://data.bls.gov/cew/data/api/2022/a/area/51059.csv
+2023,Fairfax,NAICS 236220 Commercial & institutional building construction (private),213,5058,126450,,https://data.bls.gov/cew/data/api/2023/a/area/51059.csv
+2024,Fairfax,NAICS 236220 Commercial & institutional building construction (private),207,5407,137789,,https://data.bls.gov/cew/data/api/2024/a/area/51059.csv
+2020,Fauquier,NAICS 236220 Commercial & institutional building construction (private),18,,,Suppressed (N),https://data.bls.gov/cew/data/api/2020/a/area/51061.csv
+2021,Fauquier,NAICS 236220 Commercial & institutional building construction (private),18,,,Suppressed (N),https://data.bls.gov/cew/data/api/2021/a/area/51061.csv
+2022,Fauquier,NAICS 236220 Commercial & institutional building construction (private),20,,,Suppressed (N),https://data.bls.gov/cew/data/api/2022/a/area/51061.csv
+2023,Fauquier,NAICS 236220 Commercial & institutional building construction (private),19,144,81134,,https://data.bls.gov/cew/data/api/2023/a/area/51061.csv
+2024,Fauquier,NAICS 236220 Commercial & institutional building construction (private),18,,,Suppressed (N),https://data.bls.gov/cew/data/api/2024/a/area/51061.csv
+2020,Loudoun,NAICS 236220 Commercial & institutional building construction (private),66,,,Suppressed (N),https://data.bls.gov/cew/data/api/2020/a/area/51107.csv
+2021,Loudoun,NAICS 236220 Commercial & institutional building construction (private),71,946,83122,,https://data.bls.gov/cew/data/api/2021/a/area/51107.csv
+2022,Loudoun,NAICS 236220 Commercial & institutional building construction (private),74,929,87337,,https://data.bls.gov/cew/data/api/2022/a/area/51107.csv
+2023,Loudoun,NAICS 236220 Commercial & institutional building construction (private),75,966,92427,,https://data.bls.gov/cew/data/api/2023/a/area/51107.csv
+2024,Loudoun,NAICS 236220 Commercial & institutional building construction (private),86,1083,97040,,https://data.bls.gov/cew/data/api/2024/a/area/51107.csv
+2020,Prince William,NAICS 236220 Commercial & institutional building construction (private),82,,,Suppressed (N),https://data.bls.gov/cew/data/api/2020/a/area/51153.csv
+2021,Prince William,NAICS 236220 Commercial & institutional building construction (private),90,,,Suppressed (N),https://data.bls.gov/cew/data/api/2021/a/area/51153.csv
+2022,Prince William,NAICS 236220 Commercial & institutional building construction (private),95,828,80118,,https://data.bls.gov/cew/data/api/2022/a/area/51153.csv
+2023,Prince William,NAICS 236220 Commercial & institutional building construction (private),91,950,80317,,https://data.bls.gov/cew/data/api/2023/a/area/51153.csv
+2024,Prince William,NAICS 236220 Commercial & institutional building construction (private),85,970,82079,,https://data.bls.gov/cew/data/api/2024/a/area/51153.csv
+2020,Stafford,NAICS 236220 Commercial & institutional building construction (private),22,,,Suppressed (N),https://data.bls.gov/cew/data/api/2020/a/area/51179.csv
+2021,Stafford,NAICS 236220 Commercial & institutional building construction (private),21,,,Suppressed (N),https://data.bls.gov/cew/data/api/2021/a/area/51179.csv
+2022,Stafford,NAICS 236220 Commercial & institutional building construction (private),21,,,Suppressed (N),https://data.bls.gov/cew/data/api/2022/a/area/51179.csv
+2023,Stafford,NAICS 236220 Commercial & institutional building construction (private),22,,,Suppressed (N),https://data.bls.gov/cew/data/api/2023/a/area/51179.csv
+2024,Stafford,NAICS 236220 Commercial & institutional building construction (private),21,246,56573,,https://data.bls.gov/cew/data/api/2024/a/area/51179.csv
+2020,Virginia,NAICS 236220 Commercial & institutional building construction (private),1499,19727,82545,,https://data.bls.gov/cew/data/api/2020/a/area/51000.csv
+2021,Virginia,NAICS 236220 Commercial & institutional building construction (private),1550,19979,84243,,https://data.bls.gov/cew/data/api/2021/a/area/51000.csv
+2022,Virginia,NAICS 236220 Commercial & institutional building construction (private),1667,20166,90434,,https://data.bls.gov/cew/data/api/2022/a/area/51000.csv
+2023,Virginia,NAICS 236220 Commercial & institutional building construction (private),1633,21135,97498,,https://data.bls.gov/cew/data/api/2023/a/area/51000.csv
+2024,Virginia,NAICS 236220 Commercial & institutional building construction (private),1638,22289,103355,,https://data.bls.gov/cew/data/api/2024/a/area/51000.csv
+2020,Culpeper,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",1,,,Suppressed (N),https://data.bls.gov/cew/data/api/2020/a/industry/518210.csv
+2023,Culpeper,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",1,,,Suppressed (N),https://data.bls.gov/cew/data/api/2023/a/industry/518210.csv
+2024,Culpeper,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",2,,,Suppressed (N),https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv
+2020,Fairfax,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",190,7130,152501,,https://data.bls.gov/cew/data/api/2020/a/industry/518210.csv
+2021,Fairfax,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",200,7575,178547,,https://data.bls.gov/cew/data/api/2021/a/industry/518210.csv
+2022,Fairfax,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",228,9366,170934,,https://data.bls.gov/cew/data/api/2022/a/industry/518210.csv
+2023,Fairfax,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",251,9887,186608,,https://data.bls.gov/cew/data/api/2023/a/industry/518210.csv
+2024,Fairfax,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",244,10574,211255,,https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv
+2020,Fauquier,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",5,3,84966,,https://data.bls.gov/cew/data/api/2020/a/industry/518210.csv
+2021,Fauquier,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",5,7,54418,,https://data.bls.gov/cew/data/api/2021/a/industry/518210.csv
+2022,Fauquier,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",11,87,115399,,https://data.bls.gov/cew/data/api/2022/a/industry/518210.csv
+2023,Fauquier,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",9,,,Suppressed (N),https://data.bls.gov/cew/data/api/2023/a/industry/518210.csv
+2024,Fauquier,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",8,,,Suppressed (N),https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv
+2020,Loudoun,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",81,1733,157551,,https://data.bls.gov/cew/data/api/2020/a/industry/518210.csv
+2021,Loudoun,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",88,1659,178934,,https://data.bls.gov/cew/data/api/2021/a/industry/518210.csv
+2022,Loudoun,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",104,1688,181541,,https://data.bls.gov/cew/data/api/2022/a/industry/518210.csv
+2023,Loudoun,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",110,1454,184250,,https://data.bls.gov/cew/data/api/2023/a/industry/518210.csv
+2024,Loudoun,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",110,1550,212811,,https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv
+2020,Prince William,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",30,262,121933,,https://data.bls.gov/cew/data/api/2020/a/industry/518210.csv
+2021,Prince William,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",33,313,116217,,https://data.bls.gov/cew/data/api/2021/a/industry/518210.csv
+2022,Prince William,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",35,345,102512,,https://data.bls.gov/cew/data/api/2022/a/industry/518210.csv
+2023,Prince William,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",37,393,99101,,https://data.bls.gov/cew/data/api/2023/a/industry/518210.csv
+2024,Prince William,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",35,371,106119,,https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv
+2020,Stafford,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",5,,,Suppressed (N),https://data.bls.gov/cew/data/api/2020/a/industry/518210.csv
+2021,Stafford,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",5,36,164941,,https://data.bls.gov/cew/data/api/2021/a/industry/518210.csv
+2022,Stafford,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",8,23,171305,,https://data.bls.gov/cew/data/api/2022/a/industry/518210.csv
+2023,Stafford,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",9,23,161903,,https://data.bls.gov/cew/data/api/2023/a/industry/518210.csv
+2024,Stafford,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",8,20,147916,,https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv
+2020,United States,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",30108,361635,137905,,https://data.bls.gov/cew/data/api/2020/a/industry/518210.csv
+2021,United States,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",37157,388805,155180,,https://data.bls.gov/cew/data/api/2021/a/industry/518210.csv
+2022,United States,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",46690,467130,158975,,https://data.bls.gov/cew/data/api/2022/a/industry/518210.csv
+2023,United States,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",52766,486208,171216,,https://data.bls.gov/cew/data/api/2023/a/industry/518210.csv
+2024,United States,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",55256,483804,194800,,https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv
+2020,Virginia,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",851,14370,134308,,https://data.bls.gov/cew/data/api/2020/a/industry/518210.csv
+2021,Virginia,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",1020,15024,161421,,https://data.bls.gov/cew/data/api/2021/a/industry/518210.csv
+2022,Virginia,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",1286,17358,155837,,https://data.bls.gov/cew/data/api/2022/a/industry/518210.csv
+2023,Virginia,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",1430,18440,166446,,https://data.bls.gov/cew/data/api/2023/a/industry/518210.csv
+2024,Virginia,"NAICS 518210 Computing infrastructure, data processing & web hosting (private)",1446,19506,186466,,https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv

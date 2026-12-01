@@ -1,0 +1,19 @@
+﻿geography,year,measure,value,source_url
+Virginia,FY2023,Jobs supported by DC industry (JLARC),74000,https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf
+Virginia,FY2023,"Labor income supported ($B, JLARC)",5.5,https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf
+Virginia,FY2023,"GDP supported ($B, JLARC)",9.1,https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf
+Virginia,FY2023,"Construction-phase jobs supported (35,000 direct) (JLARC)",59000,https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf
+Virginia,FY2023,"Operations jobs supported (4,400 direct) (JLARC)",15000,https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf
+Virginia,FY2023,Full-time DC employees (JLARC),"8,000+",https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf
+Loudoun,FY2023,DC share of total local tax revenue (JLARC),0.31,https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf
+Prince William,FY2023,DC share of total local tax revenue (JLARC),0.07,https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf
+Virginia,FY2023,"Cost of DC retail sales & use tax exemption ($M, JLARC)",928,https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf
+Virginia,—,Economic return per $1 of sales tax exemption (JLARC),0.48,https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf
+Virginia,2026 report,"Statewide economic impact ($B, NVTC)",40,https://www.nvtc.org/press-releases/new-nvtc-report-virginia-data-centers-drive-40-billion-in-statewide-economic-impact/
+Virginia,2026 report,Jobs supported (NVTC),"112,000+",https://www.nvtc.org/press-releases/new-nvtc-report-virginia-data-centers-drive-40-billion-in-statewide-economic-impact/
+Virginia,2026 report,"State tax revenue ($B, NVTC)",1.5+,https://www.nvtc.org/press-releases/new-nvtc-report-virginia-data-centers-drive-40-billion-in-statewide-economic-impact/
+Northern Virginia,2026 report,"Local property taxes ($B, NVTC)",1.3,https://www.nvtc.org/press-releases/new-nvtc-report-virginia-data-centers-drive-40-billion-in-statewide-economic-impact/
+Loudoun,2022,"Google Loudoun data centers: annual GDP contribution ($B, Deloitte for Google)",1.1,https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/5-ways-googles-data-centers-support-loudoun-county/
+Virginia,2024,"Google cumulative Virginia investment ($B, company)",4.2+,https://virginiabusiness.com/google-investing-1b-in-va-data-center-campuses/
+Virginia,2011-2024,"AWS infrastructure investment in Virginia ($B, company)",63.9,https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us
+Virginia,2024,Jobs supported annually by AWS in Virginia (company),16600,https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us

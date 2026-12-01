@@ -1,0 +1,40 @@
+﻿state,company,measure,amount_usd,status,source_url
+IA,Google,Cumulative investment in state since 2007,20000000000,Realized (cumulative),https://datacenters.google/locations/iowa/
+OK,Google,Cumulative investment in state since 2007,15000000000,Realized (cumulative),https://datacenters.google/locations/oklahoma/
+OR,Google,Cumulative investment in state since 2006,7000000000,Realized (cumulative),https://datacenters.google/locations/oregon/
+SC,Google,Cumulative investment in state since 2007,13000000000,Realized (cumulative),https://datacenters.google/locations/south-carolina/
+GA,Google,Cumulative investment in state since 2003,3000000000,Realized (cumulative),https://datacenters.google/locations/georgia/
+NC,Google,Cumulative investment in state since 2007,4000000000,Realized (cumulative),https://datacenters.google/locations/north-carolina/
+AL,Google,Cumulative investment in state since 2018,2000000000,Realized (cumulative),https://datacenters.google/locations/alabama/
+NV,Google,Cumulative investment in state since 2019,6000000000,Realized (cumulative),https://datacenters.google/locations/henderson-nevada/
+OH,Google,Cumulative investment in state since 2019,20000000000,Realized (cumulative),https://datacenters.google/locations/ohio/
+TN,Google,Cumulative investment in state since 2018,6000000000,Realized (cumulative),https://datacenters.google/locations/tennessee/
+TX,Google,Committed investment in Texas through 2027,40000000000,Announced,https://datacenters.google/locations/texas/
+OR,Meta,"Site investment (fact sheet, Sep 2026)",2000000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Prineville-Data-Center.pdf
+TX,Meta,"Site investment (fact sheet, Sep 2026)",1500000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Fort-Worth-Data-Center.pdf
+MO,Meta,"Site investment (fact sheet, Sep 2026)",1200000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Kansas-City-Data-Center.pdf
+TX,Meta,"Site investment (fact sheet, Sep 2026)",1200000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Temple-Data-Center.pdf
+NC,Meta,"Site investment (fact sheet, Sep 2026)",750000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Forest-City-Data-Center.pdf
+IA,Meta,"Site investment (fact sheet, Sep 2026)",2500000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Altoona-Data-Center.pdf
+NM,Meta,"Site investment (fact sheet, Sep 2026)",2500000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf
+OH,Meta,"Site investment (fact sheet, Sep 2026)",1500000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-New-Albany-Data-Center.pdf
+VA,Meta,"Site investment (fact sheet, Sep 2026)",1000000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Henrico-Data-Center.pdf
+AL,Meta,"Site investment (fact sheet, Sep 2026)",1500000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Huntsville-Data-Center.pdf
+UT,Meta,"Site investment (fact sheet, Sep 2026)",1500000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Eagle-Mountain-Data-Center.pdf
+IL,Meta,"Site investment (fact sheet, Sep 2026)",1000000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-DeKalb-Data-Center.pdf
+TN,Meta,"Site investment (fact sheet, Sep 2026)",1500000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Gallatin-Data-Center.pdf
+GA,Meta,"Site investment (fact sheet, Sep 2026)",2000000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf
+AZ,Meta,"Site investment (fact sheet, Sep 2026)",1200000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Mesa-Data-Center.pdf
+NE,Meta,"Site investment (fact sheet, Sep 2026)",2500000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Sarpy-Data-Center.pdf
+ID,Meta,"Site investment (fact sheet, Sep 2026)",1200000000,Realized (cumulative),https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Kuna-Data-Center.pdf
+LA,Meta,Richland Parish site investment,50000000000,In progress,https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Richland-Parish-Data-Center.pdf
+OR,AWS,Capital investment in Morrow & Umatilla counties 2012-2021,15600000000,Realized (cumulative),https://www.aboutamazon.com/news/aws/committed-to-our-communities-the-economic-impact-of-awss-15-6-billion-investment-in-oregon
+IN,AWS,Indiana data center investment,11000000000,In progress,https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us
+NC,Amazon,Richmond County campus,10000000000,In progress,https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news
+TX,Crusoe/Lancium (Project Radiance),Abilene campus capital (8 buildings),47000000000,In progress,https://texasedc.org/assets/main/awards/CEDA2025/abilene-2025-ceda.pdf
+NC,Apple,"Maiden campus investment (county estimate, 2018)",5000000000,Realized (cumulative),https://www.newsobserver.com/news/business/article214062219.html
+TX,Microsoft,"San Antonio West Side data centers, spending since 2015 (TDLR filings)",1170000000,Realized (cumulative),https://sanantonioreport.org/with-ut-sale-cluster-of-data-centers-on-west-side-continues-to-grow/
+AZ,Apple,Mesa Global Data and Command Center (opened 2018),2000000000,Realized (cumulative),https://mesanow.org/news/public/article/2149
+GA,Google,Columbia County data center (at least),17000000000,Announced,https://www.wrdw.com/2026/08/28/columbia-county-development-authority-finalizing-deal-with-google-property-tax-relief/
+AZ,LPI Group,"Project Midway, Pinal County",6600000000,Announced,https://pinalpost.com/supervisors-approve-project-midway-data-center-near-casa-grande/
+IL,Stream Data Centers,Elk Grove Village campus (3 buildings),588000000,In progress,https://www.dailyherald.com/2026/11/20/new-elk-grove-village-data-center-to-get-tax-break/

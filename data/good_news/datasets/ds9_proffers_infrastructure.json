@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "file": "good_news/datasets/ds9_proffers_infrastructure",
+    "description": "Developer proffers and data-center-funded infrastructure found in public sources. EXCLUDED: PW Digital Gateway (rezoning voided by courts) and STACK Bristow Campus (denied Sept 9, 2025). Items flagged \"verify\" rely on secondary sources.",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: DS9_Proffers_Infrastructure",
+    "row_count": 9,
+    "fields": [
+      "project_item",
+      "county",
+      "date",
+      "status",
+      "commitment",
+      "value_as_reported",
+      "source_url"
+    ],
+    "schema_version": "1.1",
+    "sheet": "DS9_Proffers_Infrastructure",
+    "original_headers": {
+      "project_item": "Project / item",
+      "county": "County",
+      "date": "Date",
+      "status": "Status",
+      "commitment": "Commitment",
+      "value_as_reported": "Value (as reported)",
+      "source_url": "Source URL"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "project_item": "Belmont Innovation Campus",
+      "county": "Loudoun",
+      "date": "2024-04-10",
+      "status": "Approved",
+      "commitment": "Passive open-space park with pedestrian trail network and sidewalks; enlarged Goose Creek buffers; environmental protections; accommodation of Gloucester Pkwy and Russell Branch Pkwy extensions",
+      "value_as_reported": "Not quantified",
+      "source_url": "https://www.loudoun.gov/ArchiveCenter/ViewFile/Item/13812"
+    },
+    {
+      "project_item": "Stafford Technology Center",
+      "county": "Stafford",
+      "date": "2024-09-18",
+      "status": "Approved",
+      "commitment": "Reuse water as sole primary cooling source once AWS-built Aquia reuse system is extended; developer-funded bridging water/sewer upgrades",
+      "value_as_reported": "~$58M (county staff estimate of bridging upgrades)",
+      "source_url": "https://www.fxbgadvance.com/p/stafford-supervisors-approve-stafford"
+    },
+    {
+      "project_item": "Aquia WWTP reuse system (Amazon & STACK)",
+      "county": "Stafford",
+      "date": "2025-12-08 (reported)",
+      "status": "Under way",
+      "commitment": "Upgrade of Aquia Wastewater Treatment Plant and pump stations for data center water reuse, at no cost to taxpayers (company-reported)",
+      "value_as_reported": "$300M+ (company-reported)",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news"
+    },
+    {
+      "project_item": "Stafford reclaimed water program",
+      "county": "Stafford",
+      "date": "Undated county page",
+      "status": "In development",
+      "commitment": "Data centers cover cost of building and operating reclaimed system and help fund wider water/sewer infrastructure; county estimates savings to Stafford Utilities",
+      "value_as_reported": "$50M+ estimated savings (county)",
+      "source_url": "https://utilities.staffordcountyva.gov/your_water/reclaimed_water.php"
+    },
+    {
+      "project_item": "Stafford reuse water receipts",
+      "county": "Stafford",
+      "date": "FY2026 Q3 review (Apr 21, 2026)",
+      "status": "Received",
+      "commitment": "Revenue received from data center reuse water, programmed into FY27-36 CIP",
+      "value_as_reported": "$8.8M received",
+      "source_url": "https://www.potomaclocal.com/2026/04/22/stafford-supervisors-review-data-center-revenue-forecast-long-term-gains-projected-near-term-questions-remain/"
+    },
+    {
+      "project_item": "Devlin Technology Park (REZ2022-00022)",
+      "county": "Prince William",
+      "date": "2023-11-28",
+      "status": "Approved (contested)",
+      "commitment": "Proffer statement (Nov 6, 2023 version) includes $0.61/sf fire & rescue, $2.50/sf transportation, $75/acre water quality; staff LOS table estimated up to ~$11.0M excluding park items. The park dedication and $5M park contribution were removed before approval (InsideNoVa). Final amended proffer amounts not independently verified.",
+      "value_as_reported": "Up to ~$11.0M (estimate at max 0.30 FAR; verify)",
+      "source_url": "https://eservice.pwcgov.org/planning/documents/BOCS/REZ2022-00022.pdf"
+    },
+    {
+      "project_item": "Remington Technology Park amendment",
+      "county": "Fauquier",
+      "date": "2026-07 (approved 3-1)",
+      "status": "Approved",
+      "commitment": "Amendment allowing on-site power; parks & recreation contribution reportedly raised from $6M to $10M plus fire/EMS equipment and training",
+      "value_as_reported": "$10M parks (SECONDARY: AI-generated meeting summary; verify against county ordinance)",
+      "source_url": "https://citizenportal.ai/articles/10438562/virginia/fauquier-county/supervisors-approve-remington-technology-park-amendments-allowing-on-site-fuel-cells-with-proffers"
+    },
+    {
+      "project_item": "Fairfax Stonecroft land sale",
+      "county": "Fairfax",
+      "date": "2026-03-17",
+      "status": "PSA approved; closing expected spring 2027",
+      "commitment": "Sale of 41.7 of 128 county acres to a DC developer; frees land in exchange for funding new police training facilities; price exceeds third-party appraisal",
+      "value_as_reported": "$166.8M sale price",
+      "source_url": "https://www.fairfaxcounty.gov/topics/proposed-sale-county-owned-land-3721-stonecroft-boulevard"
+    },
+    {
+      "project_item": "Amazon GWU campus agreement (\"Project Potomac Promise\")",
+      "county": "Loudoun",
+      "date": "2026-10-20",
+      "status": "Preliminary agreement",
+      "commitment": "Donation of 25 acres (~$65M value) for indoor sports/recreation and arts center; $5M to Housing Fund; withdrawal of DC application",
+      "value_as_reported": "$5M cash + 25 acres",
+      "source_url": "https://www.loudounnow.com/news/amazon-donates-25-acres-of-gwu-campus-to-loudoun-pledges-no-data-centers/article_d991240d-5176-4acf-ae84-f23e0dc8e2b3.html"
+    }
+  ]
+}

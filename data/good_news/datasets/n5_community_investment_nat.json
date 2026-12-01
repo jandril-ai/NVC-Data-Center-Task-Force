@@ -1,0 +1,758 @@
+{
+  "meta": {
+    "file": "good_news/datasets/n5_community_investment_nat",
+    "description": "N5 – National inventory of company community investments with a published dollar amount (outside the NoVA DS10 inventory); company-reported unless noted",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: N5_Community_Investment_Nat",
+    "row_count": 61,
+    "fields": [
+      "state",
+      "place",
+      "company",
+      "period",
+      "bucket",
+      "item",
+      "amount_usd",
+      "source_url",
+      "note"
+    ],
+    "schema_version": "1.1",
+    "sheet": "N5_Community_Investment_Nat",
+    "original_headers": {
+      "state": "State",
+      "place": "Place",
+      "company": "Company",
+      "period": "Period",
+      "bucket": "Bucket",
+      "item": "Item",
+      "amount_usd": "Amount (US$)",
+      "source_url": "Source URL",
+      "note": "Note"
+    },
+    "notes": [],
+    "summary_rows": [
+      {
+        "row": 65,
+        "label": "Grants, donations & scholarships – total",
+        "values": {
+          "amount_usd": 100878458
+        },
+        "formulas": {
+          "amount_usd": "=SUMIFS(G3:G63,E3:E63,\"Grants, donations & scholarships\")"
+        }
+      },
+      {
+        "row": 66,
+        "label": "Energy bill assistance / affordability – total",
+        "values": {
+          "amount_usd": 238500000
+        },
+        "formulas": {
+          "amount_usd": "=SUMIFS(G3:G63,E3:E63,\"Energy bill assistance / affordability\")"
+        }
+      },
+      {
+        "row": 67,
+        "label": "Public infrastructure – total",
+        "values": {
+          "amount_usd": 1227500000
+        },
+        "formulas": {
+          "amount_usd": "=SUMIFS(G3:G63,E3:E63,\"Public infrastructure\")"
+        }
+      },
+      {
+        "row": 68,
+        "label": "Housing – total",
+        "values": {
+          "amount_usd": 5000000
+        },
+        "formulas": {
+          "amount_usd": "=SUMIFS(G3:G63,E3:E63,\"Housing\")"
+        }
+      },
+      {
+        "row": 69,
+        "label": "Meta direct funding to schools & nonprofits, 17 US sites – total",
+        "values": {
+          "amount_usd": 74400000
+        },
+        "formulas": {
+          "amount_usd": "=SUMIFS(G3:G63,C3:C63,\"Meta\",E3:E63,\"Grants, donations & scholarships\")"
+        }
+      }
+    ]
+  },
+  "records": [
+    {
+      "state": "OR",
+      "place": "Crook County (Prineville)",
+      "company": "Meta",
+      "period": "since 2011 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 5700000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Prineville-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "TX",
+      "place": "Tarrant County (Fort Worth)",
+      "company": "Meta",
+      "period": "since 2015+ (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 5200000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Fort-Worth-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "MO",
+      "place": "Kansas City area",
+      "company": "Meta",
+      "period": "since 2022+ (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 1900000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Kansas-City-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "TX",
+      "place": "Bell County (Temple)",
+      "company": "Meta",
+      "period": "since 2022+ (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 1700000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Temple-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "NC",
+      "place": "Rutherford County",
+      "company": "Meta",
+      "period": "since 2011 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 6400000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Forest-City-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "IA",
+      "place": "Polk County (Altoona)",
+      "company": "Meta",
+      "period": "since 2015 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 5600000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Altoona-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "NM",
+      "place": "Valencia County",
+      "company": "Meta",
+      "period": "since 2019 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 6200000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "OH",
+      "place": "Franklin/Licking counties",
+      "company": "Meta",
+      "period": "since 2019 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 7800000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-New-Albany-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "VA",
+      "place": "Henrico County",
+      "company": "Meta",
+      "period": "since 2019 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 4200000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Henrico-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "AL",
+      "place": "Madison County",
+      "company": "Meta",
+      "period": "since 2019 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 4500000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Huntsville-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "UT",
+      "place": "Utah County",
+      "company": "Meta",
+      "period": "since 2019 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 5200000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Eagle-Mountain-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "IL",
+      "place": "DeKalb County",
+      "company": "Meta",
+      "period": "since 2021 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 2600000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-DeKalb-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "TN",
+      "place": "Sumner County",
+      "company": "Meta",
+      "period": "since 2021 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 2200000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Gallatin-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "GA",
+      "place": "Stanton Springs area",
+      "company": "Meta",
+      "period": "since 2019 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 5600000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "AZ",
+      "place": "Maricopa County",
+      "company": "Meta",
+      "period": "since 2021 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 2400000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Mesa-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "NE",
+      "place": "Sarpy County",
+      "company": "Meta",
+      "period": "since 2019 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 5700000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Sarpy-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "ID",
+      "place": "Ada County",
+      "company": "Meta",
+      "period": "since 2022 (cumulative, as of Sep 2026)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 1500000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Kuna-Data-Center.pdf",
+      "note": "\"Direct funding to schools and nonprofits\" (floor; \"+\" values)."
+    },
+    {
+      "state": "MO",
+      "place": "Montgomery County",
+      "company": "Amazon",
+      "period": "2026",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations",
+      "amount_usd": 150000,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+      "note": null
+    },
+    {
+      "state": "PA",
+      "place": "Northeastern PA",
+      "company": "Amazon",
+      "period": "2025",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations",
+      "amount_usd": 250000,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+      "note": null
+    },
+    {
+      "state": "GA",
+      "place": "Newton/Butts/Douglas counties",
+      "company": "Amazon",
+      "period": "2025",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations",
+      "amount_usd": 400000,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+      "note": null
+    },
+    {
+      "state": "OR",
+      "place": "Eastern Oregon",
+      "company": "AWS",
+      "period": "2024",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (solar for nonprofits)",
+      "amount_usd": 1200000,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us",
+      "note": null
+    },
+    {
+      "state": "OR",
+      "place": "Hermiston",
+      "company": "AWS",
+      "period": "2024",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (sportsplex lighting)",
+      "amount_usd": 300000,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us",
+      "note": null
+    },
+    {
+      "state": "IN",
+      "place": "St. Joseph County",
+      "company": "AWS",
+      "period": "2024",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (community fund)",
+      "amount_usd": 250000,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us",
+      "note": null
+    },
+    {
+      "state": "VA",
+      "place": "Louisa County",
+      "company": "Amazon",
+      "period": "to 2026",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & workforce partnerships",
+      "amount_usd": 700000,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+      "note": null
+    },
+    {
+      "state": "OR",
+      "place": "Morrow/Umatilla counties",
+      "company": "AWS",
+      "period": "2022",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations",
+      "amount_usd": 2000000,
+      "source_url": "https://www.aboutamazon.com/news/aws/aws-donates-2-million-to-organizations-in-eastern-oregon",
+      "note": null
+    },
+    {
+      "state": "OR",
+      "place": "Morrow/Umatilla counties",
+      "company": "AWS",
+      "period": "2024",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (InCommunities micro-grants offered)",
+      "amount_usd": 175000,
+      "source_url": "https://hermistonherald.com/2024/07/11/amazon-web-services-pledges-350k-for-projects-in-umatilla-morrow-counties/",
+      "note": null
+    },
+    {
+      "state": "IA",
+      "place": "Council Bluffs",
+      "company": "Google",
+      "period": "2026",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (schools)",
+      "amount_usd": 100000,
+      "source_url": "https://www.govtech.com/education/k-12/iowa-school-district-receives-100k-from-google-for-stem-projects",
+      "note": null
+    },
+    {
+      "state": "IA",
+      "place": "Council Bluffs",
+      "company": "Google",
+      "period": "2023",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations",
+      "amount_usd": 150000,
+      "source_url": "https://www.wowt.com/2023/11/14/google-donates-150k-council-bluffs-nonprofits-supporting-education/",
+      "note": null
+    },
+    {
+      "state": "TX",
+      "place": "Midlothian ISD",
+      "company": "Google",
+      "period": "2024",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (schools)",
+      "amount_usd": 150000,
+      "source_url": "https://www.midlothianisd.org/about/district-news/news-detail-page/~board/midlothian-isd-news/post/misd-receives-150000-grant-from-google",
+      "note": null
+    },
+    {
+      "state": "TX",
+      "place": "Midlothian ISD",
+      "company": "Google",
+      "period": "2023",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (schools)",
+      "amount_usd": 141000,
+      "source_url": "https://dallasinnovates.com/midlothian-isd-education-foundation-receives-141k-grant-from-google/",
+      "note": null
+    },
+    {
+      "state": "NE",
+      "place": "Omaha area",
+      "company": "Google",
+      "period": "2024",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations",
+      "amount_usd": 200000,
+      "source_url": "https://chadronradio.com/google-donates-more-than-200000-to-support-community-programming-for-nebraska-schools-and-nonprofits/",
+      "note": null
+    },
+    {
+      "state": "NE",
+      "place": "Omaha area",
+      "company": "Google",
+      "period": "2023",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations",
+      "amount_usd": 156000,
+      "source_url": "https://nebraskaexaminer.com/2023/12/08/google-gives-156000-to-youth-programs-near-its-nebraska-data-centers/",
+      "note": null
+    },
+    {
+      "state": "IA",
+      "place": "Southwest Iowa",
+      "company": "Google",
+      "period": "2025-26",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Environmental grant (water quality)",
+      "amount_usd": 1300000,
+      "source_url": "https://datacenters.google/locations/iowa/",
+      "note": null
+    },
+    {
+      "state": "IN",
+      "place": "Statewide",
+      "company": "Google",
+      "period": "2025-26",
+      "bucket": "Energy bill assistance / affordability",
+      "item": "Energy assistance (Energy Saver Program)",
+      "amount_usd": 1000000,
+      "source_url": "https://datacenters.google/locations/indiana/",
+      "note": null
+    },
+    {
+      "state": "OK",
+      "place": "Tulsa",
+      "company": "Google",
+      "period": "2025",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (STEM)",
+      "amount_usd": 5000000,
+      "source_url": "https://www.gstatic.com/marketing-cms/86/d2/0fbf33b2476fa90bb7bc3d9971db/data-center-community-impact-report-2025-external-stakeholder-briefing.pdf",
+      "note": null
+    },
+    {
+      "state": "GA",
+      "place": "Douglas County (Mercer Univ.)",
+      "company": "Google",
+      "period": "2025",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations",
+      "amount_usd": 42000,
+      "source_url": "https://www.gstatic.com/marketing-cms/86/d2/0fbf33b2476fa90bb7bc3d9971db/data-center-community-impact-report-2025-external-stakeholder-briefing.pdf",
+      "note": null
+    },
+    {
+      "state": "SC",
+      "place": "Berkeley/Dorchester area",
+      "company": "Google",
+      "period": "2024-25",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (home weatherization after Helene)",
+      "amount_usd": 1000000,
+      "source_url": "https://datacenters.google/locations/south-carolina/",
+      "note": null
+    },
+    {
+      "state": "GA",
+      "place": "Greater Atlanta",
+      "company": "Microsoft",
+      "period": "one year (2024-25)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations",
+      "amount_usd": 1400000,
+      "source_url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Georgia.pdf",
+      "note": null
+    },
+    {
+      "state": "WY",
+      "place": "Cheyenne",
+      "company": "Microsoft",
+      "period": "since 2018",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Grants & donations (cumulative)",
+      "amount_usd": 2400000,
+      "source_url": "https://cheyenneleads.org/wp-content/uploads/2026/06/Microsoft-Data-Center-Economic-Impact_CheyenneWY_FY26Q4.pdf",
+      "note": null
+    },
+    {
+      "state": "AZ",
+      "place": "West Valley",
+      "company": "Microsoft",
+      "period": "since 2021",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Scholarships (Datacenter Academy)",
+      "amount_usd": 375000,
+      "source_url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Arizona.pdf",
+      "note": null
+    },
+    {
+      "state": "LA",
+      "place": "Richland Parish",
+      "company": "Meta",
+      "period": "to Sep 2026",
+      "bucket": "Energy bill assistance / affordability",
+      "item": "Energy bill assistance (Entergy low/fixed-income + efficiency)",
+      "amount_usd": 215000000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Richland-Parish-Data-Center.pdf",
+      "note": null
+    },
+    {
+      "state": "IN",
+      "place": "I&M territory",
+      "company": "Amazon",
+      "period": "2026",
+      "bucket": "Energy bill assistance / affordability",
+      "item": "Energy bill assistance",
+      "amount_usd": 2500000,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+      "note": null
+    },
+    {
+      "state": "NV",
+      "place": "Statewide",
+      "company": "Google",
+      "period": "commitment",
+      "bucket": "Energy bill assistance / affordability",
+      "item": "Energy affordability commitment",
+      "amount_usd": 10000000,
+      "source_url": "https://datacenters.google/locations/henderson-nevada/",
+      "note": null
+    },
+    {
+      "state": "OR",
+      "place": "The Dalles",
+      "company": "Google",
+      "period": "2026 (announced)",
+      "bucket": "Energy bill assistance / affordability",
+      "item": "Energy Impact Fund (announced)",
+      "amount_usd": 10000000,
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/the-dalles-data-center-20-years/",
+      "note": null
+    },
+    {
+      "state": "WY",
+      "place": "Cheyenne",
+      "company": "Microsoft",
+      "period": "completed + future",
+      "bucket": "Public infrastructure",
+      "item": "Public infrastructure (roads, storm sewer, trails, water)",
+      "amount_usd": 68000000,
+      "source_url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
+      "note": null
+    },
+    {
+      "state": "OR",
+      "place": "The Dalles",
+      "company": "Google",
+      "period": "completed",
+      "bucket": "Public infrastructure",
+      "item": "Public infrastructure (wells, reservoirs, pump & lift stations)",
+      "amount_usd": 28500000,
+      "source_url": "https://www.thedalles.gov/business/google_data_centers/google_water_infrastructure_contributions.php",
+      "note": null
+    },
+    {
+      "state": "WA",
+      "place": "Quincy",
+      "company": "Microsoft & City of Quincy",
+      "period": "2021",
+      "bucket": "Public infrastructure",
+      "item": "Public infrastructure (Quincy Water Reuse Utility, total cost)",
+      "amount_usd": 31000000,
+      "source_url": "https://www.epa.gov/waterreuse/water-reuse-case-study-quincy-washington",
+      "note": null
+    },
+    {
+      "state": "LA",
+      "place": "Richland Parish",
+      "company": "Meta",
+      "period": "to Sep 2026",
+      "bucket": "Public infrastructure",
+      "item": "Local infrastructure improvements (incl. Delhi wastewater plant)",
+      "amount_usd": 1000000000,
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Richland-Parish-Data-Center.pdf",
+      "note": null
+    },
+    {
+      "state": "UT",
+      "place": "Eagle Mountain",
+      "company": "Data center developers",
+      "period": "to 2026",
+      "bucket": "Housing",
+      "item": "Housing fund (down-payment assistance)",
+      "amount_usd": 5000000,
+      "source_url": "https://eaglemountain.gov/data-centers-in-eagle-mountain/",
+      "note": null
+    },
+    {
+      "state": "TX",
+      "place": "Red Oak",
+      "company": "Compass Datacenters",
+      "period": "2026",
+      "bucket": "Grants, donations & scholarships",
+      "item": "One-time donation to Red Oak ISD (funding gap)",
+      "amount_usd": 5000000,
+      "source_url": "https://www.redoakisd.org/post-details/~board/district-news-red-oak-independent-school-district/post/compass-datacenters-donates-5-million-to-help-red-oak-isd-address-unexpected-funding-gap-support-staff",
+      "note": null
+    },
+    {
+      "state": "GA",
+      "place": "Peachtree City",
+      "company": "QTS",
+      "period": "2025",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Matching gift to Rotary Club of Peachtree City",
+      "amount_usd": 65000,
+      "source_url": "https://thecitizen.com/2025/08/01/a-day-of-giving-rotary-club-of-peachtree-city-awards-grants-to-13-local-nonprofits-and-receives-major-matching-gift-from-qts-data-centers/",
+      "note": null
+    },
+    {
+      "state": "NV",
+      "place": "Clark County",
+      "company": "Google",
+      "period": "2022",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Communities In Schools + Serving Our Kids",
+      "amount_usd": 200000,
+      "source_url": "https://www.cisnevada.org/communities-in-schools-of-southern-nevada-expands-support-with-google-donation/",
+      "note": null
+    },
+    {
+      "state": "NV",
+      "place": "Henderson / Storey County",
+      "company": "Google",
+      "period": "Jan 2023",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Data Center Community Grants, 8 organizations",
+      "amount_usd": 177000,
+      "source_url": "https://nevadabusiness.com/2023/01/google-provides-grant-funding-to-eight-nevada-based-organizations/",
+      "note": "\"More than\"; floor value."
+    },
+    {
+      "state": "NV",
+      "place": "Henderson / Storey County",
+      "company": "Google",
+      "period": "Oct 2023",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Data center community grants, 8 organizations",
+      "amount_usd": 275000,
+      "source_url": "https://nevadabusiness.com/2023/10/google-provides-over-275k-in-grant-funding-to-eight-nevada-based-organizations/",
+      "note": "\"Over\"; floor value."
+    },
+    {
+      "state": "NV",
+      "place": "Henderson / Storey County",
+      "company": "Google",
+      "period": "Jul 2024",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Data Center Community Impact Program, 12 organizations",
+      "amount_usd": 300000,
+      "source_url": "https://nevadabusiness.com/2024/07/12-nevada-based-organizations-receive-300k-in-support-from-googles-data-center-community-impact-program/",
+      "note": "\"Over\"; floor value."
+    },
+    {
+      "state": "NV",
+      "place": "Reno",
+      "company": "Switch",
+      "period": "2015",
+      "bucket": "Grants, donations & scholarships",
+      "item": "UNR Innevation Center interior build-out",
+      "amount_usd": 500000,
+      "source_url": "https://www.unr.edu/nevada-today/news/2015/innevation-center",
+      "note": "\"Half-million-dollar\"."
+    },
+    {
+      "state": "AZ",
+      "place": "El Mirage / Goodyear",
+      "company": "Microsoft",
+      "period": "2025",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Maricopa Community Colleges Foundation student aid",
+      "amount_usd": 300000,
+      "source_url": "https://www.mcccdf.org/news/maricopa-community-colleges-foundation-received-microsoft-donation-to-support-local-students/",
+      "note": "Separate from the $375K Datacenter Academy scholarships row."
+    },
+    {
+      "state": "AZ",
+      "place": "Mesa (SRP watersheds)",
+      "company": "Google",
+      "period": "2023",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Donation to SRP watershed restoration / wildfire risk reduction",
+      "amount_usd": 150000,
+      "source_url": "https://content.govdelivery.com/accounts/AZMESA/bulletins/36d3c1b",
+      "note": "Environmental donation."
+    },
+    {
+      "state": "SC",
+      "place": "Berkeley County",
+      "company": "Google",
+      "period": "2016",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Technology grants to four schools",
+      "amount_usd": 172458,
+      "source_url": "https://berkeleyobserver.com/2016/05/17/berkeley-county-schools-receive-major-grants-google/",
+      "note": "2015 Devon Forest $50K grant not added (possible overlap)."
+    },
+    {
+      "state": "OK",
+      "place": "Mayes County (Pryor)",
+      "company": "Google",
+      "period": "2011–2016 (cumulative)",
+      "bucket": "Grants, donations & scholarships",
+      "item": "Local donations since 2011 (STEM, Chromebooks)",
+      "amount_usd": 1500000,
+      "source_url": "https://www.k12dive.com/news/google-data-center-creates-boon-for-oklahoma-district/432248/",
+      "note": "Reported Dec 2016; separate from the 2025 Tulsa $5M row."
+    },
+    {
+      "state": "ID",
+      "place": "Kuna",
+      "company": "Meta",
+      "period": "2026 (committed)",
+      "bucket": "Public infrastructure",
+      "item": "Water and wastewater infrastructure for the City of Kuna",
+      "amount_usd": 100000000,
+      "source_url": "https://www.ktvb.com/article/news/local/meta-unveils-massive-kuna-data-center-h-eco-friendly-design-100m-city-infrastructure-investment/277-033c2071-a9e7-4c73-9153-2372cb1230db",
+      "note": "Company figure reported by KTVB; committed."
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "file": "good_news/datasets/ds7_principal_taxpayers",
+    "description": "Principal real property taxpayers from FY2025 ACFR statistical sections (Loudoun Table H; PWC Table 9). Classification is the analyst's identification of the owner type; owner names abbreviated.",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: DS7_Principal_Taxpayers",
+    "row_count": 13,
+    "fields": [
+      "locality",
+      "year",
+      "rank",
+      "taxpayer_as_listed",
+      "assessed_value_usd_b",
+      "classification_analyst",
+      "source_url"
+    ],
+    "schema_version": "1.1",
+    "sheet": "DS7_Principal_Taxpayers",
+    "original_headers": {
+      "locality": "Locality",
+      "year": "Year",
+      "rank": "Rank",
+      "taxpayer_as_listed": "Taxpayer (as listed)",
+      "assessed_value_usd_b": "Assessed value ($B)",
+      "classification_analyst": "Classification (analyst)",
+      "source_url": "Source URL"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "locality": "Loudoun",
+      "year": 2025,
+      "rank": 1,
+      "taxpayer_as_listed": "Digital Loudoun 3 LLC (Digital Realty)",
+      "assessed_value_usd_b": 2.76,
+      "classification_analyst": "Data center",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": 2025,
+      "rank": 2,
+      "taxpayer_as_listed": "NTT Global Data Centers",
+      "assessed_value_usd_b": 2.63,
+      "classification_analyst": "Data center",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": 2025,
+      "rank": 3,
+      "taxpayer_as_listed": "Amazon Data Services",
+      "assessed_value_usd_b": 2.32,
+      "classification_analyst": "Data center",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": 2025,
+      "rank": 4,
+      "taxpayer_as_listed": "Digital Loudoun Parkway Center (Digital Realty)",
+      "assessed_value_usd_b": 1.47,
+      "classification_analyst": "Data center",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": 2025,
+      "rank": 5,
+      "taxpayer_as_listed": "Equinix",
+      "assessed_value_usd_b": 1.43,
+      "classification_analyst": "Data center",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": 2025,
+      "rank": 6,
+      "taxpayer_as_listed": "Microsoft",
+      "assessed_value_usd_b": 1.36,
+      "classification_analyst": "Data center",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": 2025,
+      "rank": 7,
+      "taxpayer_as_listed": "Aligned Data Centers",
+      "assessed_value_usd_b": 1.26,
+      "classification_analyst": "Data center",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": 2025,
+      "rank": 8,
+      "taxpayer_as_listed": "Kaveh Ventures",
+      "assessed_value_usd_b": 0.99,
+      "classification_analyst": "Not determined",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": 2025,
+      "rank": 9,
+      "taxpayer_as_listed": "C1 / CyrusOne",
+      "assessed_value_usd_b": 0.97,
+      "classification_analyst": "Data center",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": 2025,
+      "rank": 10,
+      "taxpayer_as_listed": "Compass Datacenters",
+      "assessed_value_usd_b": 0.95,
+      "classification_analyst": "Data center",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": 2025,
+      "rank": "Top 10 total",
+      "taxpayer_as_listed": "(9.38% of total assessed value)",
+      "assessed_value_usd_b": 16.14,
+      "classification_analyst": null,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Loudoun",
+      "year": 2016,
+      "rank": "Top 10 total",
+      "taxpayer_as_listed": "(2.74% of total assessed value)",
+      "assessed_value_usd_b": 2,
+      "classification_analyst": null,
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/218084/Loudoun-County-ACFR-FY-2025"
+    },
+    {
+      "locality": "Prince William",
+      "year": 2025,
+      "rank": 1,
+      "taxpayer_as_listed": "Amazon Data Services (2.81% of total assessed value)",
+      "assessed_value_usd_b": 3,
+      "classification_analyst": "Data center",
+      "source_url": "https://emma.msrb.org/P11908411.pdf"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "file": "good_news/datasets/ds8_census_households",
+    "description": "U.S. Census Bureau QuickFacts (ACS 2020-2024 5-year estimates; Vintage 2025 population estimates). Used for per-household KPIs.",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: DS8_Census_Households",
+    "row_count": 6,
+    "fields": [
+      "county",
+      "households_acs_2020_2024",
+      "population_july_1_2025_est",
+      "median_owner_occupied_home_value_acs_2020_2024_usd",
+      "median_household_income_acs_2020_2024_usd",
+      "source_url"
+    ],
+    "schema_version": "1.1",
+    "sheet": "DS8_Census_Households",
+    "original_headers": {
+      "county": "County",
+      "households_acs_2020_2024": "Households (ACS 2020-2024)",
+      "population_july_1_2025_est": "Population (July 1, 2025 est.)",
+      "median_owner_occupied_home_value_acs_2020_2024_usd": "Median owner-occupied home value (ACS 2020-2024, $)",
+      "median_household_income_acs_2020_2024_usd": "Median household income (ACS 2020-2024, $)",
+      "source_url": "Source URL"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "county": "Loudoun",
+      "households_acs_2020_2024": 143032,
+      "population_july_1_2025_est": 449749,
+      "median_owner_occupied_home_value_acs_2020_2024_usd": 743800,
+      "median_household_income_acs_2020_2024_usd": 181765,
+      "source_url": "https://www.census.gov/quickfacts/fact/table/loudouncountyvirginia,princewilliamcountyvirginia,fairfaxcountyvirginia,culpepercountyvirginia,fauquiercountyvirginia,staffordcountyvirginia/HSD410223"
+    },
+    {
+      "county": "Prince William",
+      "households_acs_2020_2024": 156798,
+      "population_july_1_2025_est": 502966,
+      "median_owner_occupied_home_value_acs_2020_2024_usd": 530100,
+      "median_household_income_acs_2020_2024_usd": 131402,
+      "source_url": "https://www.census.gov/quickfacts/fact/table/loudouncountyvirginia,princewilliamcountyvirginia,fairfaxcountyvirginia,culpepercountyvirginia,fauquiercountyvirginia,staffordcountyvirginia/HSD410223"
+    },
+    {
+      "county": "Fairfax",
+      "households_acs_2020_2024": 414101,
+      "population_july_1_2025_est": 1167873,
+      "median_owner_occupied_home_value_acs_2020_2024_usd": 732800,
+      "median_household_income_acs_2020_2024_usd": 153637,
+      "source_url": "https://www.census.gov/quickfacts/fact/table/loudouncountyvirginia,princewilliamcountyvirginia,fairfaxcountyvirginia,culpepercountyvirginia,fauquiercountyvirginia,staffordcountyvirginia/HSD410223"
+    },
+    {
+      "county": "Culpeper",
+      "households_acs_2020_2024": 18924,
+      "population_july_1_2025_est": 57666,
+      "median_owner_occupied_home_value_acs_2020_2024_usd": 409200,
+      "median_household_income_acs_2020_2024_usd": 100049,
+      "source_url": "https://www.census.gov/quickfacts/fact/table/loudouncountyvirginia,princewilliamcountyvirginia,fairfaxcountyvirginia,culpepercountyvirginia,fauquiercountyvirginia,staffordcountyvirginia/HSD410223"
+    },
+    {
+      "county": "Fauquier",
+      "households_acs_2020_2024": 26720,
+      "population_july_1_2025_est": 76503,
+      "median_owner_occupied_home_value_acs_2020_2024_usd": 573700,
+      "median_household_income_acs_2020_2024_usd": 130189,
+      "source_url": "https://www.census.gov/quickfacts/fact/table/loudouncountyvirginia,princewilliamcountyvirginia,fairfaxcountyvirginia,culpepercountyvirginia,fauquiercountyvirginia,staffordcountyvirginia/HSD410223"
+    },
+    {
+      "county": "Stafford",
+      "households_acs_2020_2024": 52326,
+      "population_july_1_2025_est": 170803,
+      "median_owner_occupied_home_value_acs_2020_2024_usd": 485100,
+      "median_household_income_acs_2020_2024_usd": 137807,
+      "source_url": "https://www.census.gov/quickfacts/fact/table/loudouncountyvirginia,princewilliamcountyvirginia,fairfaxcountyvirginia,culpepercountyvirginia,fauquiercountyvirginia,staffordcountyvirginia/HSD410223"
+    }
+  ]
+}

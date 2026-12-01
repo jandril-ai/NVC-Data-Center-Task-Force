@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Data Centers in Northern Virginia</title>
+<meta name="description" content="What data centers contribute to Northern Virginia communities, with sources, and the public decisions ahead.">
+<meta property="og:title" content="Data Centers in Northern Virginia">
+<meta property="og:description" content="Community impact figures, stories and a policy tracker from the Northern Virginia Chamber of Commerce.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero band" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="hero-org" id="hero-org">Northern Virginia Chamber of Commerce</p>
+      <h1 id="page-title">Data Centers in Northern Virginia</h1>
+      <p class="hero-intro" id="intro-copy">What data centers contribute to Northern Virginia communities, with sources, and the public decisions ahead.</p>
+      <p class="updated" id="updated" aria-live="polite">Loading data…</p>
+    </div>
+    <div class="hero-stats" id="hero-stats" aria-label="At a glance"></div>
+  </div>
+  <div class="wrap">
+    <nav class="tabs" role="tablist" aria-label="Dashboard modules">
+      <button role="tab" id="tab-goodnews" aria-controls="panel-goodnews" aria-selected="true" data-view="goodnews">Good News</button>
+      <button role="tab" id="tab-policy" aria-controls="panel-policy" aria-selected="false" tabindex="-1" data-view="policy">Policy Watch</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="load-error band" id="load-error" hidden>
+    <div class="wrap">
+      <h2>The dashboard data could not be loaded</h2>
+      <p>Please try again later. The underlying data is also available as spreadsheets:</p>
+      <ul class="dl-list" id="error-downloads"></ul>
+    </div>
+  </div>
+
+  <!-- ===================== GOOD NEWS ===================== -->
+  <section id="panel-goodnews" role="tabpanel" aria-labelledby="tab-goodnews">
+    <div class="band gn-top">
+      <div class="wrap gn-grid">
+        <div class="gn-feed">
+          <div class="col-head">
+            <h2 id="feed-heading">Community impact stories</h2>
+            <p class="col-sub" id="feed-count"></p>
+          </div>
+          <div class="seg" role="group" aria-label="Region" id="feed-region">
+            <button type="button" data-region="nova" aria-pressed="true">Northern Virginia</button>
+            <button type="button" data-region="all" aria-pressed="false">All U.S.</button>
+          </div>
+          <div class="filters" id="feed-filters"></div>
+          <div class="results" id="feed-list" aria-live="off"></div>
+          <div class="load-more-row"><button type="button" class="btn" id="feed-more" hidden>Load more stories</button></div>
+        </div>
+        <aside class="gn-kpis" aria-labelledby="kpi-h">
+          <div class="col-head">
+            <h2 id="kpi-h">Measured impact</h2>
+            <p class="col-sub"><strong>Derived</strong>: calculated from public data. <strong>Quoted</strong>: as published by the named source.</p>
+          </div>
+          <div class="kpi-grid" id="kpi-nova"><div class="skeleton tall"></div><div class="skeleton tall"></div></div>
+          <h3 class="sub-h">National context</h3>
+          <div class="kpi-grid national" id="kpi-national"></div>
+        </aside>
+      </div>
+    </div>
+
+    <div class="band tint">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow">The data behind the figures</p>
+          <h2>Trends</h2>
+        </div>
+        <div class="chart-grid" id="charts-core"></div>
+        <details class="more" id="more-charts">
+          <summary>More charts</summary>
+          <div class="chart-grid" id="charts-more"></div>
+        </details>
+        <details class="more" id="all-kpis">
+          <summary>See all <span id="kpi-count"></span> figures</summary>
+          <div class="kpi-table-tools">
+            <label for="kpi-scope">Geography</label>
+            <select id="kpi-scope"></select>
+            <label for="kpi-q">Search</label>
+            <input id="kpi-q" type="search" placeholder="e.g. Loudoun, jobs">
+            <span class="count" id="kpi-shown" aria-live="polite"></span>
+          </div>
+          <div class="scroll"><table class="data stack" id="kpi-table"></table></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== POLICY WATCH ===================== -->
+  <section id="panel-policy" role="tabpanel" aria-labelledby="tab-policy" hidden>
+    <div class="band pol-head">
+      <div class="wrap">
+        <div class="pol-top">
+          <div class="pol-title">
+            <h2 id="policy-heading">Northern Virginia data center policy tracker</h2>
+            <p class="col-sub">Federal, state, local and utility actions affecting data centers in Loudoun, Prince William, Fairfax and Arlington counties and the cities of Alexandria, Manassas, Manassas Park and Fairfax.</p>
+          </div>
+        </div>
+        <div class="level-strip" id="level-strip" role="group" aria-label="Filter by level"></div>
+        <div class="filters" id="policy-filters"></div>
+      </div>
+    </div>
+
+    <div class="band tint">
+      <div class="wrap">
+        <div class="sec-head row compact">
+          <h2>Hearings, votes and deadlines</h2>
+          <label class="toggle"><input type="checkbox" id="cal-past"> Show past dates</label>
+        </div>
+        <div id="cal-next" class="cal-next"></div>
+        <div id="cal-list" class="cal-list"></div>
+      </div>
+    </div>
+
+    <div class="band">
+      <div class="wrap">
+        <div class="sec-head row compact"><h2>Every item</h2></div>
+        <div class="subtabs" role="tablist" aria-label="Tracker view">
+          <button role="tab" id="ptab-active" aria-selected="true" data-ptab="active">Active <span></span></button>
+          <button role="tab" id="ptab-concluded" aria-selected="false" tabindex="-1" data-ptab="concluded">Recently concluded <span></span></button>
+        </div>
+        <p class="count" id="policy-count" aria-live="polite"></p>
+        <div id="policy-list" class="timeline"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER: SOURCES ===================== -->
+  <section class="band footer-band" id="sources" aria-labelledby="sources-h">
+    <div class="wrap">
+      <h2 id="sources-h">Sources, methodology and data</h2>
+      <div class="foot-grid">
+        <div>
+          <details class="acc" open>
+            <summary>How the figures were compiled</summary>
+            <p>Figures come from public sources: county budgets and financial reports, the U.S. Bureau of Labor Statistics, the U.S. Census Bureau, Virginia's Joint Legislative Audit and Review Commission (JLARC), and published studies. Each figure links to its source. "Derived" figures were calculated from the public data included in our downloadable dataset; "Quoted" figures are reported as published by the named source. Some studies were commissioned by industry groups and are labeled as such.</p>
+            <p>Local revenue figures do not subtract Virginia's state sales and use tax exemption for data center equipment, which JLARC estimated at $928 million in FY2023 (<a href="https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf" target="_blank" rel="noopener noreferrer">JLARC Report 598<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>). Lower tax rates have not always lowered tax bills, because assessments have risen. Part of Prince William County's revenue growth reflects higher county tax rates on data center equipment.</p>
+          </details>
+          <details class="acc">
+            <summary>About the stories</summary>
+            <p>Story summaries describe benefits reported by the linked source. "Announced" items are commitments or projections that have not yet been delivered. "In progress" items are under way or partly delivered. "Realized" items are documented outcomes.</p>
+          </details>
+          <details class="acc">
+            <summary>About the policy tracker</summary>
+            <p>The policy tracker covers actions affecting Loudoun, Prince William, Fairfax and Arlington counties and the cities of Alexandria, Manassas, Manassas Park and Fairfax. Statuses and dates are checked weekly against primary sources (legislative records, county agendas, State Corporation Commission and FERC dockets). Dates labeled "reported", "calculated" or "tentative" should be confirmed with the source. This page is for information only and is not legal advice.</p>
+          </details>
+          <h3>Download the data</h3>
+          <ul class="dl-list" id="downloads"></ul>
+        </div>
+        <div>
+          <h3>Source lists</h3>
+          <label class="sr" for="src-q">Search sources</label>
+          <input id="src-q" type="search" placeholder="Search sources by title or publisher">
+          <details class="acc" id="src-gn"><summary>Impact and story sources <span></span></summary><div class="src-list"></div></details>
+          <details class="acc" id="src-pol"><summary>Policy sources <span></span></summary><div class="src-list"></div></details>
+        </div>
+      </div>
+      <div class="colophon">
+        <p id="credit"></p>
+        <p id="legal"></p>
+        <p id="contact"></p>
+        <p><span id="updated-foot"></span> <button type="button" class="linklike" id="print-btn">Print / save as PDF</button></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<noscript><p class="band">This dashboard needs JavaScript to display.</p></noscript>
+
+<script src="site.config.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

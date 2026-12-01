@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "file": "good_news/datasets/n8_tax_base_effects",
+    "description": "N8 – Before/after tax-rate and tax-base observations in data center communities",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: N8_Tax_Base_Effects",
+    "row_count": 21,
+    "fields": [
+      "state",
+      "jurisdiction",
+      "measure",
+      "year",
+      "value",
+      "source_url"
+    ],
+    "schema_version": "1.1",
+    "sheet": "N8_Tax_Base_Effects",
+    "original_headers": {
+      "state": "State",
+      "jurisdiction": "Jurisdiction",
+      "measure": "Measure",
+      "year": "Year",
+      "value": "Value",
+      "source_url": "Source URL"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "state": "WA",
+      "jurisdiction": "City of Quincy",
+      "measure": "City levy rate per $1,000 AV",
+      "year": "2006",
+      "value": 3.12,
+      "source_url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "City of Quincy",
+      "measure": "City levy rate per $1,000 AV",
+      "year": "2016",
+      "value": 1.97108,
+      "source_url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "City of Quincy",
+      "measure": "City levy rate per $1,000 AV",
+      "year": "2025",
+      "value": 0.87788,
+      "source_url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "Grant County",
+      "measure": "Taxes paid by top-10 taxpayers ($)",
+      "year": "2006",
+      "value": 4246801,
+      "source_url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "Grant County",
+      "measure": "Taxes paid by top-10 taxpayers ($)",
+      "year": "2025",
+      "value": 54267353,
+      "source_url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "Grant County",
+      "measure": "Assessed value of top-10 taxpayers ($)",
+      "year": "2006",
+      "value": 312977310,
+      "source_url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "Grant County",
+      "measure": "Assessed value of top-10 taxpayers ($)",
+      "year": "2025",
+      "value": 6136727665,
+      "source_url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "East Wenatchee (one parcel)",
+      "measure": "Levy rate per $1,000 AV",
+      "year": "2023",
+      "value": 9.82,
+      "source_url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "East Wenatchee (one parcel)",
+      "measure": "Levy rate per $1,000 AV",
+      "year": "2025",
+      "value": 7.82,
+      "source_url": "https://www.dor.wa.gov/sites/default/files/2025-10/DataCenterWorkgroup_AdoptedFindings10_2025.pdf"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "City of Quincy",
+      "measure": "City property tax revenue ($)",
+      "year": "2005",
+      "value": 815250,
+      "source_url": "https://www.yakimaherald.com/news/local/return-to-quincy-ag-land-becomes-fertile-territory-for-data-farms/article_ca480198-d871-11ee-a54b-bf25af8894a7.html"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "City of Quincy",
+      "measure": "City property tax revenue ($)",
+      "year": "2012",
+      "value": 3600000,
+      "source_url": "https://www.yakimaherald.com/news/local/return-to-quincy-ag-land-becomes-fertile-territory-for-data-farms/article_ca480198-d871-11ee-a54b-bf25af8894a7.html"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "Quincy School District",
+      "measure": "Bond tax rate per $1,000 AV",
+      "year": "before",
+      "value": 1.96,
+      "source_url": "https://komonews.com/news/local/quincys-microsoft-data-center-boom-prompts-new-school-library-hospital-police-station-transformation-police-station-fire-public-works-buildings-aquatic-center"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "Quincy School District",
+      "measure": "Bond tax rate per $1,000 AV",
+      "year": "after (under)",
+      "value": 0.9,
+      "source_url": "https://komonews.com/news/local/quincys-microsoft-data-center-boom-prompts-new-school-library-hospital-police-station-transformation-police-station-fire-public-works-buildings-aquatic-center"
+    },
+    {
+      "state": "OK",
+      "jurisdiction": "Pryor Public Schools",
+      "measure": "Net assessed value ($)",
+      "year": "2007",
+      "value": 80000000,
+      "source_url": "https://www.newson6.com/tulsa-oklahoma-news/pryor-public-schools-talks-impact-of-googles-data-center-on-the-district-gives-us-an-advantage"
+    },
+    {
+      "state": "OK",
+      "jurisdiction": "Pryor Public Schools",
+      "measure": "Net assessed value ($)",
+      "year": "2026",
+      "value": 1000000000,
+      "source_url": "https://www.newson6.com/tulsa-oklahoma-news/pryor-public-schools-talks-impact-of-googles-data-center-on-the-district-gives-us-an-advantage"
+    },
+    {
+      "state": "VA",
+      "jurisdiction": "Chesterfield (Meadowville)",
+      "measure": "Assessed value ($)",
+      "year": "2005",
+      "value": 8900000,
+      "source_url": "https://www.chesterfield.gov/m/newsflash/Home/Detail/5771"
+    },
+    {
+      "state": "VA",
+      "jurisdiction": "Chesterfield (Meadowville)",
+      "measure": "Assessed value ($)",
+      "year": "2025",
+      "value": 356900000,
+      "source_url": "https://www.chesterfield.gov/m/newsflash/Home/Detail/5771"
+    },
+    {
+      "state": "NC",
+      "jurisdiction": "Town of Maiden",
+      "measure": "Cumulative property-rate cut 2009-2011 (cents per $100)",
+      "year": "2009-2011",
+      "value": 2,
+      "source_url": "https://www.newsobserver.com/news/business/article214062219.html"
+    },
+    {
+      "state": "OR",
+      "jurisdiction": "Morrow County",
+      "measure": "AWS property taxes vs next 16 taxpayers combined",
+      "year": "2025",
+      "value": "AWS > next 16 combined",
+      "source_url": "https://eastoregonian.com/2025/05/30/local-leaders-praise-data-centers-look-to-future/"
+    },
+    {
+      "state": "NC",
+      "jurisdiction": "Rutherford County",
+      "measure": "Meta share of county revenue",
+      "year": "2026",
+      "value": 0.14,
+      "source_url": "https://www.deq.nc.gov/about/divisions/waste-management/brownfields-program/program-information/success-stories"
+    },
+    {
+      "state": "WA",
+      "jurisdiction": "City of Quincy",
+      "measure": "Data centers share of city property taxes",
+      "year": "2026",
+      "value": 0.57,
+      "source_url": "https://www.cnn.com/2026/08/11/business/data-centers-ai-economy"
+    }
+  ]
+}

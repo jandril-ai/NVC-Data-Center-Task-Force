@@ -1,0 +1,33 @@
+﻿section_id,section,row,label,value,formula,source_url,note,is_derived
+A,"A. DeKalb, IL – property taxes paid by Meta to local taxing bodies (City of DeKalb ""Meta Tax Impact"")",5,2022,3847513,,https://www.cityofdekalb.com/1620/Meta-Tax-Impact,,false
+A,"A. DeKalb, IL – property taxes paid by Meta to local taxing bodies (City of DeKalb ""Meta Tax Impact"")",6,2023,11072105,,https://www.cityofdekalb.com/1620/Meta-Tax-Impact,,false
+A,"A. DeKalb, IL – property taxes paid by Meta to local taxing bodies (City of DeKalb ""Meta Tax Impact"")",7,2024,31422728,,https://www.cityofdekalb.com/1620/Meta-Tax-Impact,,false
+A,"A. DeKalb, IL – property taxes paid by Meta to local taxing bodies (City of DeKalb ""Meta Tax Impact"")",8,2025,30411915,,https://www.cityofdekalb.com/1620/Meta-Tax-Impact,,false
+A,"A. DeKalb, IL – property taxes paid by Meta to local taxing bodies (City of DeKalb ""Meta Tax Impact"")",9,Total 2022–2025,76754261,=SUM(B5:B8),,"City page total: 76,754,261",true
+A,"A. DeKalb, IL – property taxes paid by Meta to local taxing bodies (City of DeKalb ""Meta Tax Impact"")",10,of which DeKalb CUSD 428,47125732,,https://www.cityofdekalb.com/1620/Meta-Tax-Impact,,false
+A,"A. DeKalb, IL – property taxes paid by Meta to local taxing bodies (City of DeKalb ""Meta Tax Impact"")",11,of which City of DeKalb,6250684,,https://www.cityofdekalb.com/1620/Meta-Tax-Impact,,false
+A,"A. DeKalb, IL – property taxes paid by Meta to local taxing bodies (City of DeKalb ""Meta Tax Impact"")",12,of which Kishwaukee College,5007436,,https://www.cityofdekalb.com/1620/Meta-Tax-Impact,,false
+A,"A. DeKalb, IL – property taxes paid by Meta to local taxing bodies (City of DeKalb ""Meta Tax Impact"")",13,School district share of total,0.613982,=B10/B9,,Derived,true
+B,"B. DeKalb example homeowner, city property tax (City of DeKalb page; taxable value $151,230)",16,City tax with Meta (US$),955,,https://www.cityofdekalb.com/1620/Meta-Tax-Impact,,false
+B,"B. DeKalb example homeowner, city property tax (City of DeKalb page; taxable value $151,230)",17,City tax without Meta (US$),2330,,https://www.cityofdekalb.com/1620/Meta-Tax-Impact,,false
+B,"B. DeKalb example homeowner, city property tax (City of DeKalb page; taxable value $151,230)",18,Multiple without vs with,2.439791,=B17/B16,,Derived,true
+C,"C. Stanton Springs, GA – April 2026 Meta PILOT distribution to school boards (JDA Q2 2026 report)",21,Jasper County BOE,320000,,https://www.i20jda.com/uploads/7/5/0/2/75024267/jda_quarterly_report_q2_2026.pdf,,false
+C,"C. Stanton Springs, GA – April 2026 Meta PILOT distribution to school boards (JDA Q2 2026 report)",22,Morgan County BOE,693120,,https://www.i20jda.com/uploads/7/5/0/2/75024267/jda_quarterly_report_q2_2026.pdf,,false
+C,"C. Stanton Springs, GA – April 2026 Meta PILOT distribution to school boards (JDA Q2 2026 report)",23,Newton County BOE,1863000,,https://www.i20jda.com/uploads/7/5/0/2/75024267/jda_quarterly_report_q2_2026.pdf,,false
+C,"C. Stanton Springs, GA – April 2026 Meta PILOT distribution to school boards (JDA Q2 2026 report)",24,Walton County BOE,1564800,,https://www.i20jda.com/uploads/7/5/0/2/75024267/jda_quarterly_report_q2_2026.pdf,,false
+C,"C. Stanton Springs, GA – April 2026 Meta PILOT distribution to school boards (JDA Q2 2026 report)",25,Total to four school boards,4440920,=SUM(B21:B24),,Derived,true
+C,"C. Stanton Springs, GA – April 2026 Meta PILOT distribution to school boards (JDA Q2 2026 report)",26,"Total Meta PILOT, April 2026",8000000,,https://www.i20jda.com/uploads/7/5/0/2/75024267/jda_quarterly_report_q2_2026.pdf,,false
+C,"C. Stanton Springs, GA – April 2026 Meta PILOT distribution to school boards (JDA Q2 2026 report)",27,School-board share,0.555115,=B25/B26,,Derived,true
+D,"D. Red Oak, TX – city revenue (Texas Tribune, Mayor Mark Stanfill attributes growth to data centers)",30,City revenue 2024 (US$),23000000,,https://www.texastribune.org/2026/11/17/texas-data-centers-local-property-tax-breaks/,,false
+D,"D. Red Oak, TX – city revenue (Texas Tribune, Mayor Mark Stanfill attributes growth to data centers)",31,City revenue 2026 (US$),33000000,,https://www.texastribune.org/2026/11/17/texas-data-centers-local-property-tax-breaks/,,false
+D,"D. Red Oak, TX – city revenue (Texas Tribune, Mayor Mark Stanfill attributes growth to data centers)",32,Growth 2024→2026,0.434783,=B31/B30-1,,Derived,true
+E,"E. Columbia County, GA – Google development authority deal (WRDW)",35,Annual payment to county (US$),40000000,,https://www.wrdw.com/2026/08/28/columbia-county-development-authority-finalizing-deal-with-google-property-tax-relief/,,false
+E,"E. Columbia County, GA – Google development authority deal (WRDW)",36,Years,7,,https://www.wrdw.com/2026/08/28/columbia-county-development-authority-finalizing-deal-with-google-property-tax-relief/,,false
+E,"E. Columbia County, GA – Google development authority deal (WRDW)",37,Total contracted to county (PROJECTION),280000000,=B35*B36,,Derived,true
+E,"E. Columbia County, GA – Google development authority deal (WRDW)",38,Current county homestead tax take (US$/yr),25000000,,https://www.wrdw.com/2026/08/28/columbia-county-development-authority-finalizing-deal-with-google-property-tax-relief/,,false
+E,"E. Columbia County, GA – Google development authority deal (WRDW)",39,Annual payment ÷ homestead tax take,1.6,=B35/B38,,Derived,true
+F,"F. DeKalb CUSD 428 – Meta tax revenue by year (district FAQ, FY2026-27 budget)",42,2023,2400000,,https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_2861384/File/Business/Budget_Tax%20Levy/DeKalb%20FAQ.pdf,,false
+F,"F. DeKalb CUSD 428 – Meta tax revenue by year (district FAQ, FY2026-27 budget)",43,2024,7100000,,https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_2861384/File/Business/Budget_Tax%20Levy/DeKalb%20FAQ.pdf,,false
+F,"F. DeKalb CUSD 428 – Meta tax revenue by year (district FAQ, FY2026-27 budget)",44,2025,19000000,,https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_2861384/File/Business/Budget_Tax%20Levy/DeKalb%20FAQ.pdf,,false
+F,"F. DeKalb CUSD 428 – Meta tax revenue by year (district FAQ, FY2026-27 budget)",45,2026,18300000,,https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_2861384/File/Business/Budget_Tax%20Levy/DeKalb%20FAQ.pdf,,false
+F,"F. DeKalb CUSD 428 – Meta tax revenue by year (district FAQ, FY2026-27 budget)",46,Total 2023–2026,46800000,=SUM(B42:B45),,Derived (district-reported basis; differs from city-page basis in A),true

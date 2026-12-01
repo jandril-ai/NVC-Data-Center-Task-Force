@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "file": "good_news/datasets/n7_rest_of_virginia",
+    "description": "N7 – Rest-of-Virginia data (outside the Phase 1 NoVA counties)",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: N7_Rest_of_Virginia",
+    "row_count": 17,
+    "fields": [
+      "locality",
+      "year",
+      "measure",
+      "value",
+      "unit",
+      "derived_quoted",
+      "source_url"
+    ],
+    "schema_version": "1.1",
+    "sheet": "N7_Rest_of_Virginia",
+    "original_headers": {
+      "locality": "Locality",
+      "year": "Year",
+      "measure": "Measure",
+      "value": "Value",
+      "unit": "Unit",
+      "derived_quoted": "Derived / Quoted",
+      "source_url": "Source URL"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "locality": "Henrico",
+      "year": "2024",
+      "measure": "Affordable Housing Trust Fund seeded entirely from data center revenue",
+      "value": 60000000,
+      "unit": "US$",
+      "derived_quoted": "Quoted",
+      "source_url": "https://pharva.com/henrico-to-dedicate-data-center-revenue-to-affordable-housing-fund/"
+    },
+    {
+      "locality": "Henrico",
+      "year": "2024-2025",
+      "measure": "Homes supported by the trust fund since launch",
+      "value": 100,
+      "unit": "homes (100+)",
+      "derived_quoted": "Quoted",
+      "source_url": "https://henrico.gov/news/2025/09/warner-henrico-officials-local-housing-leaders-announce-new-development-under-affordable-housing-trust-fund/"
+    },
+    {
+      "locality": "Henrico",
+      "year": "FY2026",
+      "measure": "New tax relief in adopted budget",
+      "value": 18300000,
+      "unit": "US$",
+      "derived_quoted": "Quoted",
+      "source_url": "https://henrico.gov/news/2025/02/henricos-proposed-budget-offers-sweeping-tax-relief-for-homeowners-businesses/"
+    },
+    {
+      "locality": "Henrico",
+      "year": "FY2026",
+      "measure": "Added revenue from DC computer-equipment rate increase to $2.60",
+      "value": 13600000,
+      "unit": "US$",
+      "derived_quoted": "Quoted",
+      "source_url": "https://henrico.gov/news/2025/02/henricos-proposed-budget-offers-sweeping-tax-relief-for-homeowners-businesses/"
+    },
+    {
+      "locality": "Henrico",
+      "year": "FY2026 (derived)",
+      "measure": "Share of new tax relief offset by the DC equipment rate increase",
+      "value": 0.7431693989071038,
+      "unit": "%",
+      "derived_quoted": "Derived = 13.6 ÷ 18.3",
+      "source_url": "https://henrico.gov/news/2025/02/henricos-proposed-budget-offers-sweeping-tax-relief-for-homeowners-businesses/"
+    },
+    {
+      "locality": "Henrico",
+      "year": "2025",
+      "measure": "Data centers in the county (staff analysis)",
+      "value": 37,
+      "unit": "count",
+      "derived_quoted": "Quoted",
+      "source_url": "https://henrico.gov/pdfs/planning/DataCenterStaffAnalysis.pdf"
+    },
+    {
+      "locality": "Chesterfield",
+      "year": "2025",
+      "measure": "Meadowville Technology Park direct local tax revenue",
+      "value": 5500000,
+      "unit": "US$ per year",
+      "derived_quoted": "Quoted",
+      "source_url": "https://www.chesterfield.gov/m/newsflash/Home/Detail/5771"
+    },
+    {
+      "locality": "Chesterfield",
+      "year": "2005→2025",
+      "measure": "Meadowville assessed value",
+      "value": "8.9M → 356.9M",
+      "unit": "US$",
+      "derived_quoted": "Quoted",
+      "source_url": "https://www.chesterfield.gov/m/newsflash/Home/Detail/5771"
+    },
+    {
+      "locality": "Chesterfield",
+      "year": "2026 (proposal)",
+      "measure": "Average car-tax cut tied to projected Google DC revenue ($3.5–5.3M/yr)",
+      "value": 400,
+      "unit": "US$ per bill",
+      "derived_quoted": "Quoted (proposal)",
+      "source_url": "https://www.vpm.org/news/2026-08-27/chesterfield-data-center-car-tax-cut-google-peanut-skye-loch-harris-ingle-christie/"
+    },
+    {
+      "locality": "Mecklenburg",
+      "year": "2026",
+      "measure": "Share of county tax revenue from data centers (Microsoft and others)",
+      "value": 0.45,
+      "unit": "%",
+      "derived_quoted": "Quoted",
+      "source_url": "https://www.wvtf.org/news/2026-11-12/how-one-southside-community-put-tax-revenue-towards-new-schools-and-workforce-training"
+    },
+    {
+      "locality": "Mecklenburg",
+      "year": "2025",
+      "measure": "School complex funded in part by Microsoft tax revenue",
+      "value": 154000000,
+      "unit": "US$ (project cost)",
+      "derived_quoted": "Quoted",
+      "source_url": "https://cardinalnews.org/2025/04/10/data-centers-can-bring-high-paying-jobs-and-millions-in-tax-revenue-is-that-what-southside-will-get/"
+    },
+    {
+      "locality": "Mecklenburg / Southern VA",
+      "year": "2024-25",
+      "measure": "Microsoft Datacenter Academy students; interns hired",
+      "value": "172 students; 33 interns",
+      "unit": "count",
+      "derived_quoted": "Quoted",
+      "source_url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Virginia.pdf"
+    },
+    {
+      "locality": "Virginia (Microsoft)",
+      "year": "2025",
+      "measure": "Microsoft data center employees in Virginia",
+      "value": 1180,
+      "unit": "jobs",
+      "derived_quoted": "Quoted",
+      "source_url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Virginia.pdf"
+    },
+    {
+      "locality": "Louisa",
+      "year": "2026",
+      "measure": "Projected annual county revenue from two Amazon campuses",
+      "value": 25000000,
+      "unit": "US$ per year (projection)",
+      "derived_quoted": "Quoted (projection)",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news"
+    },
+    {
+      "locality": "Spotsylvania",
+      "year": "2026",
+      "measure": "Amazon–county wastewater reuse project (Massaponax)",
+      "value": 480000000,
+      "unit": "US$ (project)",
+      "derived_quoted": "Quoted",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news"
+    },
+    {
+      "locality": "Henrico (Meta)",
+      "year": "to Sep 2026",
+      "measure": "Meta direct funding to Henrico-area schools and nonprofits",
+      "value": 4200000,
+      "unit": "US$ (cumulative)",
+      "derived_quoted": "Quoted",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Henrico-Data-Center.pdf"
+    },
+    {
+      "locality": "Virginia",
+      "year": "2024",
+      "measure": "State and local tax contribution of DC industry (without spillover; modeled)",
+      "value": 2677000000,
+      "unit": "US$",
+      "derived_quoted": "Quoted",
+      "source_url": "https://www.coresite.com/hubfs/-website-documents/reports/Data%2BCenter%2BEconomic%2BContribution%2BStudy%2B2026_Final.pdf"
+    }
+  ]
+}

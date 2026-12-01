@@ -1,0 +1,18 @@
+﻿locality,year,measure,value,unit,derived_quoted,source_url
+Henrico,2024,Affordable Housing Trust Fund seeded entirely from data center revenue,60000000,US$,Quoted,https://pharva.com/henrico-to-dedicate-data-center-revenue-to-affordable-housing-fund/
+Henrico,2024-2025,Homes supported by the trust fund since launch,100,homes (100+),Quoted,https://henrico.gov/news/2025/09/warner-henrico-officials-local-housing-leaders-announce-new-development-under-affordable-housing-trust-fund/
+Henrico,FY2026,New tax relief in adopted budget,18300000,US$,Quoted,https://henrico.gov/news/2025/02/henricos-proposed-budget-offers-sweeping-tax-relief-for-homeowners-businesses/
+Henrico,FY2026,Added revenue from DC computer-equipment rate increase to $2.60,13600000,US$,Quoted,https://henrico.gov/news/2025/02/henricos-proposed-budget-offers-sweeping-tax-relief-for-homeowners-businesses/
+Henrico,FY2026 (derived),Share of new tax relief offset by the DC equipment rate increase,0.7431693989071038,%,Derived = 13.6 ÷ 18.3,https://henrico.gov/news/2025/02/henricos-proposed-budget-offers-sweeping-tax-relief-for-homeowners-businesses/
+Henrico,2025,Data centers in the county (staff analysis),37,count,Quoted,https://henrico.gov/pdfs/planning/DataCenterStaffAnalysis.pdf
+Chesterfield,2025,Meadowville Technology Park direct local tax revenue,5500000,US$ per year,Quoted,https://www.chesterfield.gov/m/newsflash/Home/Detail/5771
+Chesterfield,2005→2025,Meadowville assessed value,8.9M → 356.9M,US$,Quoted,https://www.chesterfield.gov/m/newsflash/Home/Detail/5771
+Chesterfield,2026 (proposal),Average car-tax cut tied to projected Google DC revenue ($3.5–5.3M/yr),400,US$ per bill,Quoted (proposal),https://www.vpm.org/news/2026-08-27/chesterfield-data-center-car-tax-cut-google-peanut-skye-loch-harris-ingle-christie/
+Mecklenburg,2026,Share of county tax revenue from data centers (Microsoft and others),0.45,%,Quoted,https://www.wvtf.org/news/2026-11-12/how-one-southside-community-put-tax-revenue-towards-new-schools-and-workforce-training
+Mecklenburg,2025,School complex funded in part by Microsoft tax revenue,154000000,US$ (project cost),Quoted,https://cardinalnews.org/2025/04/10/data-centers-can-bring-high-paying-jobs-and-millions-in-tax-revenue-is-that-what-southside-will-get/
+Mecklenburg / Southern VA,2024-25,Microsoft Datacenter Academy students; interns hired,172 students; 33 interns,count,Quoted,https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Virginia.pdf
+Virginia (Microsoft),2025,Microsoft data center employees in Virginia,1180,jobs,Quoted,https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Virginia.pdf
+Louisa,2026,Projected annual county revenue from two Amazon campuses,25000000,US$ per year (projection),Quoted (projection),https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news
+Spotsylvania,2026,Amazon–county wastewater reuse project (Massaponax),480000000,US$ (project),Quoted,https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news
+Henrico (Meta),to Sep 2026,Meta direct funding to Henrico-area schools and nonprofits,4200000,US$ (cumulative),Quoted,https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Henrico-Data-Center.pdf
+Virginia,2024,State and local tax contribution of DC industry (without spillover; modeled),2677000000,US$,Quoted,https://www.coresite.com/hubfs/-website-documents/reports/Data%2BCenter%2BEconomic%2BContribution%2BStudy%2B2026_Final.pdf

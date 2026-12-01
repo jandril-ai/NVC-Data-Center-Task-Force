@@ -1,0 +1,363 @@
+{
+  "meta": {
+    "file": "good_news/datasets/n6_capital_investment",
+    "description": "N6 – Company-reported capital investment in data center states and sites (not audited; Google state totals may include non-data-center investment)",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: N6_Capital_Investment",
+    "row_count": 39,
+    "fields": [
+      "state",
+      "company",
+      "measure",
+      "amount_usd",
+      "status",
+      "source_url"
+    ],
+    "schema_version": "1.1",
+    "sheet": "N6_Capital_Investment",
+    "original_headers": {
+      "state": "State",
+      "company": "Company",
+      "measure": "Measure",
+      "amount_usd": "Amount (US$)",
+      "status": "Status",
+      "source_url": "Source URL"
+    },
+    "notes": [],
+    "summary_rows": [
+      {
+        "row": 43,
+        "label": "Total – Realized (cumulative)",
+        "values": {
+          "amount_usd": 146320000000
+        },
+        "formulas": {
+          "amount_usd": "=SUMIFS(D3:D41,E3:E41,\"Realized*\")"
+        }
+      },
+      {
+        "row": 44,
+        "label": "Total – all rows (realized + in progress + announced)",
+        "values": {
+          "amount_usd": 328508000000
+        },
+        "formulas": {
+          "amount_usd": "=SUM(D3:D41)"
+        }
+      }
+    ]
+  },
+  "records": [
+    {
+      "state": "IA",
+      "company": "Google",
+      "measure": "Cumulative investment in state since 2007",
+      "amount_usd": 20000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.google/locations/iowa/"
+    },
+    {
+      "state": "OK",
+      "company": "Google",
+      "measure": "Cumulative investment in state since 2007",
+      "amount_usd": 15000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.google/locations/oklahoma/"
+    },
+    {
+      "state": "OR",
+      "company": "Google",
+      "measure": "Cumulative investment in state since 2006",
+      "amount_usd": 7000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.google/locations/oregon/"
+    },
+    {
+      "state": "SC",
+      "company": "Google",
+      "measure": "Cumulative investment in state since 2007",
+      "amount_usd": 13000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.google/locations/south-carolina/"
+    },
+    {
+      "state": "GA",
+      "company": "Google",
+      "measure": "Cumulative investment in state since 2003",
+      "amount_usd": 3000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.google/locations/georgia/"
+    },
+    {
+      "state": "NC",
+      "company": "Google",
+      "measure": "Cumulative investment in state since 2007",
+      "amount_usd": 4000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.google/locations/north-carolina/"
+    },
+    {
+      "state": "AL",
+      "company": "Google",
+      "measure": "Cumulative investment in state since 2018",
+      "amount_usd": 2000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.google/locations/alabama/"
+    },
+    {
+      "state": "NV",
+      "company": "Google",
+      "measure": "Cumulative investment in state since 2019",
+      "amount_usd": 6000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.google/locations/henderson-nevada/"
+    },
+    {
+      "state": "OH",
+      "company": "Google",
+      "measure": "Cumulative investment in state since 2019",
+      "amount_usd": 20000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.google/locations/ohio/"
+    },
+    {
+      "state": "TN",
+      "company": "Google",
+      "measure": "Cumulative investment in state since 2018",
+      "amount_usd": 6000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.google/locations/tennessee/"
+    },
+    {
+      "state": "TX",
+      "company": "Google",
+      "measure": "Committed investment in Texas through 2027",
+      "amount_usd": 40000000000,
+      "status": "Announced",
+      "source_url": "https://datacenters.google/locations/texas/"
+    },
+    {
+      "state": "OR",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 2000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Prineville-Data-Center.pdf"
+    },
+    {
+      "state": "TX",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 1500000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Fort-Worth-Data-Center.pdf"
+    },
+    {
+      "state": "MO",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 1200000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Kansas-City-Data-Center.pdf"
+    },
+    {
+      "state": "TX",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 1200000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Temple-Data-Center.pdf"
+    },
+    {
+      "state": "NC",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 750000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Forest-City-Data-Center.pdf"
+    },
+    {
+      "state": "IA",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 2500000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Altoona-Data-Center.pdf"
+    },
+    {
+      "state": "NM",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 2500000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf"
+    },
+    {
+      "state": "OH",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 1500000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-New-Albany-Data-Center.pdf"
+    },
+    {
+      "state": "VA",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 1000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Henrico-Data-Center.pdf"
+    },
+    {
+      "state": "AL",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 1500000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Huntsville-Data-Center.pdf"
+    },
+    {
+      "state": "UT",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 1500000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Eagle-Mountain-Data-Center.pdf"
+    },
+    {
+      "state": "IL",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 1000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-DeKalb-Data-Center.pdf"
+    },
+    {
+      "state": "TN",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 1500000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Gallatin-Data-Center.pdf"
+    },
+    {
+      "state": "GA",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 2000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf"
+    },
+    {
+      "state": "AZ",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 1200000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Mesa-Data-Center.pdf"
+    },
+    {
+      "state": "NE",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 2500000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Sarpy-Data-Center.pdf"
+    },
+    {
+      "state": "ID",
+      "company": "Meta",
+      "measure": "Site investment (fact sheet, Sep 2026)",
+      "amount_usd": 1200000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Kuna-Data-Center.pdf"
+    },
+    {
+      "state": "LA",
+      "company": "Meta",
+      "measure": "Richland Parish site investment",
+      "amount_usd": 50000000000,
+      "status": "In progress",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Richland-Parish-Data-Center.pdf"
+    },
+    {
+      "state": "OR",
+      "company": "AWS",
+      "measure": "Capital investment in Morrow & Umatilla counties 2012-2021",
+      "amount_usd": 15600000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://www.aboutamazon.com/news/aws/committed-to-our-communities-the-economic-impact-of-awss-15-6-billion-investment-in-oregon"
+    },
+    {
+      "state": "IN",
+      "company": "AWS",
+      "measure": "Indiana data center investment",
+      "amount_usd": 11000000000,
+      "status": "In progress",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us"
+    },
+    {
+      "state": "NC",
+      "company": "Amazon",
+      "measure": "Richmond County campus",
+      "amount_usd": 10000000000,
+      "status": "In progress",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news"
+    },
+    {
+      "state": "TX",
+      "company": "Crusoe/Lancium (Project Radiance)",
+      "measure": "Abilene campus capital (8 buildings)",
+      "amount_usd": 47000000000,
+      "status": "In progress",
+      "source_url": "https://texasedc.org/assets/main/awards/CEDA2025/abilene-2025-ceda.pdf"
+    },
+    {
+      "state": "NC",
+      "company": "Apple",
+      "measure": "Maiden campus investment (county estimate, 2018)",
+      "amount_usd": 5000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://www.newsobserver.com/news/business/article214062219.html"
+    },
+    {
+      "state": "TX",
+      "company": "Microsoft",
+      "measure": "San Antonio West Side data centers, spending since 2015 (TDLR filings)",
+      "amount_usd": 1170000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://sanantonioreport.org/with-ut-sale-cluster-of-data-centers-on-west-side-continues-to-grow/"
+    },
+    {
+      "state": "AZ",
+      "company": "Apple",
+      "measure": "Mesa Global Data and Command Center (opened 2018)",
+      "amount_usd": 2000000000,
+      "status": "Realized (cumulative)",
+      "source_url": "https://mesanow.org/news/public/article/2149"
+    },
+    {
+      "state": "GA",
+      "company": "Google",
+      "measure": "Columbia County data center (at least)",
+      "amount_usd": 17000000000,
+      "status": "Announced",
+      "source_url": "https://www.wrdw.com/2026/08/28/columbia-county-development-authority-finalizing-deal-with-google-property-tax-relief/"
+    },
+    {
+      "state": "AZ",
+      "company": "LPI Group",
+      "measure": "Project Midway, Pinal County",
+      "amount_usd": 6600000000,
+      "status": "Announced",
+      "source_url": "https://pinalpost.com/supervisors-approve-project-midway-data-center-near-casa-grande/"
+    },
+    {
+      "state": "IL",
+      "company": "Stream Data Centers",
+      "measure": "Elk Grove Village campus (3 buildings)",
+      "amount_usd": 588000000,
+      "status": "In progress",
+      "source_url": "https://www.dailyherald.com/2026/11/20/new-elk-grove-village-data-center-to-get-tax-break/"
+    }
+  ]
+}

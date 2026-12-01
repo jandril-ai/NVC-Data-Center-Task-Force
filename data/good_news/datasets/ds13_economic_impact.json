@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "file": "good_news/datasets/ds13_economic_impact",
+    "description": "Economic contribution estimates (input-output models). JLARC is the independent state legislative audit agency; NVTC and company figures are industry-sponsored.",
+    "source": "DataCenter_Community_Benefits_National.xlsx :: DS13_Economic_Impact",
+    "row_count": 18,
+    "fields": [
+      "geography",
+      "year",
+      "measure",
+      "value",
+      "source_url"
+    ],
+    "schema_version": "1.1",
+    "sheet": "DS13_Economic_Impact",
+    "original_headers": {
+      "geography": "Geography",
+      "year": "Year",
+      "measure": "Measure",
+      "value": "Value",
+      "source_url": "Source URL"
+    },
+    "notes": [],
+    "summary_rows": []
+  },
+  "records": [
+    {
+      "geography": "Virginia",
+      "year": "FY2023",
+      "measure": "Jobs supported by DC industry (JLARC)",
+      "value": 74000,
+      "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf"
+    },
+    {
+      "geography": "Virginia",
+      "year": "FY2023",
+      "measure": "Labor income supported ($B, JLARC)",
+      "value": 5.5,
+      "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf"
+    },
+    {
+      "geography": "Virginia",
+      "year": "FY2023",
+      "measure": "GDP supported ($B, JLARC)",
+      "value": 9.1,
+      "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf"
+    },
+    {
+      "geography": "Virginia",
+      "year": "FY2023",
+      "measure": "Construction-phase jobs supported (35,000 direct) (JLARC)",
+      "value": 59000,
+      "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf"
+    },
+    {
+      "geography": "Virginia",
+      "year": "FY2023",
+      "measure": "Operations jobs supported (4,400 direct) (JLARC)",
+      "value": 15000,
+      "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf"
+    },
+    {
+      "geography": "Virginia",
+      "year": "FY2023",
+      "measure": "Full-time DC employees (JLARC)",
+      "value": "8,000+",
+      "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf"
+    },
+    {
+      "geography": "Loudoun",
+      "year": "FY2023",
+      "measure": "DC share of total local tax revenue (JLARC)",
+      "value": 0.31,
+      "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf"
+    },
+    {
+      "geography": "Prince William",
+      "year": "FY2023",
+      "measure": "DC share of total local tax revenue (JLARC)",
+      "value": 0.07,
+      "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf"
+    },
+    {
+      "geography": "Virginia",
+      "year": "FY2023",
+      "measure": "Cost of DC retail sales & use tax exemption ($M, JLARC)",
+      "value": 928,
+      "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf"
+    },
+    {
+      "geography": "Virginia",
+      "year": "—",
+      "measure": "Economic return per $1 of sales tax exemption (JLARC)",
+      "value": 0.48,
+      "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf"
+    },
+    {
+      "geography": "Virginia",
+      "year": "2026 report",
+      "measure": "Statewide economic impact ($B, NVTC)",
+      "value": 40,
+      "source_url": "https://www.nvtc.org/press-releases/new-nvtc-report-virginia-data-centers-drive-40-billion-in-statewide-economic-impact/"
+    },
+    {
+      "geography": "Virginia",
+      "year": "2026 report",
+      "measure": "Jobs supported (NVTC)",
+      "value": "112,000+",
+      "source_url": "https://www.nvtc.org/press-releases/new-nvtc-report-virginia-data-centers-drive-40-billion-in-statewide-economic-impact/"
+    },
+    {
+      "geography": "Virginia",
+      "year": "2026 report",
+      "measure": "State tax revenue ($B, NVTC)",
+      "value": "1.5+",
+      "source_url": "https://www.nvtc.org/press-releases/new-nvtc-report-virginia-data-centers-drive-40-billion-in-statewide-economic-impact/"
+    },
+    {
+      "geography": "Northern Virginia",
+      "year": "2026 report",
+      "measure": "Local property taxes ($B, NVTC)",
+      "value": 1.3,
+      "source_url": "https://www.nvtc.org/press-releases/new-nvtc-report-virginia-data-centers-drive-40-billion-in-statewide-economic-impact/"
+    },
+    {
+      "geography": "Loudoun",
+      "year": "2022",
+      "measure": "Google Loudoun data centers: annual GDP contribution ($B, Deloitte for Google)",
+      "value": 1.1,
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/5-ways-googles-data-centers-support-loudoun-county/"
+    },
+    {
+      "geography": "Virginia",
+      "year": "2024",
+      "measure": "Google cumulative Virginia investment ($B, company)",
+      "value": "4.2+",
+      "source_url": "https://virginiabusiness.com/google-investing-1b-in-va-data-center-campuses/"
+    },
+    {
+      "geography": "Virginia",
+      "year": "2011-2024",
+      "measure": "AWS infrastructure investment in Virginia ($B, company)",
+      "value": 63.9,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us"
+    },
+    {
+      "geography": "Virginia",
+      "year": "2024",
+      "measure": "Jobs supported annually by AWS in Virginia (company)",
+      "value": 16600,
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-web-services-data-centers-us"
+    }
+  ]
+}

@@ -1,0 +1,1690 @@
+{
+  "package_version": "2026.12.01-1",
+  "previous_package_version": null,
+  "released_at": "2026-12-01T10:30:54-05:00",
+  "generated_at": "2026-12-01T10:30:54-05:00",
+  "schema_version": "1.1",
+  "previous_schema_version": "1.0",
+  "changelog": {
+    "json": "changelog.json",
+    "csv": "changelog.csv",
+    "markdown": "../CHANGELOG.md",
+    "entries": 11,
+    "new_in_this_package": [
+      "CL-20261201-PL05",
+      "CL-20261201-PL04",
+      "CL-20261201-PL03",
+      "CL-20261201-PL02",
+      "CL-20261201-PL01",
+      "CL-20261201-PK03",
+      "CL-20261201-PK02",
+      "CL-20261201-PK01",
+      "CL-20261201-GN03",
+      "CL-20261201-GN02",
+      "CL-20261201-GN01"
+    ],
+    "open_actions_in_this_package": [
+      "CL-20261201-PL04",
+      "CL-20261201-PK02"
+    ],
+    "auto_detected_this_run": [],
+    "read_first": "Read CHANGELOG.md / changelog.json before refreshing the dashboard; handle action_needed entries."
+  },
+  "source_workbooks": {
+    "good_news": {
+      "file": "DataCenter_Community_Benefits_National.xlsx",
+      "modified": "2026-12-01T10:30:46-05:00"
+    },
+    "policy": {
+      "file": "NoVA_DC_Policy_Tracker.xlsx",
+      "modified": "2026-12-01T10:25:53-05:00"
+    }
+  },
+  "files": [
+    {
+      "path": "good_news/feed.json",
+      "csv": "good_news/feed.csv",
+      "rows": 277,
+      "workbook_rows": 277,
+      "description": "Positive community-impact news feed (national, 2008-present), newest first; undated items last."
+    },
+    {
+      "path": "good_news/datasets/ds1_loudoun_dc_revenue.json",
+      "csv": "good_news/datasets/ds1_loudoun_dc_revenue.csv",
+      "rows": 20,
+      "workbook_rows": 20,
+      "description": "Loudoun County General Fund revenue lines attributable to data centers, and denominators. Values in US$ unless noted. Budget (adopted/proposed) values are not actuals."
+    },
+    {
+      "path": "good_news/datasets/ds2_pwc_dc_revenue.json",
+      "csv": "good_news/datasets/ds2_pwc_dc_revenue.csv",
+      "rows": 13,
+      "workbook_rows": 13,
+      "description": "Prince William County 2024 Data Center Revenue Report, Table 9 (data center revenue by tax year, $ millions). Source: https://www.pwcva.gov/assets/2025-06/Prince%20William%20County%202024%20Data%20Center%20Revenue%20Report.pdf . Fees column is derived (the PDF text layer for 2017-2024 fees was unreadable); report states TY2024 fees = $2.5M. Additional facts from same report: TY2024 computer equipment revenue all users $128.7M (DC $123.9M); furniture & fixtures all users $45.7M (DC $23.2M); DCs = 49% of commercial assessments and 92.4% of commercial assessment growth; 44 DC buildings; DC land 4,243 acres assessed $3.02B; turnkey DC AV $8.18B (862 MW, 5.84M sf), powered shell AV $604M (400 MW), under construction AV $1.26B (660 MW); computer equipment rate increases added $51.9M to TY2024 revenue."
+    },
+    {
+      "path": "good_news/datasets/ds3_budget_denominators.json",
+      "csv": "good_news/datasets/ds3_budget_denominators.csv",
+      "rows": 12,
+      "workbook_rows": 12,
+      "description": "General fund and tax totals used as denominators for share-of-budget KPIs, plus related reserve figures."
+    },
+    {
+      "path": "good_news/datasets/ds4_tax_rates.json",
+      "csv": "good_news/datasets/ds4_tax_rates.csv",
+      "rows": 41,
+      "workbook_rows": 41,
+      "description": "Tax rate histories. Loudoun TY = calendar tax year (ACFR Table G). Prince William real property by fiscal year (ACFR Table 8); PWC computer equipment rate history from the 2024 Data Center Revenue Report. PWC raised its data center computer equipment rate sharply from 2020 onward; part of PWC revenue growth reflects these increases (see Methodology)."
+    },
+    {
+      "path": "good_news/datasets/ds5_qcew_jobs_wages.json",
+      "csv": "good_news/datasets/ds5_qcew_jobs_wages.csv",
+      "rows": 108,
+      "workbook_rows": 108,
+      "description": "BLS Quarterly Census of Employment and Wages, annual averages. NAICS 518210 is the closest published proxy for data center operations but UNDERCOUNTS data center jobs (many hyperscaler and colocation staff are coded to other industries; contractors are excluded) and in Fairfax mostly reflects IT/hosting firms rather than data center buildings. Culpeper/Fauquier values are suppressed for confidentiality. Documentation: https://www.bls.gov/cew/downloadable-data-files.htm"
+    },
+    {
+      "path": "good_news/datasets/ds6_nvtc_benefitcost.json",
+      "csv": "good_news/datasets/ds6_nvtc_benefitcost.csv",
+      "rows": 23,
+      "workbook_rows": 23,
+      "description": "Inputs from the NVTC 2024 Data Center Report (Mangum Economics), benefit-cost section and economic contribution tables. Cost of services = resident DC employees × residents per employee × locally funded spending per resident (reproduced on KPIs tab). Industry-sponsored study."
+    },
+    {
+      "path": "good_news/datasets/ds7_principal_taxpayers.json",
+      "csv": "good_news/datasets/ds7_principal_taxpayers.csv",
+      "rows": 13,
+      "workbook_rows": 13,
+      "description": "Principal real property taxpayers from FY2025 ACFR statistical sections (Loudoun Table H; PWC Table 9). Classification is the analyst's identification of the owner type; owner names abbreviated."
+    },
+    {
+      "path": "good_news/datasets/ds8_census_households.json",
+      "csv": "good_news/datasets/ds8_census_households.csv",
+      "rows": 6,
+      "workbook_rows": 6,
+      "description": "U.S. Census Bureau QuickFacts (ACS 2020-2024 5-year estimates; Vintage 2025 population estimates). Used for per-household KPIs."
+    },
+    {
+      "path": "good_news/datasets/ds9_proffers_infrastructure.json",
+      "csv": "good_news/datasets/ds9_proffers_infrastructure.csv",
+      "rows": 9,
+      "workbook_rows": 9,
+      "description": "Developer proffers and data-center-funded infrastructure found in public sources. EXCLUDED: PW Digital Gateway (rezoning voided by courts) and STACK Bristow Campus (denied Sept 9, 2025). Items flagged \"verify\" rely on secondary sources."
+    },
+    {
+      "path": "good_news/datasets/ds10_community_investment.json",
+      "csv": "good_news/datasets/ds10_community_investment.csv",
+      "rows": 19,
+      "workbook_rows": 19,
+      "description": "Dollar amounts of company community investments found in anecdotes (grants, donations, cash contributions). Not exhaustive: many companies do not publish local giving totals. Infrastructure, tax payments and land value are excluded from the total. Totals on KPIs tab."
+    },
+    {
+      "path": "good_news/datasets/ds11_environment.json",
+      "csv": "good_news/datasets/ds11_environment.csv",
+      "rows": 11,
+      "workbook_rows": 11,
+      "description": "Environmental co-benefits. Data centers also carry environmental costs (power demand, generator emissions, water use); this tab lists only documented co-benefits."
+    },
+    {
+      "path": "good_news/datasets/ds12_projections.json",
+      "csv": "good_news/datasets/ds12_projections.csv",
+      "rows": 11,
+      "workbook_rows": 11,
+      "description": "PROJECTIONS, not actuals. Depend on build-out timing, occupancy, equipment refresh and incentive terms. Culpeper figures are from a study commissioned by Culpeper County Economic Development."
+    },
+    {
+      "path": "good_news/datasets/ds13_economic_impact.json",
+      "csv": "good_news/datasets/ds13_economic_impact.csv",
+      "rows": 18,
+      "workbook_rows": 18,
+      "description": "Economic contribution estimates (input-output models). JLARC is the independent state legislative audit agency; NVTC and company figures are industry-sponsored."
+    },
+    {
+      "path": "good_news/datasets/n1_propertytax_rollup.json",
+      "csv": "good_news/datasets/n1_propertytax_rollup.csv",
+      "rows": 26,
+      "workbook_rows": 26,
+      "description": "N1 – Bottom-up national roll-up of data center property tax (and in-lieu payments) documented from public sources – a FLOOR, not an estimate of the national total"
+    },
+    {
+      "path": "good_news/datasets/n2_qcew_518210_states.json",
+      "csv": "good_news/datasets/n2_qcew_518210_states.csv",
+      "rows": 54,
+      "workbook_rows": 54,
+      "description": "N2 – BLS QCEW NAICS 518210 (computing infrastructure, data processing, web hosting), private ownership, annual averages by state – a proxy that both includes non-data-center firms and misses DC staff coded elsewhere"
+    },
+    {
+      "path": "good_news/datasets/n3_pwc_dcc_states_2024.json",
+      "csv": "good_news/datasets/n3_pwc_dcc_states_2024.csv",
+      "rows": 51,
+      "workbook_rows": 51,
+      "description": "N3 – PwC for the Data Center Coalition (May 2026), state results for 2024 (modeled with IMPLAN; includes indirect and induced effects)"
+    },
+    {
+      "path": "good_news/datasets/n4_quoted_national_studies.json",
+      "csv": "good_news/datasets/n4_quoted_national_studies.csv",
+      "rows": 24,
+      "workbook_rows": 24,
+      "description": "N4 – Quoted national and state figures from published studies (labeled by author / sponsor)"
+    },
+    {
+      "path": "good_news/datasets/n5_community_investment_nat.json",
+      "csv": "good_news/datasets/n5_community_investment_nat.csv",
+      "rows": 61,
+      "workbook_rows": 61,
+      "description": "N5 – National inventory of company community investments with a published dollar amount (outside the NoVA DS10 inventory); company-reported unless noted"
+    },
+    {
+      "path": "good_news/datasets/n6_capital_investment.json",
+      "csv": "good_news/datasets/n6_capital_investment.csv",
+      "rows": 39,
+      "workbook_rows": 39,
+      "description": "N6 – Company-reported capital investment in data center states and sites (not audited; Google state totals may include non-data-center investment)"
+    },
+    {
+      "path": "good_news/datasets/n7_rest_of_virginia.json",
+      "csv": "good_news/datasets/n7_rest_of_virginia.csv",
+      "rows": 17,
+      "workbook_rows": 17,
+      "description": "N7 – Rest-of-Virginia data (outside the Phase 1 NoVA counties)"
+    },
+    {
+      "path": "good_news/datasets/n8_tax_base_effects.json",
+      "csv": "good_news/datasets/n8_tax_base_effects.csv",
+      "rows": 21,
+      "workbook_rows": 21,
+      "description": "N8 – Before/after tax-rate and tax-base observations in data center communities"
+    },
+    {
+      "path": "good_news/datasets/n9_local_outcomes_focus.json",
+      "csv": "good_news/datasets/n9_local_outcomes_focus.csv",
+      "rows": 32,
+      "workbook_rows": 32,
+      "description": "N9 – Local outcome datasets added in the focused pass (2026-11-30). Values copied from the linked public sources; formulas derive KPIs."
+    },
+    {
+      "path": "good_news/kpis.json",
+      "csv": "good_news/kpis.csv",
+      "rows": 81,
+      "workbook_rows": 81,
+      "description": "All KPIs (NoVA block, then national block), each labeled Derived (computed from a dataset in this package) or Quoted."
+    },
+    {
+      "path": "good_news/sources.json",
+      "csv": "good_news/sources.csv",
+      "rows": 255,
+      "workbook_rows": 255,
+      "description": "Good-news source log (every source used)."
+    },
+    {
+      "path": "policy/concluded.json",
+      "csv": "policy/concluded.csv",
+      "rows": 26,
+      "workbook_rows": 26,
+      "description": "Items concluded in roughly the last 6 months (context), newest first by recency_date (later of outcome_date / last_action_date)."
+    },
+    {
+      "path": "policy/tracker.json",
+      "csv": "policy/tracker.csv",
+      "rows": 64,
+      "workbook_rows": 64,
+      "description": "Active data center legislation / regulation / utility actions affecting the 8 NoVA jurisdictions, sorted by next action date (no-date items last)."
+    },
+    {
+      "path": "policy/calendar.json",
+      "csv": "policy/calendar.csv",
+      "rows": 36,
+      "workbook_rows": 36,
+      "description": "Upcoming dated actions (hearings, votes, comment deadlines, effective dates), ascending. The weekly routine moves past rows to calendar_archive; the page must still split past/upcoming at runtime."
+    },
+    {
+      "path": "policy/calendar_archive.json",
+      "csv": "policy/calendar_archive.csv",
+      "rows": 0,
+      "workbook_rows": 0,
+      "description": "Past calendar events moved out of the Upcoming Calendar by the weekly routine (newest first)."
+    },
+    {
+      "path": "policy/sources.json",
+      "csv": "policy/sources.csv",
+      "rows": 96,
+      "workbook_rows": 96,
+      "description": "Policy source log (internal access notes removed)."
+    },
+    {
+      "path": "changelog.json",
+      "csv": "changelog.csv",
+      "rows": 11,
+      "workbook_rows": null,
+      "description": "Combined change log (both modules + package), newest first. Read before refreshing the dashboard; handle action_needed entries."
+    },
+    {
+      "path": "kpi_cards.json",
+      "rows": 12,
+      "description": "Curated KPI cards (config/kpi_cards.json + live KPI values)"
+    }
+  ],
+  "vocab": {
+    "jurisdictions": [
+      {
+        "id": "loudoun",
+        "name": "Loudoun County",
+        "short": "Loudoun"
+      },
+      {
+        "id": "prince_william",
+        "name": "Prince William County",
+        "short": "Prince William"
+      },
+      {
+        "id": "fairfax_county",
+        "name": "Fairfax County",
+        "short": "Fairfax County"
+      },
+      {
+        "id": "arlington",
+        "name": "Arlington County",
+        "short": "Arlington"
+      },
+      {
+        "id": "alexandria",
+        "name": "City of Alexandria",
+        "short": "Alexandria"
+      },
+      {
+        "id": "manassas",
+        "name": "City of Manassas",
+        "short": "Manassas"
+      },
+      {
+        "id": "manassas_park",
+        "name": "City of Manassas Park",
+        "short": "Manassas Park"
+      },
+      {
+        "id": "fairfax_city",
+        "name": "City of Fairfax",
+        "short": "City of Fairfax"
+      }
+    ],
+    "levels": {
+      "federal": "Federal",
+      "state": "State",
+      "local": "Local",
+      "utility_grid": "Utility / Grid"
+    },
+    "status_groups": [
+      {
+        "id": "in_litigation",
+        "label": "In litigation / appealed",
+        "raw_values": [
+          "Appealed / in litigation"
+        ]
+      },
+      {
+        "id": "open_for_comment",
+        "label": "Open for comment",
+        "raw_values": [
+          "Open for comment",
+          "Pending at FERC (comment period open)"
+        ]
+      },
+      {
+        "id": "scheduled",
+        "label": "Hearing or vote scheduled",
+        "raw_values": [
+          "Draft - public hearing scheduled",
+          "Guidance on agenda",
+          "Interim in effect; hearing scheduled",
+          "Pending - Board agenda",
+          "Scheduled",
+          "Scheduled for PC",
+          "Scheduled for PC hearing"
+        ]
+      },
+      {
+        "id": "awaiting_decision",
+        "label": "Awaiting decision",
+        "raw_values": [
+          "Accepted & suspended; paper hearing pending",
+          "Hearing concluded",
+          "Hearing concluded; awaiting Hearing Examiner report",
+          "Passed House (417-3); Senate cloture failed (57-43)",
+          "Passed Senate with amendment (62-33)"
+        ]
+      },
+      {
+        "id": "deferred",
+        "label": "Deferred / continued",
+        "raw_values": [
+          "Continued",
+          "Deferred",
+          "Deferred (indefinitely)"
+        ]
+      },
+      {
+        "id": "in_committee",
+        "label": "In committee / pre-session",
+        "raw_values": [
+          "Carried over - in Senate committee",
+          "Carried over - in committee",
+          "In committee",
+          "Prefiled / referred to committee"
+        ]
+      },
+      {
+        "id": "adopted",
+        "label": "Adopted / in effect",
+        "raw_values": [
+          "Adopted - implementation pending",
+          "Adopted - in effect",
+          "Approved; effective date pending",
+          "FY2027 rate in effect; FY2028 in development",
+          "In effect",
+          "In effect - deliverables pending"
+        ]
+      },
+      {
+        "id": "under_review",
+        "label": "Under review / development",
+        "raw_values": [
+          "Directed - pending",
+          "Directed - rulemaking not yet started",
+          "Filed (update; no hearing)",
+          "Pending (no hearing set)",
+          "Pending - no final rule",
+          "Pending at FERC",
+          "Preliminary agreement - finals pending",
+          "Staff work under way",
+          "Study under way; report due",
+          "Under development",
+          "Under review",
+          "Work program - not yet authorized"
+        ]
+      }
+    ],
+    "category_groups": [
+      {
+        "id": "tax_revenue_relief",
+        "label": "Tax revenue & tax relief",
+        "categories": [
+          "Tax Revenue",
+          "Tax Revenue (projected)",
+          "Resident Tax Relief"
+        ]
+      },
+      {
+        "id": "education_workforce",
+        "label": "Education & workforce",
+        "categories": [
+          "Education & Workforce"
+        ]
+      },
+      {
+        "id": "community_grants",
+        "label": "Community grants & giving",
+        "categories": [
+          "Community Grants",
+          "Community Service",
+          "Arts & Culture",
+          "Food Security"
+        ]
+      },
+      {
+        "id": "parks_land",
+        "label": "Parks, land & redevelopment",
+        "categories": [
+          "Land & Parks",
+          "Proffers",
+          "Brownfield Redevelopment"
+        ]
+      },
+      {
+        "id": "infrastructure_public",
+        "label": "Infrastructure & public facilities",
+        "categories": [
+          "Infrastructure",
+          "Public Facilities",
+          "Public Safety",
+          "Public Services"
+        ]
+      },
+      {
+        "id": "environment_water",
+        "label": "Environment & water",
+        "categories": [
+          "Environment & Water",
+          "Heat Reuse"
+        ]
+      },
+      {
+        "id": "energy_utilities",
+        "label": "Energy & utility bills",
+        "categories": [
+          "Energy & Utilities",
+          "Energy Affordability"
+        ]
+      },
+      {
+        "id": "jobs_economy",
+        "label": "Jobs & economy",
+        "categories": [
+          "Jobs & Economy",
+          "Jobs & Economic Impact",
+          "Economic Impact",
+          "Capital Investment",
+          "Small Business"
+        ]
+      },
+      {
+        "id": "housing",
+        "label": "Housing",
+        "categories": [
+          "Housing"
+        ]
+      }
+    ],
+    "impact_status": [
+      "Realized",
+      "In progress",
+      "Announced"
+    ],
+    "potential_impact": [
+      "Restrictive",
+      "Supportive",
+      "Mixed",
+      "Neutral"
+    ],
+    "date_confidence": [
+      "confirmed",
+      "secondary",
+      "calculated",
+      "tentative"
+    ],
+    "kpi_geography_scope": [
+      "chamber_nova",
+      "nova_adjacent",
+      "virginia",
+      "other_state",
+      "national"
+    ],
+    "changelog_change_types": [
+      "Baseline",
+      "Schema change - field added",
+      "Schema change - field renamed",
+      "Schema change - field removed",
+      "Schema change - type change",
+      "Schema change - file added",
+      "Schema change - file removed",
+      "New category/status value",
+      "Removed category/status value",
+      "Data correction",
+      "Methodology change",
+      "Notable content update",
+      "KPI value change"
+    ],
+    "changelog_modules": [
+      "good_news",
+      "policy",
+      "package"
+    ]
+  },
+  "data_quality_warnings": [
+    "Feed: undated items (sorted last; date_display shows \"n.d.\"): 5 row(s) - workbook rows 3, 4, 5, 6, 7",
+    "Feed: NoVA flag Y/Partial/Adjacent but location outside the Chamber 8 jurisdictions (Stafford/Culpeper/Fauquier); in_chamber_nova=false: 9 row(s) - workbook rows 20, 66, 77, 81, 138, 188, 207, 213, 216",
+    "Tracker: next_action_date 2027-01-13 has no item-specific Upcoming Calendar event for 18 item(s): NOVA-ST-002, NOVA-ST-003, NOVA-ST-004, NOVA-ST-005, NOVA-ST-006, NOVA-ST-007, NOVA-ST-008, NOVA-ST-009, NOVA-ST-010, NOVA-ST-011, NOVA-ST-012, NOVA-ST-013, NOVA-ST-014, NOVA-ST-015, NOVA-ST-016, NOVA-ST-017, NOVA-ST-018, NOVA-ST-019 (show the date on the item card; timeline still places them)",
+    "Tracker: next_action_date 2027-03-17 has no item-specific Upcoming Calendar event for 1 item(s): NOVA-ST-023 (show the date on the item card; timeline still places them)"
+  ],
+  "snapshot": {
+    "files": {
+      "good_news/feed": {
+        "rows": 277,
+        "fields": [
+          "id",
+          "date_display",
+          "date_iso",
+          "date_precision",
+          "date_sort",
+          "year",
+          "headline",
+          "state",
+          "location",
+          "company",
+          "categories",
+          "primary_category",
+          "category_groups",
+          "primary_category_group",
+          "impact_status",
+          "summary",
+          "source_url",
+          "publisher",
+          "secondary_source_urls",
+          "nova_flag",
+          "chamber_jurisdictions",
+          "in_chamber_nova",
+          "is_projection"
+        ],
+        "types": {
+          "id": "string",
+          "date_display": "string",
+          "date_iso": "string",
+          "date_precision": "string",
+          "date_sort": "string",
+          "year": "integer",
+          "headline": "string",
+          "state": "string",
+          "location": "string",
+          "company": "string",
+          "categories": "array",
+          "primary_category": "string",
+          "category_groups": "array",
+          "primary_category_group": "string",
+          "impact_status": "string",
+          "summary": "string",
+          "source_url": "string",
+          "publisher": "string",
+          "secondary_source_urls": "array",
+          "nova_flag": "string",
+          "chamber_jurisdictions": "array",
+          "in_chamber_nova": "boolean",
+          "is_projection": "boolean"
+        }
+      },
+      "good_news/datasets/ds1_loudoun_dc_revenue": {
+        "rows": 20,
+        "fields": [
+          "fiscal_tax_year",
+          "status",
+          "line_item",
+          "value",
+          "source_url",
+          "location_in_source_note"
+        ],
+        "types": {
+          "fiscal_tax_year": "string",
+          "status": "string",
+          "line_item": "string",
+          "value": "integer / number / string",
+          "source_url": "string",
+          "location_in_source_note": "string"
+        }
+      },
+      "good_news/datasets/ds2_pwc_dc_revenue": {
+        "rows": 13,
+        "fields": [
+          "tax_year",
+          "status",
+          "real_property_usd_m",
+          "computer_equipment_usd_m",
+          "furniture_and_fixtures_usd_m",
+          "fees_other_usd_m_derived_total_other_columns",
+          "total_dc_revenue_usd_m",
+          "realized_in_county_fiscal_year"
+        ],
+        "types": {
+          "tax_year": "integer",
+          "status": "string",
+          "real_property_usd_m": "number",
+          "computer_equipment_usd_m": "number",
+          "furniture_and_fixtures_usd_m": "number",
+          "fees_other_usd_m_derived_total_other_columns": "number",
+          "total_dc_revenue_usd_m": "number",
+          "realized_in_county_fiscal_year": "string"
+        }
+      },
+      "good_news/datasets/ds3_budget_denominators": {
+        "rows": 12,
+        "fields": [
+          "locality",
+          "year",
+          "measure",
+          "value",
+          "source_url",
+          "location_note"
+        ],
+        "types": {
+          "locality": "string",
+          "year": "string",
+          "measure": "string",
+          "value": "integer / number / string",
+          "source_url": "string",
+          "location_note": "string"
+        }
+      },
+      "good_news/datasets/ds4_tax_rates": {
+        "rows": 41,
+        "fields": [
+          "locality",
+          "year",
+          "rate",
+          "value",
+          "source_url"
+        ],
+        "types": {
+          "locality": "string",
+          "year": "string",
+          "rate": "string",
+          "value": "number / string",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/ds5_qcew_jobs_wages": {
+        "rows": 108,
+        "fields": [
+          "year",
+          "area",
+          "industry",
+          "establishments_annual_avg",
+          "employment_annual_avg",
+          "average_annual_pay_usd",
+          "disclosure",
+          "source_url_bls_qcew_open_data_csv"
+        ],
+        "types": {
+          "year": "integer",
+          "area": "string",
+          "industry": "string",
+          "establishments_annual_avg": "integer",
+          "employment_annual_avg": "integer",
+          "average_annual_pay_usd": "integer",
+          "disclosure": "string",
+          "source_url_bls_qcew_open_data_csv": "string"
+        }
+      },
+      "good_news/datasets/ds6_nvtc_benefitcost": {
+        "rows": 23,
+        "fields": [
+          "geography",
+          "input_output",
+          "value",
+          "source_url"
+        ],
+        "types": {
+          "geography": "string",
+          "input_output": "string",
+          "value": "integer / number / string",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/ds7_principal_taxpayers": {
+        "rows": 13,
+        "fields": [
+          "locality",
+          "year",
+          "rank",
+          "taxpayer_as_listed",
+          "assessed_value_usd_b",
+          "classification_analyst",
+          "source_url"
+        ],
+        "types": {
+          "locality": "string",
+          "year": "integer",
+          "rank": "integer / string",
+          "taxpayer_as_listed": "string",
+          "assessed_value_usd_b": "number",
+          "classification_analyst": "string",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/ds8_census_households": {
+        "rows": 6,
+        "fields": [
+          "county",
+          "households_acs_2020_2024",
+          "population_july_1_2025_est",
+          "median_owner_occupied_home_value_acs_2020_2024_usd",
+          "median_household_income_acs_2020_2024_usd",
+          "source_url"
+        ],
+        "types": {
+          "county": "string",
+          "households_acs_2020_2024": "integer",
+          "population_july_1_2025_est": "integer",
+          "median_owner_occupied_home_value_acs_2020_2024_usd": "integer",
+          "median_household_income_acs_2020_2024_usd": "integer",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/ds9_proffers_infrastructure": {
+        "rows": 9,
+        "fields": [
+          "project_item",
+          "county",
+          "date",
+          "status",
+          "commitment",
+          "value_as_reported",
+          "source_url"
+        ],
+        "types": {
+          "project_item": "string",
+          "county": "string",
+          "date": "string",
+          "status": "string",
+          "commitment": "string",
+          "value_as_reported": "string",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/ds10_community_investment": {
+        "rows": 19,
+        "fields": [
+          "date",
+          "company",
+          "item",
+          "county",
+          "amount_usd",
+          "counted_in_total",
+          "note",
+          "source_url"
+        ],
+        "types": {
+          "date": "string",
+          "company": "string",
+          "item": "string",
+          "county": "string",
+          "amount_usd": "integer",
+          "counted_in_total": "string",
+          "note": "string",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/ds11_environment": {
+        "rows": 11,
+        "fields": [
+          "geography",
+          "date",
+          "measure",
+          "value",
+          "source_url"
+        ],
+        "types": {
+          "geography": "string",
+          "date": "string",
+          "measure": "string",
+          "value": "integer / string",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/ds12_projections": {
+        "rows": 11,
+        "fields": [
+          "county",
+          "period",
+          "measure",
+          "value",
+          "unit",
+          "source_url"
+        ],
+        "types": {
+          "county": "string",
+          "period": "string",
+          "measure": "string",
+          "value": "number",
+          "unit": "string",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/ds13_economic_impact": {
+        "rows": 18,
+        "fields": [
+          "geography",
+          "year",
+          "measure",
+          "value",
+          "source_url"
+        ],
+        "types": {
+          "geography": "string",
+          "year": "string",
+          "measure": "string",
+          "value": "integer / number / string",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/n1_propertytax_rollup": {
+        "rows": 26,
+        "fields": [
+          "state",
+          "jurisdiction",
+          "payer_s",
+          "year",
+          "measure",
+          "amount_usd",
+          "included_in_floor",
+          "type",
+          "source_url",
+          "note"
+        ],
+        "types": {
+          "state": "string",
+          "jurisdiction": "string",
+          "payer_s": "string",
+          "year": "string",
+          "measure": "string",
+          "amount_usd": "integer",
+          "included_in_floor": "string",
+          "type": "string",
+          "source_url": "string",
+          "note": "string"
+        }
+      },
+      "good_news/datasets/n2_qcew_518210_states": {
+        "rows": 54,
+        "fields": [
+          "state",
+          "area_fips",
+          "establishments_2019",
+          "employment_2019",
+          "avg_annual_pay_2019_usd",
+          "establishments_2024",
+          "employment_2024",
+          "avg_annual_pay_2024_usd",
+          "employment_change_2019_to_2024",
+          "disclosure_2019_2024",
+          "source_url_2024",
+          "source_url_2019"
+        ],
+        "types": {
+          "state": "string",
+          "area_fips": "string",
+          "establishments_2019": "integer",
+          "employment_2019": "integer",
+          "avg_annual_pay_2019_usd": "integer",
+          "establishments_2024": "integer",
+          "employment_2024": "integer",
+          "avg_annual_pay_2024_usd": "integer",
+          "employment_change_2019_to_2024": "number",
+          "disclosure_2019_2024": "string",
+          "source_url_2024": "string",
+          "source_url_2019": "string"
+        }
+      },
+      "good_news/datasets/n3_pwc_dcc_states_2024": {
+        "rows": 51,
+        "fields": [
+          "state",
+          "direct_dc_jobs_2024_with_spillover_table_a_2a",
+          "total_jobs_supported_2024_a_2a",
+          "total_labor_income_2024_usd_m_a_2a",
+          "state_taxes_2024_usd_m_without_spillover_a_4",
+          "local_taxes_2024_usd_m_without_spillover_a_4",
+          "state_local_taxes_2024_usd_m_without_spillover",
+          "state_local_taxes_2024_usd_m_with_spillover",
+          "source_url"
+        ],
+        "types": {
+          "state": "string",
+          "direct_dc_jobs_2024_with_spillover_table_a_2a": "integer",
+          "total_jobs_supported_2024_a_2a": "integer",
+          "total_labor_income_2024_usd_m_a_2a": "integer",
+          "state_taxes_2024_usd_m_without_spillover_a_4": "integer",
+          "local_taxes_2024_usd_m_without_spillover_a_4": "integer",
+          "state_local_taxes_2024_usd_m_without_spillover": "integer",
+          "state_local_taxes_2024_usd_m_with_spillover": "integer",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/n4_quoted_national_studies": {
+        "rows": 24,
+        "fields": [
+          "geography",
+          "year",
+          "measure",
+          "value",
+          "unit",
+          "study_table",
+          "source_url"
+        ],
+        "types": {
+          "geography": "string",
+          "year": "string",
+          "measure": "string",
+          "value": "integer / number / string",
+          "unit": "string",
+          "study_table": "string",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/n5_community_investment_nat": {
+        "rows": 61,
+        "fields": [
+          "state",
+          "place",
+          "company",
+          "period",
+          "bucket",
+          "item",
+          "amount_usd",
+          "source_url",
+          "note"
+        ],
+        "types": {
+          "state": "string",
+          "place": "string",
+          "company": "string",
+          "period": "string",
+          "bucket": "string",
+          "item": "string",
+          "amount_usd": "integer",
+          "source_url": "string",
+          "note": "string"
+        }
+      },
+      "good_news/datasets/n6_capital_investment": {
+        "rows": 39,
+        "fields": [
+          "state",
+          "company",
+          "measure",
+          "amount_usd",
+          "status",
+          "source_url"
+        ],
+        "types": {
+          "state": "string",
+          "company": "string",
+          "measure": "string",
+          "amount_usd": "integer",
+          "status": "string",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/n7_rest_of_virginia": {
+        "rows": 17,
+        "fields": [
+          "locality",
+          "year",
+          "measure",
+          "value",
+          "unit",
+          "derived_quoted",
+          "source_url"
+        ],
+        "types": {
+          "locality": "string",
+          "year": "string",
+          "measure": "string",
+          "value": "integer / number / string",
+          "unit": "string",
+          "derived_quoted": "string",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/n8_tax_base_effects": {
+        "rows": 21,
+        "fields": [
+          "state",
+          "jurisdiction",
+          "measure",
+          "year",
+          "value",
+          "source_url"
+        ],
+        "types": {
+          "state": "string",
+          "jurisdiction": "string",
+          "measure": "string",
+          "year": "string",
+          "value": "integer / number / string",
+          "source_url": "string"
+        }
+      },
+      "good_news/datasets/n9_local_outcomes_focus": {
+        "rows": 32,
+        "fields": [
+          "section_id",
+          "section",
+          "row",
+          "label",
+          "value",
+          "formula",
+          "source_url",
+          "note",
+          "is_derived"
+        ],
+        "types": {
+          "section_id": "string",
+          "section": "string",
+          "row": "integer",
+          "label": "string",
+          "value": "number",
+          "formula": "string",
+          "source_url": "string",
+          "note": "string",
+          "is_derived": "boolean"
+        }
+      },
+      "good_news/kpis": {
+        "rows": 81,
+        "fields": [
+          "kpi_key",
+          "row",
+          "section",
+          "kpi",
+          "value",
+          "value_raw",
+          "unit",
+          "value_display",
+          "geography",
+          "geography_scope",
+          "year",
+          "derived_or_quoted",
+          "label_type",
+          "is_estimate",
+          "is_projection",
+          "derivation",
+          "dataset_refs",
+          "source_url",
+          "source_ref"
+        ],
+        "types": {
+          "kpi_key": "string",
+          "row": "integer",
+          "section": "string",
+          "kpi": "string",
+          "value": "number",
+          "value_raw": "string",
+          "unit": "string",
+          "value_display": "string",
+          "geography": "string",
+          "geography_scope": "string",
+          "year": "string",
+          "derived_or_quoted": "string",
+          "label_type": "string",
+          "is_estimate": "boolean",
+          "is_projection": "boolean",
+          "derivation": "string",
+          "dataset_refs": "array",
+          "source_url": "string",
+          "source_ref": "string"
+        }
+      },
+      "good_news/sources": {
+        "rows": 255,
+        "fields": [
+          "title",
+          "url",
+          "publisher",
+          "accessed"
+        ],
+        "types": {
+          "title": "string",
+          "url": "string",
+          "publisher": "string",
+          "accessed": "string"
+        }
+      },
+      "policy/concluded": {
+        "rows": 26,
+        "fields": [
+          "id",
+          "level",
+          "level_label",
+          "body",
+          "affected_text",
+          "affected_jurisdictions",
+          "affects_all_8",
+          "affected_outside_scope",
+          "item_type",
+          "reference_number",
+          "title",
+          "outcome",
+          "outcome_group",
+          "outcome_date",
+          "last_action_date",
+          "recency_date",
+          "vote_tally",
+          "summary",
+          "potential_impact",
+          "impact_note",
+          "primary_source_url",
+          "secondary_source_urls",
+          "last_verified"
+        ],
+        "types": {
+          "id": "string",
+          "level": "string",
+          "level_label": "string",
+          "body": "string",
+          "affected_text": "string",
+          "affected_jurisdictions": "array",
+          "affects_all_8": "boolean",
+          "affected_outside_scope": "array",
+          "item_type": "string",
+          "reference_number": "string",
+          "title": "string",
+          "outcome": "string",
+          "outcome_group": "string",
+          "outcome_date": "string",
+          "last_action_date": "string",
+          "recency_date": "string",
+          "vote_tally": "string",
+          "summary": "string",
+          "potential_impact": "string",
+          "impact_note": "string",
+          "primary_source_url": "string",
+          "secondary_source_urls": "array",
+          "last_verified": "string"
+        }
+      },
+      "policy/tracker": {
+        "rows": 64,
+        "fields": [
+          "id",
+          "level",
+          "level_label",
+          "body",
+          "affected_text",
+          "affected_jurisdictions",
+          "affects_all_8",
+          "affected_outside_scope",
+          "item_type",
+          "reference_number",
+          "title",
+          "summary",
+          "potential_impact",
+          "impact_note",
+          "date_introduced",
+          "status",
+          "status_group",
+          "status_label",
+          "status_date",
+          "next_action",
+          "next_action_date",
+          "next_action_date_precision",
+          "next_action_sort",
+          "next_action_body",
+          "public_comment_text",
+          "public_comment_open",
+          "primary_source_url",
+          "secondary_source_urls",
+          "last_verified",
+          "upcoming_event_ids"
+        ],
+        "types": {
+          "id": "string",
+          "level": "string",
+          "level_label": "string",
+          "body": "string",
+          "affected_text": "string",
+          "affected_jurisdictions": "array",
+          "affects_all_8": "boolean",
+          "affected_outside_scope": "array",
+          "item_type": "string",
+          "reference_number": "string",
+          "title": "string",
+          "summary": "string",
+          "potential_impact": "string",
+          "impact_note": "string",
+          "date_introduced": "string",
+          "status": "string",
+          "status_group": "string",
+          "status_label": "string",
+          "status_date": "string",
+          "next_action": "string",
+          "next_action_date": "string",
+          "next_action_date_precision": "string",
+          "next_action_sort": "string",
+          "next_action_body": "string",
+          "public_comment_text": "string",
+          "public_comment_open": "boolean",
+          "primary_source_url": "string",
+          "secondary_source_urls": "array",
+          "last_verified": "string",
+          "upcoming_event_ids": "array"
+        }
+      },
+      "policy/calendar": {
+        "rows": 36,
+        "fields": [
+          "event_id",
+          "date",
+          "date_display",
+          "date_precision",
+          "date_sort",
+          "time_et",
+          "time_24",
+          "start_iso",
+          "body",
+          "item_id",
+          "item",
+          "event_type",
+          "whats_expected",
+          "link",
+          "date_confidence",
+          "date_confidence_detail",
+          "last_verified",
+          "level",
+          "affected_jurisdictions",
+          "status_group"
+        ],
+        "types": {
+          "event_id": "string",
+          "date": "string",
+          "date_display": "string",
+          "date_precision": "string",
+          "date_sort": "string",
+          "time_et": "string",
+          "time_24": "string",
+          "start_iso": "string",
+          "body": "string",
+          "item_id": "string",
+          "item": "string",
+          "event_type": "string",
+          "whats_expected": "string",
+          "link": "string",
+          "date_confidence": "string",
+          "date_confidence_detail": "string",
+          "last_verified": "string",
+          "level": "string",
+          "affected_jurisdictions": "array",
+          "status_group": "string"
+        }
+      },
+      "policy/calendar_archive": {
+        "rows": 0,
+        "fields": [
+          "event_id",
+          "date",
+          "date_display",
+          "date_precision",
+          "date_sort",
+          "time_et",
+          "time_24",
+          "start_iso",
+          "body",
+          "item_id",
+          "item",
+          "event_type",
+          "whats_expected",
+          "link",
+          "date_confidence",
+          "date_confidence_detail",
+          "last_verified",
+          "level",
+          "affected_jurisdictions",
+          "status_group"
+        ],
+        "types": {
+          "event_id": "empty",
+          "date": "empty",
+          "date_display": "empty",
+          "date_precision": "empty",
+          "date_sort": "empty",
+          "time_et": "empty",
+          "time_24": "empty",
+          "start_iso": "empty",
+          "body": "empty",
+          "item_id": "empty",
+          "item": "empty",
+          "event_type": "empty",
+          "whats_expected": "empty",
+          "link": "empty",
+          "date_confidence": "empty",
+          "date_confidence_detail": "empty",
+          "last_verified": "empty",
+          "level": "empty",
+          "affected_jurisdictions": "empty",
+          "status_group": "empty"
+        }
+      },
+      "policy/sources": {
+        "rows": 96,
+        "fields": [
+          "title",
+          "url",
+          "type",
+          "publisher",
+          "used_for_ids",
+          "accessed"
+        ],
+        "types": {
+          "title": "string",
+          "url": "string",
+          "type": "string",
+          "publisher": "string",
+          "used_for_ids": "array",
+          "accessed": "string"
+        }
+      },
+      "kpi_cards": {
+        "rows": 12
+      }
+    },
+    "vocab": {
+      "feed.categories": [
+        "Brownfield Redevelopment",
+        "Capital Investment",
+        "Community Grants",
+        "Economic Impact",
+        "Education & Workforce",
+        "Energy & Utilities",
+        "Environment & Water",
+        "Food Security",
+        "Heat Reuse",
+        "Housing",
+        "Infrastructure",
+        "Jobs & Economy",
+        "Land & Parks",
+        "Proffers",
+        "Public Facilities",
+        "Public Safety",
+        "Resident Tax Relief",
+        "Small Business",
+        "Tax Revenue"
+      ],
+      "feed.category_groups": [
+        "community_grants",
+        "education_workforce",
+        "energy_utilities",
+        "environment_water",
+        "housing",
+        "infrastructure_public",
+        "jobs_economy",
+        "parks_land",
+        "tax_revenue_relief"
+      ],
+      "feed.impact_status": [
+        "Announced",
+        "In progress",
+        "Realized"
+      ],
+      "feed.state": [
+        "AL",
+        "AZ",
+        "GA",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "LA",
+        "MN",
+        "MO",
+        "MS",
+        "NC",
+        "NE",
+        "NM",
+        "NV",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "SC",
+        "TN",
+        "TX",
+        "US (multi-state)",
+        "UT",
+        "VA",
+        "WA",
+        "WI",
+        "WY"
+      ],
+      "feed.nova_flag": [
+        "Adjacent",
+        "N",
+        "Partial",
+        "Y"
+      ],
+      "tracker.status": [
+        "Accepted & suspended; paper hearing pending",
+        "Adopted - implementation pending",
+        "Adopted - in effect",
+        "Appealed / in litigation",
+        "Approved; effective date pending",
+        "Carried over - in Senate committee",
+        "Carried over - in committee",
+        "Continued",
+        "Deferred",
+        "Deferred (indefinitely)",
+        "Directed - pending",
+        "Directed - rulemaking not yet started",
+        "Draft - public hearing scheduled",
+        "FY2027 rate in effect; FY2028 in development",
+        "Filed (update; no hearing)",
+        "Guidance on agenda",
+        "Hearing concluded",
+        "Hearing concluded; awaiting Hearing Examiner report",
+        "In committee",
+        "In effect",
+        "In effect - deliverables pending",
+        "Interim in effect; hearing scheduled",
+        "Open for comment",
+        "Passed House (417-3); Senate cloture failed (57-43)",
+        "Passed Senate with amendment (62-33)",
+        "Pending (no hearing set)",
+        "Pending - Board agenda",
+        "Pending - no final rule",
+        "Pending at FERC",
+        "Pending at FERC (comment period open)",
+        "Prefiled / referred to committee",
+        "Preliminary agreement - finals pending",
+        "Scheduled",
+        "Scheduled for PC",
+        "Scheduled for PC hearing",
+        "Staff work under way",
+        "Study under way; report due",
+        "Under development",
+        "Under review",
+        "Work program - not yet authorized"
+      ],
+      "tracker.status_group": [
+        "adopted",
+        "awaiting_decision",
+        "deferred",
+        "in_committee",
+        "in_litigation",
+        "open_for_comment",
+        "scheduled",
+        "under_review"
+      ],
+      "policy.level": [
+        "federal",
+        "local",
+        "state",
+        "utility_grid"
+      ],
+      "policy.affected_jurisdictions": [
+        "alexandria",
+        "arlington",
+        "fairfax_city",
+        "fairfax_county",
+        "loudoun",
+        "manassas",
+        "manassas_park",
+        "prince_william"
+      ],
+      "policy.potential_impact": [
+        "Mixed",
+        "Neutral",
+        "Restrictive",
+        "Supportive"
+      ],
+      "tracker.item_type": [
+        "2232 review (public facility)",
+        "Bill",
+        "Board matter / staff report",
+        "Budget / tax",
+        "Capacity auction",
+        "Commission permit (2232)",
+        "Comp plan amendment",
+        "Comp plan amendment + ZOAM",
+        "Development agreement",
+        "Docket",
+        "Docket (IRP)",
+        "Docket (ex parte)",
+        "Docket (rulemaking)",
+        "Docket (tariff filing)",
+        "Docket (transmission CPCN)",
+        "Executive action",
+        "Legislative program",
+        "Litigation",
+        "Ordinance",
+        "Permit rule / regulation",
+        "Public facility review",
+        "Rate case (implementation)",
+        "Rate case / tariff",
+        "Resolution / moratorium",
+        "Rezoning",
+        "Rezoning / SUP",
+        "Special exception / rezoning",
+        "Study / report",
+        "ZOAM (zoning text)",
+        "ZOAM / DCSM"
+      ],
+      "concluded.outcome": [
+        "Adopted",
+        "Approved",
+        "Approved in part / rejected in part",
+        "Denied",
+        "Enacted",
+        "Failed",
+        "Signed",
+        "Took effect",
+        "Upheld (rezonings void)"
+      ],
+      "concluded.outcome_group": [
+        "failed",
+        "mixed",
+        "passed"
+      ],
+      "calendar.event_type": [
+        "Auction closes",
+        "Auction opens",
+        "Board consideration",
+        "Board update / resolution",
+        "Board vote",
+        "Briefs due",
+        "Comment deadline",
+        "Decision deadline",
+        "Deliverable due",
+        "Effective date",
+        "Filing deadline",
+        "Implementation deadline",
+        "Notice deadline",
+        "Open meeting",
+        "Public hearing",
+        "Report due",
+        "Requested effective date",
+        "Results posted",
+        "Session convenes",
+        "Staff report due"
+      ],
+      "calendar.date_confidence": [
+        "calculated",
+        "confirmed",
+        "secondary",
+        "tentative"
+      ],
+      "kpis.label_type": [
+        "derived",
+        "quoted"
+      ],
+      "kpis.geography_scope": [
+        "chamber_nova",
+        "national",
+        "nova_adjacent",
+        "other_state",
+        "virginia"
+      ]
+    },
+    "kpi_values": {
+      "data_center_computer_equipment_tax_revenue_loudoun_fy2025_actual": "699818945",
+      "data_center_computer_equipment_tax_as_share_of_general_fund_revenue_loudoun_fy2025_actual": "0.246",
+      "data_center_revenue_computer_equipment_real_property_proposed_budget_loudoun_fy2027_propos": "1296760810",
+      "data_center_share_of_general_fund_revenue_loudoun_fy2027_proposed": "0.403",
+      "data_center_revenue_equivalent_on_the_real_property_tax_rate_loudoun_fy2026": "0.66",
+      "illustrative_tax_offset_for_the_average_loudoun_homeowner_estimate_loudoun_ty2025": "5213",
+      "data_center_revenue_per_household_loudoun_fy2027_proposed_acs_2020_24": "9066",
+      "real_property_tax_rate_reduction_since_ty2016_loudoun_ty2016_to_ty2026": "0.34",
+      "illustrative_annual_saving_on_the_average_home_from_the_lower_rate_estimate_loudoun_ty2026": "2735",
+      "vehicle_license_fee_eliminated_loudoun_fy2025": "25",
+      "top_10_taxpayers_assessed_value_9_of_10_identified_as_data_center_owners_loudoun_2025": "16.14",
+      "data_center_tax_revenue_prince_william_ty2024_prelim_realized_fy2025": "293.7",
+      "growth_in_data_center_tax_revenue_since_2012_prince_william_ty2012_to_ty2024": "45.2",
+      "data_center_revenue_as_share_of_total_governmental_tax_revenue_prince_william_ty2024_fy202": "0.176",
+      "data_center_share_of_computer_equipment_tax_revenue_prince_william_ty2024": "0.963",
+      "data_center_revenue_per_household_prince_william_ty2024_acs_2020_24": "1873",
+      "vehicle_personal_property_tax_cut_first_since_1990_prince_william_fy2026": "0.2",
+      "data_center_contribution_to_general_fund_fairfax_2026": "72.6",
+      "data_center_share_of_general_fund_revenue_fairfax_fy2026": "0.0127",
+      "dc_share_of_total_local_tax_revenue_jlarc_loudoun_fy2023": "0.31",
+      "dc_share_of_total_local_tax_revenue_jlarc_prince_william_fy2023": "0.07",
+      "revenue_to_cost_of_services_ratio_loudoun_2022": "25.7",
+      "revenue_to_cost_of_services_ratio_prince_william_2022": "12.9",
+      "average_annual_pay_naics_518210_vs_all_industry_county_average_loudoun_2024": "2.51",
+      "average_annual_pay_naics_518210_vs_all_industry_county_average_prince_william_2024": "1.65",
+      "naics_518210_private_employment_proxy_undercounts_dc_jobs_loudoun_2024": "1550",
+      "data_center_operations_jobs_northern_virginia_2023": "10420",
+      "total_jobs_supported_by_nova_data_centers_direct_indirect_induced_northern_virginia_2023": "59140",
+      "jobs_supported_by_virginia_dc_industry_jlarc_virginia_fy2023": "74000",
+      "assessed_value_of_data_center_buildings_turnkey_powered_shell_under_construction_prince_wi": "10.04",
+      "community_investment_documented_in_this_package_cash_grants_donations_nova_region_2019_202": "10959502",
+      "positive_community_impact_anecdotes_documented_nova_region_2019_2026": "52",
+      "trees_planted_by_data_center_company_volunteers_documented_events_fairfax_loudoun_pwc_culp": "890",
+      "reclaimed_water_delivered_loudoun_water_incl_data_centers_loudoun_2025": "750+ million",
+      "stafford_utilities_savings_from_dc_funded_reclaimed_projects_stafford_current": "50+",
+      "projected_gross_dc_revenue_projection_stafford_fy2034": "168.4",
+      "projected_net_county_revenue_2026_2041_projection_culpeper_2026_2041": "1.35",
+      "projected_annual_local_tax_revenue_at_full_build_out_projection_fauquier_2030s": "70",
+      "land_sale_price_for_county_owned_site_sold_to_dc_developer_funds_police_training_facilitie": "166.8",
+      "national_data_center_property_tax_documented_bottom_up_floor_18_jurisdictions_in_10_states": "1203574194",
+      "of_which_virginia_loudoun_prince_william_fairfax_manassas_chesterfield_fy2025_ty2024_2026": "1066418945",
+      "documented_floor_as_share_of_pwc_modeled_us_dc_property_taxes_united_states_2024": "0.04833631301204819",
+      "us_property_taxes_attributable_to_the_data_center_industry_modeled_all_levels_incl_indirec": "24.9",
+      "us_federal_state_local_taxes_attributable_to_the_dc_industry_united_states_2024": "204.4",
+      "us_state_local_taxes_from_the_dc_industry_sum_of_states_without_cross_state_spillover_unit": "62.737",
+      "jobs_supported_by_the_us_dc_industry_direct_indirect_induced_united_states_2024": "5495100",
+      "labor_income_supported_by_the_us_dc_industry_united_states_2024": "525.3",
+      "gdp_contribution_of_the_us_dc_industry_united_states_2024": "926.9",
+      "naics_518210_private_employment_proxy_united_states_2024": "483804",
+      "naics_518210_employment_growth_united_states_2019_to_2024": "0.4061658029582136",
+      "naics_518210_average_annual_pay_vs_all_private_industries_united_states_2024": "2.568226763348715",
+      "states_with_naics_518210_employment_above_10_000_united_states_2024": "17",
+      "company_reported_capital_investment_documented_realized_cumulative_10_google_states_17_met": "146.32",
+      "company_reported_capital_investment_documented_all_statuses_as_above_announced_in_progress": "328.51",
+      "documented_grants_donations_and_scholarships_national_outside_nova_22_states_various_cumul": "100.878",
+      "of_which_meta_direct_funding_to_schools_and_nonprofits_17_us_sites_17_meta_us_sites_since": "74.4",
+      "company_funded_public_infrastructure_documented_id_la_or_wa_wy_completed_committed": "1227.5",
+      "energy_bill_assistance_affordability_funding_documented_la_in_nv_or_2025_2026": "238.5",
+      "quincy_wa_city_levy_rate_reduction_since_data_centers_arrived_quincy_wa_2006_to_2025": "0.718628205128205",
+      "grant_county_wa_top_10_taxpayer_taxes_7_of_10_are_data_centers_grant_county_wa_2006_to_202": "12.778407323536",
+      "pryor_ok_public_schools_net_assessed_value_growth_with_google_pryor_ok_2007_to_2026": "12.5",
+      "aws_property_taxes_in_morrow_county_or_morrow_county_or_2025": "19",
+      "washington_state_dc_industry_state_local_taxes_washington_2023": "1.8",
+      "ohio_data_center_state_local_taxes_industry_advocacy_figure_ohio_2024": "1.1",
+      "iowa_operating_data_centers_state_local_taxes_industry_commissioned_study_iowa_study_2026": "125",
+      "henrico_affordable_housing_trust_fund_seeded_from_data_center_revenue_henrico_va_2024": "60",
+      "mecklenburg_county_va_tax_revenue_from_data_centers_mecklenburg_va_2026": "0.45",
+      "virginia_dc_industry_state_local_taxes_modeled_virginia_2024": "2.677",
+      "anecdote_feed_entries_all_states_27_states_multi_state_as_of_2026_11_30": "277",
+      "anecdote_feed_entries_marked_realized_documented_after_the_fact_outcomes_all_2008_2026": "222",
+      "anecdote_feed_entries_dated_before_2020_long_run_outcomes_all_2008_2019": "28",
+      "feed_rows_citing_only_a_company_source_no_independent_source_all_as_of_2026_11_30": "0.3104693140794224",
+      "meta_property_taxes_paid_to_dekalb_il_taxing_bodies_dekalb_il_2022_2025": "76754261",
+      "dekalb_example_homeowner_city_property_tax_without_meta_vs_with_dekalb_il_current_city_pag": "2.43979057591623",
+      "meta_pilot_to_four_stanton_springs_school_boards_jasper_morgan_newton_walton_ga_april_2026": "4440920",
+      "red_oak_tx_city_revenue_growth_credited_to_data_centers_red_oak_tx_2024_to_2026": "0.4347826086956521",
+      "columbia_county_ga_contracted_google_payments_to_county_projection_columbia_county_ga_futu": "280000000",
+      "effingham_county_ga_homeowner_property_tax_bill_reduction_funded_by_data_center_land_sale": "0.3",
+      "elk_grove_village_il_data_center_property_taxes_elk_grove_village_il_2022_2024": "88.7",
+      "illinois_data_center_investment_spurred_by_the_sales_tax_exemption_illinois_2020_2024": "15.7",
+      "arizona_data_center_industry_state_local_taxes_industry_advocacy_figure_arizona_2023": "863"
+    },
+    "card_kpi_keys": {
+      "data_center_share_of_general_fund_revenue_loudoun_fy2027_proposed": "loudoun-general-fund-share",
+      "data_center_revenue_equivalent_on_the_real_property_tax_rate_loudoun_fy2026": "loudoun-rate-equivalent",
+      "real_property_tax_rate_reduction_since_ty2016_loudoun_ty2016_to_ty2026": "loudoun-rate-cut",
+      "data_center_tax_revenue_prince_william_ty2024_prelim_realized_fy2025": "pwc-dc-revenue",
+      "revenue_to_cost_of_services_ratio_loudoun_2022": "revenue-to-cost",
+      "average_annual_pay_naics_518210_vs_all_industry_county_average_loudoun_2024": "loudoun-wages",
+      "data_center_contribution_to_general_fund_fairfax_2026": "fairfax-general-fund",
+      "total_jobs_supported_by_nova_data_centers_direct_indirect_induced_northern_virginia_2023": "nova-jobs",
+      "naics_518210_average_annual_pay_vs_all_private_industries_united_states_2024": "us-wages",
+      "naics_518210_employment_growth_united_states_2019_to_2024": "us-job-growth",
+      "us_property_taxes_attributable_to_the_data_center_industry_modeled_all_levels_incl_indirec": "us-property-tax",
+      "quincy_wa_city_levy_rate_reduction_since_data_centers_arrived_quincy_wa_2006_to_2025": "quincy-levy-cut"
+    }
+  }
+}

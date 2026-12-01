@@ -1,0 +1,21 @@
+﻿fiscal_tax_year,status,line_item,value,source_url,location_in_source_note
+FY2022,Actual,Computer equipment tax – data centers,466183383,https://www.loudoun.gov/DocumentCenter/View/216022/General-Fund-Revenue-PDF?bidId=,"FY2026 Proposed Budget, General Fund Revenue table"
+FY2023,Actual,Computer equipment tax – data centers,581550433,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,"FY2027 Proposed Budget, General Property Taxes table (p.110-111)"
+FY2024,Actual,Computer equipment tax – data centers,684787341,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,same
+FY2025,Actual,Computer equipment tax – data centers,699818945,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,same
+FY2026,Adopted budget,Computer equipment tax – data centers,794780452,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,same
+FY2027,Proposed budget,Computer equipment tax – data centers,879094354,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,same
+FY2027,Proposed budget,Real property tax – data centers (first year shown separately),417666456,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,same; county began separating DC real property in FY2027 budget
+FY2023,Actual,Total General Fund revenue,2359867662,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,Total General Fund line
+FY2024,Actual,Total General Fund revenue,2665127665,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,same
+FY2025,Actual,Total General Fund revenue,2842741733,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,same
+FY2026,Adopted budget,Total General Fund revenue,2994027999,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,same
+FY2027,Proposed budget,Total General Fund revenue,3219688368,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,same
+FY2027,Proposed budget,Total local tax revenue,2908464401,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,Total Local Tax Revenue line
+FY2027,Proposed budget,BPOL (all industries),69395300,https://www.loudoun.gov/DocumentCenter/View/219184/General-Fund-Revenue-and-Trends-PDF,Business License (BPOL) line; DC share not published
+FY2026 (TY2025),Quoted (county),Data center revenue expressed as cents of real property rate,0.66,https://www.loudoun.gov/DocumentCenter/View/213222/FY-2026-Proposed-Budget-Presentation,"Slide: ""Data centers generate revenue equivalent to 66 cents"" (46¢ personal property + 20¢ real property)"
+FY2026 (TY2025),Quoted (county),Share of General Fund revenue from data centers,0.38,https://www.loudoun.gov/DocumentCenter/View/213222/FY-2026-Proposed-Budget-Presentation,Slide: data centers generate 38% of General Fund revenue
+FY2027,Quoted (county),Value of 1 cent on the real property rate ($),19400000,https://www.loudoun.gov/DocumentCenter/View/219267/FY-2027-Proposed-Budget-Presentation_2-11-26,FY2027 budget presentation (approx. $19.4M per penny)
+TY2025,Quoted (county),Average residential assessment ($),789800,https://www.loudoun.gov/DocumentCenter/View/213222/FY-2026-Proposed-Budget-Presentation,Average home assessment table
+TY2026,Quoted (county),Average residential assessment ($),804400,https://www.loudoun.gov/DocumentCenter/View/219267/FY-2027-Proposed-Budget-Presentation_2-11-26,Average home assessment table
+TY2024→TY2025,Quoted (county),"Average homeowner real property tax bill ($), TY2024 vs TY2025","6,337 → 6,280",https://www.loudoun.gov/Archive/ViewFile/Item/14435,"FY2026 adopted budget news release (Apr 1, 2025)"

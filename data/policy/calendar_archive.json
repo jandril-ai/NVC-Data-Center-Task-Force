@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "file": "policy/calendar_archive",
+    "description": "Past calendar events moved out of the Upcoming Calendar by the weekly routine (newest first).",
+    "source": "NoVA_DC_Policy_Tracker.xlsx :: Calendar Archive",
+    "row_count": 0,
+    "fields": [
+      "event_id",
+      "date",
+      "date_display",
+      "date_precision",
+      "date_sort",
+      "time_et",
+      "time_24",
+      "start_iso",
+      "body",
+      "item_id",
+      "item",
+      "event_type",
+      "whats_expected",
+      "link",
+      "date_confidence",
+      "date_confidence_detail",
+      "last_verified",
+      "level",
+      "affected_jurisdictions",
+      "status_group"
+    ],
+    "schema_version": "1.1"
+  },
+  "records": []
+}
