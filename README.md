@@ -1,6 +1,6 @@
 # Data Centers in Northern Virginia: dashboard
 
-A static web page for the Northern Virginia Chamber of Commerce with two modules:
+A static web page for the Northern Virginia Chamber with two modules:
 
 - **Good News**: 8 Northern Virginia KPI cards + 4 national ones, trend charts, a table of every figure, and a filterable feed of community-impact stories (Northern Virginia first, all U.S. on a toggle).
 - **Policy Watch**: every active federal, state, local and utility/grid action affecting data centers in the Chamber's 8 jurisdictions, with upcoming hearings, votes and deadlines, and a "Recently concluded" tab.
@@ -46,7 +46,7 @@ Paste `embed-snippet.html` into an HTML block in the Chamber's CMS (the address 
 - posts its height to the parent so the iframe grows and shrinks with the content;
 - can open on one module: `?view=goodnews` or `?view=policy` (so the two modules can sit on separate Chamber pages).
 
-Or point a subdomain (e.g. `datacenters.novachamber.org`) at the GitHub Pages site and link to it.
+Or point a subdomain (e.g. `datacenters.nvcbusiness.org`) at the GitHub Pages site and link to it.
 
 ## Settings (`site.config.js`)
 
@@ -56,12 +56,19 @@ Or point a subdomain (e.g. `datacenters.novachamber.org`) at the GitHub Pages si
 | `SHOW_POTENTIAL_IMPACT` | `false` | Shows the analyst's "Restrictive / Supportive / Mixed / Neutral" label on policy items. Off, so the tracker stays neutral. |
 | `DEFAULT_FEED_REGION` | `"nova"` | Stories open on Northern Virginia (`"nova"`) or all U.S. (`"all"`). |
 | `STALE_AFTER_DAYS` | `14` | Adds "weekly update pending" next to "Data last updated" if the export is older than this. |
-| Text tokens | | `PAGE_TITLE`, `INTRO_COPY`, `FEED_HEADING`, `POLICY_HEADING`, `CONTACT_EMAIL`, `LEGAL_NOTICE`, `TASK_FORCE_CREDIT`, `CHAMBER_NAME`, `CHAMBER_URL`. Empty ones are not shown. |
+| Text tokens | | `PAGE_TITLE`, `INTRO_COPY`, `FEED_HEADING`, `POLICY_HEADING`, `CONTACT_EMAIL`, `LEGAL_NOTICE`, `TASK_FORCE_CREDIT`, `CHAMBER_NAME`, `CHAMBER_URL`, `SOCIAL`. Empty ones are not shown. |
 
 ## Branding
 
-Colours are taken from novachamber.org and live at the top of `styles.css`:
-navy `#262B6E`, deep navy `#1A2067`, bright blue `#109AD9`, heading blue `#183A73`, teal `#026593`, maroon `#800221`; fonts Poppins (headings) and Montserrat (text) from Google Fonts. Level and status badge colours are tokens too (`--level-*`, `--status-*`); every badge also shows its text, so meaning never depends on colour alone.
+Follows the **NVC Brand Guidelines 2026**. Colours live at the top of `styles.css`:
+navy `#1a2067`, blue `#046490`, silver `#c4cdd3`, with accents cyan `#00c8c8`, gold `#b8860b` and burgundy `#800020`; body text `#45464a`.
+Cyan and gold are used only for rules, shapes and badges with dark text, because they are too light for text on white.
+Fonts: Montserrat (headings) and Open Sans (text), from Google Fonts.
+Level and status badge colours are tokens too (`--level-*`, `--status-*`). Every badge also shows its text, so meaning never depends on colour alone.
+
+The logo files are in `assets/`: `nvc-logo-knockout.png` (white, for the navy header and footer) and `nvc-logo.png` (full colour, used when printing).
+Footer social links come from `SOCIAL` in `site.config.js`.
+Times are shown with lowercase am/pm ("4:00 pm ET"), per the guidelines.
 
 ## Shareable links
 

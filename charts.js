@@ -279,7 +279,7 @@
     tax_rate_history: { ds: ["ds4_tax_rates"], build(el, d, src) {
       const R = d.ds4_tax_rates.records.filter((r) => r.rate === "Real property ($/100 AV)" && typeof r.value === "number");
       const locs = [...new Set(R.map((r) => r.locality))];
-      const colors = [col("--c1"), col("--c2"), col("--c3")];
+      const colors = [col("--c1"), col("--c3"), col("--c2")];
       const series = locs.map((l, i) => ({ label: l, short: l, color: colors[i % 3], points: R.filter((r) => r.locality === l).map((r) => ({ x: yearNum(r.year), y: r.value, raw: r.year })) }));
       const f = (v) => "$" + U.num(v, { minimumFractionDigits: 3, maximumFractionDigits: 3 });
       const desc = series.map((s) => { const p = s.points.slice().sort((a, b) => a.x - b.x); const a = p[0], b = p[p.length - 1]; return `${s.label} ${f(a.y)} (${a.raw}) to ${f(b.y)} (${b.raw})`; });

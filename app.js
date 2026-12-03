@@ -206,7 +206,7 @@
   const STATUS_CLS = { Realized: "realized", "In progress": "progress", Announced: "announced" };
   const CONF = {
     confirmed: { t: "Confirmed", cls: "confirmed", pre: "✓ " },
-    secondary: { t: "Reported date – confirm with source", cls: "secondary", pre: "ⓘ " },
+    secondary: { t: "Reported date — confirm with source", cls: "secondary", pre: "ⓘ " },
     calculated: { t: "Calculated deadline", cls: "calculated", pre: "ⓘ ", tip: "Computed from a statutory or executive-order clock." },
     tentative: { t: "Tentative", cls: "tentative", pre: "" }
   };
@@ -220,7 +220,10 @@
   const levelLabel = (id) => (D.vocab.levels || {})[id] || id;
   const lvlChip = (id) => `<span class="lvl" style="--c:var(--level-${esc(id)},#6B6F7B)">${esc(levelLabel(id))}</span>`;
   const statusLabel = (id) => ((D.vocab.status_groups || []).find((s) => s.id === id) || {}).label || id;
-  const sBadge = (grp, text) => `<span class="sbadge${grp === "under_review" ? " light" : ""}" style="--s:var(--status-${esc(grp)},var(--status-default))" title="${esc(statusLabel(grp))}">${esc(text || statusLabel(grp))}</span>`;
+  const LIGHT_STATUS = new Set(["under_review", "deferred", "awaiting_decision"]);
+  // NVC style: lowercase am/pm in times ("4:00 pm")
+  const ampm = (t) => String(t == null ? "" : t).replace(/\b(\d{1,2}(?::\d{2})?)\s?(A|P)\.?M\.?(?![a-z])/gi, (m, h, ap) => `${h} ${ap.toLowerCase()}m`);
+  const sBadge = (grp, text) => `<span class="sbadge${LIGHT_STATUS.has(grp) ? " light" : ""}" style="--s:var(--status-${esc(grp)},var(--status-default))" title="${esc(statusLabel(grp))}">${esc(text || statusLabel(grp))}</span>`;
   const jurName = (id) => (D.vocab.jurisdictions.find((j) => j.id === id) || {}).short || id;
   const catLabel = (id) => (D.vocab.category_groups.find((c) => c.id === id) || {}).label || id;
 
@@ -261,12 +264,22 @@
 
   function applyTokens() {
     const set = (id, v) => { if (v) $(id).textContent = v; };
-    set("#hero-org", CFG.CHAMBER_NAME); set("#page-title", CFG.PAGE_TITLE); set("#intro-copy", CFG.INTRO_COPY);
+    set("#page-title", CFG.PAGE_TITLE); set("#intro-copy", CFG.INTRO_COPY);
     set("#feed-heading", CFG.FEED_HEADING); set("#policy-heading", CFG.POLICY_HEADING);
     if (CFG.PAGE_TITLE) document.title = CFG.PAGE_TITLE;
     if (CFG.TASK_FORCE_CREDIT) $("#credit").textContent = CFG.TASK_FORCE_CREDIT;
     if (CFG.LEGAL_NOTICE) $("#legal").textContent = CFG.LEGAL_NOTICE;
     $("#contact").innerHTML = CFG.CONTACT_EMAIL ? `Questions or corrections: <a href="mailto:${esc(CFG.CONTACT_EMAIL)}">${esc(CFG.CONTACT_EMAIL)}</a>` : "";
+    const ICONS = {
+      linkedin: '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/>',
+      facebook: '<path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.4c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V13h2.7v8z"/>',
+      youtube: '<path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.7 3.1z"/>'
+    };
+    const soc = $("#social");
+    soc.innerHTML = (CFG.SOCIAL || []).filter((x) => x && x.url).map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${ICONS[x.network] ? `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICONS[x.network]}</svg>` : ""}${esc(x.label || x.network)}<span class="sr"> (opens in a new tab)</span></a></li>`).join("");
+    soc.hidden = !soc.children.length;
+    if (CFG.CHAMBER_URL) $("#hero-logo").href = CFG.CHAMBER_URL;
+    if (CFG.CHAMBER_NAME) document.querySelectorAll(".hero-logo .logo-screen, .foot-logo").forEach((im) => { im.alt = CFG.CHAMBER_NAME + " (NVC)"; });
     if (CFG.CHAMBER_URL && CFG.CHAMBER_NAME) $("#credit").innerHTML = `${CFG.TASK_FORCE_CREDIT ? esc(CFG.TASK_FORCE_CREDIT) + " · " : ""}Published by <a href="${esc(CFG.CHAMBER_URL)}">${esc(CFG.CHAMBER_NAME)}</a>`;
   }
 
@@ -561,7 +574,7 @@
     /* ----- Tracker ----- */
     function eventTime(r) {
       const ev = D.calendar.find((e) => e.item_id === r.id && e.date === r.next_action_date && e.time_et);
-      return ev ? `${ev.time_et} ET` : "";
+      return ev ? `${ampm(ev.time_et)} ET` : "";
     }
     function jurText(r) {
       if (r.affects_all_8) return "All of Northern Virginia";
@@ -582,7 +595,7 @@
         <p class="body">${esc(r.body || "")}</p>
         <p class="jur"><b>Affects:</b> ${esc(jurText(r))}</p>
         ${summary(r.id, r.summary)}
-        ${r.next_action ? `<p class="next"><b>Next:</b> ${esc(r.next_action)}${r.next_action_body ? ` – ${esc(r.next_action_body)}` : ""}</p>` : ""}
+        ${r.next_action ? `<p class="next"><b>Next:</b> ${esc(ampm(r.next_action))}${r.next_action_body ? ` — ${esc(ampm(r.next_action_body))}` : ""}</p>` : ""}
         ${srcLinks(r)}
         <details class="x"><summary>Details</summary><dl>
           ${r.item_type ? `<dt>Type</dt><dd>${esc(r.item_type)}</dd>` : ""}
@@ -590,7 +603,7 @@
           ${r.status_date ? `<dt>Status as of</dt><dd>${esc(U.fmtDate(r.status_date, "day"))}</dd>` : ""}
           ${r.affected_text ? `<dt>Affected area</dt><dd>${esc(r.affected_text)}${(r.affected_outside_scope || []).length ? ` (also: ${esc(r.affected_outside_scope.join(", "))})` : ""}</dd>` : ""}
           ${r.public_comment_text ? `<dt>Public comment</dt><dd>${esc(r.public_comment_text)}</dd>` : ""}
-          ${evs.length ? `<dt>Upcoming dates</dt><dd><ul class="evs">${evs.map((e) => `<li>${esc(e.date_precision === "day" ? U.fmtDate(e.date, "day") : U.fmtDate(e.date, "month") + " (date TBD)")}${e.time_et ? `, ${esc(e.time_et)} ET` : ""}: ${esc(e.whats_expected || e.event_type || "")} ${conf(e.date_confidence, e.date_confidence_detail)}</li>`).join("")}</ul></dd>` : ""}
+          ${evs.length ? `<dt>Upcoming dates</dt><dd><ul class="evs">${evs.map((e) => `<li>${esc(e.date_precision === "day" ? U.fmtDate(e.date, "day") : U.fmtDate(e.date, "month") + " (date TBD)")}${e.time_et ? `, ${esc(ampm(e.time_et))} ET` : ""}: ${esc(ampm(e.whats_expected || e.event_type || ""))} ${conf(e.date_confidence, e.date_confidence_detail)}</li>`).join("")}</ul></dd>` : ""}
           ${CFG.SHOW_POTENTIAL_IMPACT && r.impact_note ? `<dt>Impact note</dt><dd>${esc(r.impact_note)}</dd>` : ""}
           ${r.last_verified ? `<dt>Verified</dt><dd>${esc(U.fmtDate(r.last_verified, "day"))}</dd>` : ""}
         </dl></details>
@@ -600,7 +613,7 @@
       const oc = { passed: "var(--outcome-passed)", failed: "var(--outcome-failed)", mixed: "var(--outcome-mixed)" }[r.outcome_group] || "var(--status-default)";
       const showLast = r.last_action_date && r.last_action_date !== r.outcome_date;
       return `<article class="item" id="item-${esc(r.id)}" style="--c:var(--level-${esc(r.level)},#6B6F7B)">
-        <div class="top">${r.outcome_date ? `<span class="dt">${esc(U.fmtDate(r.outcome_date, "day"))}</span>` : ""}${lvlChip(r.level)}<span class="sbadge" style="--s:${oc}">${esc(r.outcome || r.outcome_group || "")}</span>${r.vote_tally ? `<span class="conf">${esc(r.vote_tally)}</span>` : ""}</div>
+        <div class="top">${r.outcome_date ? `<span class="dt">${esc(U.fmtDate(r.outcome_date, "day"))}</span>` : ""}${lvlChip(r.level)}<span class="sbadge${r.outcome_group === "mixed" ? " light" : ""}" style="--s:${oc}">${esc(r.outcome || r.outcome_group || "")}</span>${r.vote_tally ? `<span class="conf">${esc(r.vote_tally)}</span>` : ""}</div>
         ${showLast ? `<p class="conf">Last action: ${esc(U.fmtDate(r.last_action_date, "day"))}</p>` : ""}
         <h4>${r.reference_number ? `<span class="ref">${esc(r.reference_number)} · </span>` : ""}${esc(r.title)}</h4>
         <p class="body">${esc(r.body || "")}</p>
@@ -647,7 +660,7 @@
 
     /* ----- Calendar ----- */
     function evDate(e) {
-      if (e.date_precision === "day") return `${esc(U.fmtDow(e.date))}<small>${U.parts(e.date).y}${e.time_et ? ` · ${esc(e.time_et)} ET` : ""}</small>`;
+      if (e.date_precision === "day") return `${esc(U.fmtDow(e.date))}<small>${U.parts(e.date).y}${e.time_et ? ` · ${esc(ampm(e.time_et))} ET` : ""}</small>`;
       return `${esc(U.monthLabel(e.date))}<small>Date TBD</small>`;
     }
     function ics(e) {

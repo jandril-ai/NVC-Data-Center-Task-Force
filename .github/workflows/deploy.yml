@@ -28,6 +28,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html styles.css app.js charts.js site.config.js embed-snippet.html _site/
+          cp -r assets _site/assets
           cp -r data _site/data
           rm -rf _site/data/source_workbooks
       - uses: actions/upload-pages-artifact@v3
